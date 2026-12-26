@@ -1,0 +1,55 @@
+2026-12-26 16:07:50 INFO  [TestNG-test-CompleteAutomationTests-2] BaseTest - ========== Test Execution Started ==========
+2026-12-26 16:07:50 INFO  [TestNG-test-CompleteAutomationTests-1] BaseTest - ========== Test Execution Started ==========
+2026-12-26 16:07:51 INFO  [TestNG-test-CompleteAutomationTests-3] BaseTest - ========== Test Execution Started ==========
+2026-12-26 16:07:57 INFO  [TestNG-test-CompleteAutomationTests-1] BaseTest - Browser initialized successfully: chrome
+2026-12-26 16:07:57 INFO  [TestNG-test-CompleteAutomationTests-1] BaseTest - Closing browser
+2026-12-26 16:07:57 INFO  [TestNG-test-CompleteAutomationTests-1] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 16:07:57 INFO  [TestNG-test-CompleteAutomationTests-1] BaseTest - ========== Test Execution Started ==========
+2026-12-26 16:07:58 INFO  [TestNG-test-CompleteAutomationTests-2] BaseTest - Browser initialized successfully: chrome
+2026-12-26 16:07:58 INFO  [TestNG-test-CompleteAutomationTests-2] Log - Opening My Account dropdown
+2026-12-26 16:07:58 INFO  [TestNG-test-CompleteAutomationTests-3] BaseTest - Browser initialized successfully: chrome
+2026-12-26 16:07:58 INFO  [TestNG-test-CompleteAutomationTests-3] Log - Opening My Account dropdown
+2026-12-26 16:07:58 INFO  [TestNG-test-CompleteAutomationTests-3] Log - Selecting My Account option: Login
+2026-12-26 16:07:58 INFO  [TestNG-test-CompleteAutomationTests-2] Log - Selecting My Account option: Register
+2026-12-26 16:07:58 INFO  [TestNG-test-CompleteAutomationTests-3] Log - Entering login email: pwtest_1797391640970@example.com
+2026-12-26 16:07:58 INFO  [TestNG-test-CompleteAutomationTests-2] Log - Entering First Name: 
+2026-12-26 16:07:58 INFO  [TestNG-test-CompleteAutomationTests-3] Log - Entering login password
+2026-12-26 16:07:58 INFO  [TestNG-test-CompleteAutomationTests-3] Log - Clicking Login button
+2026-12-26 16:07:58 INFO  [TestNG-test-CompleteAutomationTests-2] Log - Entering Last Name: Doe
+2026-12-26 16:07:58 INFO  [TestNG-test-CompleteAutomationTests-2] Log - Entering E-Mail: indreg_497ae1df@example.com
+2026-12-26 16:07:59 INFO  [TestNG-test-CompleteAutomationTests-2] Log - Entering Password
+2026-12-26 16:07:59 INFO  [TestNG-test-CompleteAutomationTests-2] Log - Setting Newsletter subscription to: false
+2026-12-26 16:07:59 INFO  [TestNG-test-CompleteAutomationTests-2] Log - Setting Privacy Policy agreement to: true
+2026-12-26 16:07:59 INFO  [TestNG-test-CompleteAutomationTests-2] Log - Submitting registration form
+2026-12-26 16:07:59 INFO  [TestNG-test-CompleteAutomationTests-3] BaseTest - Closing browser
+2026-12-26 16:07:59 INFO  [TestNG-test-CompleteAutomationTests-2] Log - Entering First Name: Jane
+2026-12-26 16:07:59 INFO  [TestNG-test-CompleteAutomationTests-2] Log - Entering Last Name: 
+2026-12-26 16:07:59 INFO  [TestNG-test-CompleteAutomationTests-2] Log - Entering E-Mail: indreg_497ae1df@example.com
+2026-12-26 16:07:59 INFO  [TestNG-test-CompleteAutomationTests-2] Log - Entering Password
+2026-12-26 16:07:59 INFO  [TestNG-test-CompleteAutomationTests-2] Log - Setting Newsletter subscription to: false
+2026-12-26 16:07:59 INFO  [TestNG-test-CompleteAutomationTests-2] Log - Setting Privacy Policy agreement to: true
+2026-12-26 16:07:59 INFO  [TestNG-test-CompleteAutomationTests-2] Log - Submitting registration form
+2026-12-26 16:08:00 INFO  [TestNG-test-CompleteAutomationTests-2] Log - Entering First Name: Jane
+2026-12-26 16:08:00 INFO  [TestNG-test-CompleteAutomationTests-2] Log - Entering Last Name: Doe
+2026-12-26 16:08:00 INFO  [TestNG-test-CompleteAutomationTests-2] Log - Entering E-Mail: indreg_497ae1df@example.com
+2026-12-26 16:08:00 INFO  [TestNG-test-CompleteAutomationTests-2] Log - Entering Password
+2026-12-26 16:08:00 INFO  [TestNG-test-CompleteAutomationTests-2] Log - Setting Newsletter subscription to: false
+2026-12-26 16:08:00 INFO  [TestNG-test-CompleteAutomationTests-2] Log - Setting Privacy Policy agreement to: true
+2026-12-26 16:08:00 INFO  [TestNG-test-CompleteAutomationTests-2] Log - Submitting registration form
+2026-12-26 16:08:00 INFO  [TestNG-test-CompleteAutomationTests-2] BaseTest - Closing browser
+2026-12-26 16:08:00 INFO  [TestNG-test-CompleteAutomationTests-3] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 16:08:00 INFO  [TestNG-test-CompleteAutomationTests-3] BaseTest - ========== Test Execution Started ==========
+2026-12-26 16:08:00 INFO  [TestNG-test-CompleteAutomationTests-1] BaseTest - Browser initialized successfully: chrome
+2026-12-26 16:08:00 INFO  [TestNG-test-CompleteAutomationTests-1] Log - Switching currency to: EUR
+2026-12-26 16:08:00 INFO  [TestNG-test-CompleteAutomationTests-2] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 16:08:00 INFO  [TestNG-test-CompleteAutomationTests-2] BaseTest - ========== Test Execution Started ==========
+2026-12-26 16:08:01 INFO  [TestNG-test-CompleteAutomationTests-1] Log - Switching currency to: GBP
+2026-12-26 16:08:02 INFO  [TestNG-test-CompleteAutomationTests-1] Log - Switching currency to: USD
+2026-12-26 16:08:03 INFO  [TestNG-test-CompleteAutomationTests-3] BaseTest - Browser initialized successfully: chrome
+2026-12-26 16:08:03 INFO  [TestNG-test-CompleteAutomationTests-3] Log - Opening My Account dropdown
+2026-12-26 16:08:03 INFO  [TestNG-test-CompleteAutomationTests-1] BaseTest - Closing browser
+2026-12-26 16:08:03 INFO  [TestNG-test-CompleteAutomationTests-3] Log - Selecting My Account option: Login
+2026-12-26 16:08:03 INFO  [TestNG-test-CompleteAutomationTests-2] BaseTest - Browser initialized successfully: chrome
+2026-12-26 16:08:03 INFO  [TestNG-test-CompleteAutomationTests-2] Log - Opening My Account dropdown
+2026-12-26 16:08:04 INFO  [TestNG-test-CompleteAutomationTests-1] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 16:08:04 INFO  [TestNG-test-CompleteAutomationTests-1] BaseTest - ========== Test Execution Started ==========

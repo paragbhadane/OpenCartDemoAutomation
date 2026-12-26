@@ -1,0 +1,2896 @@
+2026-12-26 15:31:07 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:31:07 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:31:08 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:31:13 INFO  [TestNG-test-ParallelTests-2] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:31:13 INFO  [TestNG-test-ParallelTests-2] Log - Opening My Account dropdown
+2026-12-26 15:31:13 INFO  [TestNG-test-ParallelTests-2] Log - Selecting My Account option: Register
+2026-12-26 15:31:14 INFO  [TestNG-test-ParallelTests-2] Log - Entering First Name: 
+2026-12-26 15:31:14 INFO  [TestNG-test-ParallelTests-2] Log - Entering Last Name: Doe
+2026-12-26 15:31:14 INFO  [TestNG-test-ParallelTests-2] Log - Entering E-Mail: indreg_f79a7f17@example.com
+2026-12-26 15:31:14 INFO  [TestNG-test-ParallelTests-2] Log - Entering Password
+2026-12-26 15:31:14 INFO  [TestNG-test-ParallelTests-2] Log - Setting Newsletter subscription to: false
+2026-12-26 15:31:14 INFO  [TestNG-test-ParallelTests-2] Log - Setting Privacy Policy agreement to: true
+2026-12-26 15:31:14 INFO  [TestNG-test-ParallelTests-2] Log - Submitting registration form
+2026-12-26 15:31:14 INFO  [TestNG-test-ParallelTests-2] Log - Entering First Name: Jane
+2026-12-26 15:31:14 INFO  [TestNG-test-ParallelTests-2] Log - Entering Last Name: 
+2026-12-26 15:31:14 INFO  [TestNG-test-ParallelTests-2] Log - Entering E-Mail: indreg_f79a7f17@example.com
+2026-12-26 15:31:14 INFO  [TestNG-test-ParallelTests-2] Log - Entering Password
+2026-12-26 15:31:14 INFO  [TestNG-test-ParallelTests-2] Log - Setting Newsletter subscription to: false
+2026-12-26 15:31:14 INFO  [TestNG-test-ParallelTests-2] Log - Setting Privacy Policy agreement to: true
+2026-12-26 15:31:14 INFO  [TestNG-test-ParallelTests-2] Log - Submitting registration form
+2026-12-26 15:31:14 INFO  [TestNG-test-ParallelTests-2] Log - Entering First Name: Jane
+2026-12-26 15:31:14 INFO  [TestNG-test-ParallelTests-2] Log - Entering Last Name: Doe
+2026-12-26 15:31:14 INFO  [TestNG-test-ParallelTests-2] Log - Entering E-Mail: indreg_f79a7f17@example.com
+2026-12-26 15:31:14 INFO  [TestNG-test-ParallelTests-2] Log - Entering Password
+2026-12-26 15:31:14 INFO  [TestNG-test-ParallelTests-2] Log - Setting Newsletter subscription to: false
+2026-12-26 15:31:14 INFO  [TestNG-test-ParallelTests-2] Log - Setting Privacy Policy agreement to: true
+2026-12-26 15:31:14 INFO  [TestNG-test-ParallelTests-2] Log - Submitting registration form
+2026-12-26 15:31:14 INFO  [TestNG-test-ParallelTests-2] BaseTest - Closing browser
+2026-12-26 15:31:15 INFO  [TestNG-test-ParallelTests-1] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:31:15 INFO  [TestNG-test-ParallelTests-3] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:31:15 INFO  [TestNG-test-ParallelTests-3] Log - Opening My Account dropdown
+2026-12-26 15:31:15 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:31:15 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:31:15 INFO  [TestNG-test-ParallelTests-3] Log - Selecting My Account option: Login
+2026-12-26 15:31:15 INFO  [TestNG-test-ParallelTests-1] BaseTest - Closing browser
+2026-12-26 15:31:15 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:31:15 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:31:16 INFO  [TestNG-test-ParallelTests-3] Log - Clicking Forgotten Password link
+2026-12-26 15:31:16 INFO  [TestNG-test-ParallelTests-3] Log - Submitting email on Forgotten Password page: nonexistent_99999@example.com
+2026-12-26 15:31:16 INFO  [TestNG-test-ParallelTests-3] BaseTest - Closing browser
+2026-12-26 15:31:17 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:31:17 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:31:18 INFO  [TestNG-test-ParallelTests-2] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:31:18 INFO  [TestNG-test-ParallelTests-2] Log - Opening My Account dropdown
+2026-12-26 15:31:18 INFO  [TestNG-test-ParallelTests-2] Log - Selecting My Account option: Register
+2026-12-26 15:31:18 INFO  [TestNG-test-ParallelTests-2] Log - Entering First Name: Jane
+2026-12-26 15:31:18 INFO  [TestNG-test-ParallelTests-1] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:31:18 INFO  [TestNG-test-ParallelTests-1] Log - Switching currency to: EUR
+2026-12-26 15:31:18 INFO  [TestNG-test-ParallelTests-2] Log - Entering Last Name: Doe
+2026-12-26 15:31:18 INFO  [TestNG-test-ParallelTests-2] Log - Entering E-Mail: invalid@
+2026-12-26 15:31:18 INFO  [TestNG-test-ParallelTests-2] Log - Entering Password
+2026-12-26 15:31:18 INFO  [TestNG-test-ParallelTests-2] Log - Setting Newsletter subscription to: false
+2026-12-26 15:31:18 INFO  [TestNG-test-ParallelTests-2] Log - Setting Privacy Policy agreement to: true
+2026-12-26 15:31:18 INFO  [TestNG-test-ParallelTests-2] Log - Submitting registration form
+2026-12-26 15:31:19 INFO  [TestNG-test-ParallelTests-2] Log - Entering First Name: Jane
+2026-12-26 15:31:19 INFO  [TestNG-test-ParallelTests-2] Log - Entering Last Name: Doe
+2026-12-26 15:31:19 INFO  [TestNG-test-ParallelTests-2] Log - Entering E-Mail: a@b
+2026-12-26 15:31:19 INFO  [TestNG-test-ParallelTests-2] Log - Entering Password
+2026-12-26 15:31:19 INFO  [TestNG-test-ParallelTests-2] Log - Setting Newsletter subscription to: false
+2026-12-26 15:31:19 INFO  [TestNG-test-ParallelTests-2] Log - Setting Privacy Policy agreement to: true
+2026-12-26 15:31:19 INFO  [TestNG-test-ParallelTests-2] Log - Submitting registration form
+2026-12-26 15:31:19 INFO  [TestNG-test-ParallelTests-2] BaseTest - Closing browser
+2026-12-26 15:31:19 ERROR [TestNG-test-ParallelTests-1] Log - java.lang.AssertionError: expected [true] but found [false]
+2026-12-26 15:31:19 INFO  [TestNG-test-ParallelTests-1] Log - Failure Reason: expected [true] but found [false]
+2026-12-26 15:31:20 ERROR [TestNG-test-ParallelTests-1] Log - Screenshot captured at failure
+2026-12-26 15:31:20 INFO  [TestNG-test-ParallelTests-1] BaseTest - Closing browser
+2026-12-26 15:31:20 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:31:20 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:31:20 INFO  [TestNG-test-ParallelTests-3] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:31:20 INFO  [TestNG-test-ParallelTests-3] Log - Opening My Account dropdown
+2026-12-26 15:31:20 INFO  [TestNG-test-ParallelTests-3] Log - Selecting My Account option: Login
+2026-12-26 15:31:21 INFO  [TestNG-test-ParallelTests-3] Log - Clicking Forgotten Password link
+2026-12-26 15:31:21 INFO  [TestNG-test-ParallelTests-1] BaseTest - Failure Playwright trace saved: reports\Execution_20261226_153106\Traces\verifyCurrencySwitchingUpdatesPrices_20261226_153120_trace.zip
+2026-12-26 15:31:21 INFO  [TestNG-test-ParallelTests-3] Log - Submitting email on Forgotten Password page: invalid@
+2026-12-26 15:31:21 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:31:21 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:31:22 INFO  [TestNG-test-ParallelTests-3] BaseTest - Closing browser
+2026-12-26 15:31:22 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:31:22 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:31:22 INFO  [TestNG-test-ParallelTests-2] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:31:22 INFO  [TestNG-test-ParallelTests-2] Log - Opening My Account dropdown
+2026-12-26 15:31:23 INFO  [TestNG-test-ParallelTests-2] Log - Selecting My Account option: Register
+2026-12-26 15:31:23 INFO  [TestNG-test-ParallelTests-2] Log - Entering First Name: mMocthcfTPOLehvCBcvzbQIqQBjMbJsXn
+2026-12-26 15:31:23 INFO  [TestNG-test-ParallelTests-2] Log - Entering Last Name: mMocthcfTPOLehvCBcvzbQIqQBjMbJsXn
+2026-12-26 15:31:23 INFO  [TestNG-test-ParallelTests-2] Log - Entering E-Mail: bnd_6f126938@example.com
+2026-12-26 15:31:23 INFO  [TestNG-test-ParallelTests-2] Log - Entering Password
+2026-12-26 15:31:23 INFO  [TestNG-test-ParallelTests-2] Log - Setting Newsletter subscription to: false
+2026-12-26 15:31:23 INFO  [TestNG-test-ParallelTests-2] Log - Setting Privacy Policy agreement to: true
+2026-12-26 15:31:23 INFO  [TestNG-test-ParallelTests-2] Log - Submitting registration form
+2026-12-26 15:31:24 INFO  [TestNG-test-ParallelTests-2] BaseTest - Closing browser
+2026-12-26 15:31:25 INFO  [TestNG-test-ParallelTests-1] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:31:25 INFO  [TestNG-test-ParallelTests-1] BaseTest - Closing browser
+2026-12-26 15:31:25 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:31:25 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:31:25 INFO  [TestNG-test-ParallelTests-3] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:31:25 INFO  [TestNG-test-ParallelTests-3] Log - Opening My Account dropdown
+2026-12-26 15:31:25 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:31:25 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:31:25 INFO  [TestNG-test-ParallelTests-3] Log - Selecting My Account option: Login
+2026-12-26 15:31:26 INFO  [TestNG-test-ParallelTests-3] Log - Clicking Forgotten Password link
+2026-12-26 15:31:26 INFO  [TestNG-test-ParallelTests-3] Log - Submitting email on Forgotten Password page: 
+2026-12-26 15:31:26 INFO  [TestNG-test-ParallelTests-3] BaseTest - Closing browser
+2026-12-26 15:31:27 INFO  [TestNG-test-ParallelTests-2] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:31:27 INFO  [TestNG-test-ParallelTests-2] Log - Opening My Account dropdown
+2026-12-26 15:31:28 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:31:28 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:31:28 INFO  [TestNG-test-ParallelTests-2] Log - Selecting My Account option: Register
+2026-12-26 15:31:28 INFO  [TestNG-test-ParallelTests-1] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:31:28 INFO  [TestNG-test-ParallelTests-2] Log - Entering First Name: Alice
+2026-12-26 15:31:28 INFO  [TestNG-test-ParallelTests-2] Log - Entering Last Name: Walker
+2026-12-26 15:31:28 INFO  [TestNG-test-ParallelTests-2] Log - Entering E-Mail: ocreg_79b1c3ca@example.com
+2026-12-26 15:31:28 INFO  [TestNG-test-ParallelTests-1] Log - Opening My Account dropdown
+2026-12-26 15:31:28 INFO  [TestNG-test-ParallelTests-2] Log - Entering Password
+2026-12-26 15:31:28 INFO  [TestNG-test-ParallelTests-2] Log - Setting Newsletter subscription to: true
+2026-12-26 15:31:28 INFO  [TestNG-test-ParallelTests-2] Log - Setting Privacy Policy agreement to: true
+2026-12-26 15:31:28 INFO  [TestNG-test-ParallelTests-1] Log - Selecting My Account option: Login
+2026-12-26 15:31:28 INFO  [TestNG-test-ParallelTests-2] Log - Submitting registration form
+2026-12-26 15:31:29 INFO  [TestNG-test-ParallelTests-1] Log - Clicking store logo to navigate to Home page
+2026-12-26 15:31:29 INFO  [TestNG-test-ParallelTests-2] Log - Clicking Continue on registration success page
+2026-12-26 15:31:29 INFO  [TestNG-test-ParallelTests-1] BaseTest - Closing browser
+2026-12-26 15:31:30 INFO  [TestNG-test-ParallelTests-2] BaseTest - Closing browser
+2026-12-26 15:31:30 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:31:30 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:31:30 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:31:30 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:31:30 INFO  [TestNG-test-ParallelTests-3] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:31:30 INFO  [TestNG-test-ParallelTests-3] Log - Opening My Account dropdown
+2026-12-26 15:31:31 INFO  [TestNG-test-ParallelTests-3] Log - Selecting My Account option: Login
+2026-12-26 15:31:31 INFO  [TestNG-test-ParallelTests-3] Log - Clicking Forgotten Password link
+2026-12-26 15:31:31 INFO  [TestNG-test-ParallelTests-3] Log - Clicking Back on Forgotten Password page
+2026-12-26 15:31:32 INFO  [TestNG-test-ParallelTests-3] BaseTest - Closing browser
+2026-12-26 15:31:33 INFO  [TestNG-test-ParallelTests-1] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:31:33 INFO  [TestNG-test-ParallelTests-2] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:31:33 INFO  [TestNG-test-ParallelTests-2] Log - Opening My Account dropdown
+2026-12-26 15:31:33 INFO  [TestNG-test-ParallelTests-1] BaseTest - Closing browser
+2026-12-26 15:31:33 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:31:33 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:31:33 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:31:33 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:31:33 INFO  [TestNG-test-ParallelTests-2] Log - Selecting My Account option: Register
+2026-12-26 15:31:34 INFO  [TestNG-test-ParallelTests-2] Log - Entering First Name: Bob
+2026-12-26 15:31:34 INFO  [TestNG-test-ParallelTests-2] Log - Entering Last Name: Miller
+2026-12-26 15:31:34 INFO  [TestNG-test-ParallelTests-2] Log - Entering E-Mail: ocreg_ce2972cc@example.com
+2026-12-26 15:31:34 INFO  [TestNG-test-ParallelTests-2] Log - Entering Password
+2026-12-26 15:31:34 INFO  [TestNG-test-ParallelTests-2] Log - Setting Newsletter subscription to: false
+2026-12-26 15:31:34 INFO  [TestNG-test-ParallelTests-2] Log - Setting Privacy Policy agreement to: true
+2026-12-26 15:31:34 INFO  [TestNG-test-ParallelTests-2] Log - Submitting registration form
+2026-12-26 15:31:35 INFO  [TestNG-test-ParallelTests-2] Log - Clicking Continue on registration success page
+2026-12-26 15:31:35 INFO  [TestNG-test-ParallelTests-2] BaseTest - Closing browser
+2026-12-26 15:31:36 INFO  [TestNG-test-ParallelTests-3] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:31:36 INFO  [TestNG-test-ParallelTests-3] Log - Opening My Account dropdown
+2026-12-26 15:31:36 INFO  [TestNG-test-ParallelTests-1] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:31:36 INFO  [TestNG-test-ParallelTests-1] Log - Clicking hero carousel indicator index: 1
+2026-12-26 15:31:36 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:31:36 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:31:36 INFO  [TestNG-test-ParallelTests-3] Log - Selecting My Account option: Register
+2026-12-26 15:31:37 INFO  [TestNG-test-ParallelTests-3] Log - Entering First Name: Pwd
+2026-12-26 15:31:37 INFO  [TestNG-test-ParallelTests-3] Log - Entering Last Name: Reset
+2026-12-26 15:31:37 INFO  [TestNG-test-ParallelTests-3] Log - Entering E-Mail: pwdreset_43b97334@example.com
+2026-12-26 15:31:37 INFO  [TestNG-test-ParallelTests-3] Log - Entering Password
+2026-12-26 15:31:37 INFO  [TestNG-test-ParallelTests-3] Log - Setting Newsletter subscription to: false
+2026-12-26 15:31:37 INFO  [TestNG-test-ParallelTests-3] Log - Setting Privacy Policy agreement to: true
+2026-12-26 15:31:37 INFO  [TestNG-test-ParallelTests-3] Log - Submitting registration form
+2026-12-26 15:31:37 INFO  [TestNG-test-ParallelTests-1] Log - Clicking next arrow on manufacturer carousel
+2026-12-26 15:31:37 INFO  [TestNG-test-ParallelTests-1] BaseTest - Closing browser
+2026-12-26 15:31:38 INFO  [TestNG-test-ParallelTests-3] Log - Opening My Account dropdown
+2026-12-26 15:31:38 INFO  [TestNG-test-ParallelTests-3] Log - Selecting My Account option: Logout
+2026-12-26 15:31:38 INFO  [TestNG-test-ParallelTests-3] Log - Opening My Account dropdown
+2026-12-26 15:31:38 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:31:38 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:31:38 INFO  [TestNG-test-ParallelTests-3] Log - Selecting My Account option: Login
+2026-12-26 15:31:38 INFO  [TestNG-test-ParallelTests-2] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:31:38 INFO  [TestNG-test-ParallelTests-2] Log - Opening My Account dropdown
+2026-12-26 15:31:39 INFO  [TestNG-test-ParallelTests-3] Log - Clicking Forgotten Password link
+2026-12-26 15:31:39 INFO  [TestNG-test-ParallelTests-2] Log - Selecting My Account option: Register
+2026-12-26 15:31:39 INFO  [TestNG-test-ParallelTests-3] Log - Submitting email on Forgotten Password page: pwdreset_43b97334@example.com
+2026-12-26 15:31:39 INFO  [TestNG-test-ParallelTests-2] Log - Entering First Name: Alice
+2026-12-26 15:31:39 INFO  [TestNG-test-ParallelTests-2] Log - Entering Last Name: Walker
+2026-12-26 15:31:39 INFO  [TestNG-test-ParallelTests-2] Log - Entering E-Mail: pwtest_1797391640970@example.com
+2026-12-26 15:31:39 INFO  [TestNG-test-ParallelTests-2] Log - Entering Password
+2026-12-26 15:31:39 INFO  [TestNG-test-ParallelTests-2] Log - Setting Newsletter subscription to: false
+2026-12-26 15:31:39 INFO  [TestNG-test-ParallelTests-3] BaseTest - Closing browser
+2026-12-26 15:31:39 INFO  [TestNG-test-ParallelTests-2] Log - Setting Privacy Policy agreement to: true
+2026-12-26 15:31:40 INFO  [TestNG-test-ParallelTests-2] Log - Submitting registration form
+2026-12-26 15:31:40 INFO  [TestNG-test-ParallelTests-2] BaseTest - Closing browser
+2026-12-26 15:31:40 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:31:40 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:31:40 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:31:40 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:31:41 INFO  [TestNG-test-ParallelTests-1] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:31:41 INFO  [TestNG-test-ParallelTests-1] Log - Searching for product: MacBook
+2026-12-26 15:31:41 INFO  [TestNG-test-ParallelTests-1] Log - Opening product from search results: MacBook
+2026-12-26 15:31:42 INFO  [TestNG-test-ParallelTests-1] BaseTest - Closing browser
+2026-12-26 15:31:43 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:31:43 INFO  [TestNG-test-ParallelTests-2] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:31:43 INFO  [TestNG-test-ParallelTests-2] Log - Opening My Account dropdown
+2026-12-26 15:31:43 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:31:43 INFO  [TestNG-test-ParallelTests-3] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:31:43 INFO  [TestNG-test-ParallelTests-3] Log - Hovering category dropdown: Desktops
+2026-12-26 15:31:43 INFO  [TestNG-test-ParallelTests-2] Log - Selecting My Account option: Register
+2026-12-26 15:31:44 INFO  [TestNG-test-ParallelTests-3] Log - Clicking Show All for category: Desktops
+2026-12-26 15:31:44 INFO  [TestNG-test-ParallelTests-2] Log - Entering First Name: Jane
+2026-12-26 15:31:44 INFO  [TestNG-test-ParallelTests-2] Log - Entering Last Name: Doe
+2026-12-26 15:31:44 INFO  [TestNG-test-ParallelTests-2] Log - Entering E-Mail: ocreg_b03101a7@example.com
+2026-12-26 15:31:44 INFO  [TestNG-test-ParallelTests-2] Log - Entering Password
+2026-12-26 15:31:44 INFO  [TestNG-test-ParallelTests-2] Log - Setting Newsletter subscription to: false
+2026-12-26 15:31:44 INFO  [TestNG-test-ParallelTests-2] Log - Setting Privacy Policy agreement to: false
+2026-12-26 15:31:44 INFO  [TestNG-test-ParallelTests-2] Log - Submitting registration form
+2026-12-26 15:31:44 INFO  [TestNG-test-ParallelTests-3] Log - Clicking Home icon in breadcrumb
+2026-12-26 15:31:44 INFO  [TestNG-test-ParallelTests-2] BaseTest - Closing browser
+2026-12-26 15:31:45 INFO  [TestNG-test-ParallelTests-3] BaseTest - Closing browser
+2026-12-26 15:31:45 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:31:45 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:31:46 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:31:46 INFO  [TestNG-test-ParallelTests-1] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:31:46 INFO  [TestNG-test-ParallelTests-1] Log - Searching for product: MacBook
+2026-12-26 15:31:46 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:31:46 INFO  [TestNG-test-ParallelTests-1] BaseTest - Closing browser
+2026-12-26 15:31:48 INFO  [TestNG-test-ParallelTests-2] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:31:48 INFO  [TestNG-test-ParallelTests-2] Log - Opening My Account dropdown
+2026-12-26 15:31:48 INFO  [TestNG-test-ParallelTests-2] Log - Selecting My Account option: Register
+2026-12-26 15:31:48 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:31:48 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:31:48 INFO  [TestNG-test-ParallelTests-2] Log - Entering First Name: 
+2026-12-26 15:31:48 INFO  [TestNG-test-ParallelTests-2] Log - Entering Last Name: 
+2026-12-26 15:31:48 INFO  [TestNG-test-ParallelTests-2] Log - Entering E-Mail: 
+2026-12-26 15:31:49 INFO  [TestNG-test-ParallelTests-2] Log - Entering Password
+2026-12-26 15:31:49 INFO  [TestNG-test-ParallelTests-3] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:31:49 INFO  [TestNG-test-ParallelTests-2] Log - Setting Newsletter subscription to: false
+2026-12-26 15:31:49 INFO  [TestNG-test-ParallelTests-2] Log - Setting Privacy Policy agreement to: false
+2026-12-26 15:31:49 INFO  [TestNG-test-ParallelTests-3] Log - Hovering category dropdown: Desktops
+2026-12-26 15:31:49 INFO  [TestNG-test-ParallelTests-2] Log - Submitting registration form
+2026-12-26 15:31:49 INFO  [TestNG-test-ParallelTests-2] BaseTest - Closing browser
+2026-12-26 15:31:49 INFO  [TestNG-test-ParallelTests-3] Log - Clicking Show All for category: Desktops
+2026-12-26 15:31:49 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:31:49 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:31:49 INFO  [TestNG-test-ParallelTests-3] BaseTest - Closing browser
+2026-12-26 15:31:50 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:31:50 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:31:51 INFO  [TestNG-test-ParallelTests-1] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:31:51 INFO  [TestNG-test-ParallelTests-1] Log - Searching for product: Mac
+2026-12-26 15:31:52 INFO  [TestNG-test-ParallelTests-1] BaseTest - Closing browser
+2026-12-26 15:31:52 INFO  [TestNG-test-ParallelTests-2] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:31:52 INFO  [TestNG-test-ParallelTests-2] Log - Opening My Account dropdown
+2026-12-26 15:31:52 INFO  [TestNG-test-ParallelTests-2] Log - Selecting My Account option: Register
+2026-12-26 15:31:52 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:31:52 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:31:53 INFO  [TestNG-test-ParallelTests-2] Log - Entering First Name: Mark
+2026-12-26 15:31:53 INFO  [TestNG-test-ParallelTests-2] Log - Entering Last Name: Stone
+2026-12-26 15:31:53 INFO  [TestNG-test-ParallelTests-2] Log - Entering E-Mail: ocreg_da88aa66@example.com
+2026-12-26 15:31:53 INFO  [TestNG-test-ParallelTests-2] Log - Entering Password
+2026-12-26 15:31:53 INFO  [TestNG-test-ParallelTests-2] Log - Setting Newsletter subscription to: false
+2026-12-26 15:31:53 INFO  [TestNG-test-ParallelTests-2] Log - Setting Privacy Policy agreement to: true
+2026-12-26 15:31:53 INFO  [TestNG-test-ParallelTests-2] Log - Submitting registration form
+2026-12-26 15:31:53 INFO  [TestNG-test-ParallelTests-3] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:31:53 INFO  [TestNG-test-ParallelTests-2] BaseTest - Closing browser
+2026-12-26 15:31:53 INFO  [TestNG-test-ParallelTests-3] Log - Hovering category dropdown: Desktops
+2026-12-26 15:31:54 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:31:54 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:31:54 INFO  [TestNG-test-ParallelTests-3] Log - Selecting subcategory: Mac
+2026-12-26 15:31:54 INFO  [TestNG-test-ParallelTests-3] BaseTest - Closing browser
+2026-12-26 15:31:55 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:31:55 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:31:55 INFO  [TestNG-test-ParallelTests-1] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:31:55 INFO  [TestNG-test-ParallelTests-1] Log - Searching for product: IPHONE
+2026-12-26 15:31:56 INFO  [TestNG-test-ParallelTests-1] BaseTest - Closing browser
+2026-12-26 15:31:57 INFO  [TestNG-test-ParallelTests-2] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:31:57 INFO  [TestNG-test-ParallelTests-2] Log - Opening My Account dropdown
+2026-12-26 15:31:57 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:31:57 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:31:57 INFO  [TestNG-test-ParallelTests-2] Log - Selecting My Account option: Register
+2026-12-26 15:31:58 INFO  [TestNG-test-ParallelTests-2] Log - Entering First Name:    
+2026-12-26 15:31:58 INFO  [TestNG-test-ParallelTests-2] Log - Entering Last Name:    
+2026-12-26 15:31:58 INFO  [TestNG-test-ParallelTests-2] Log - Entering E-Mail: ws_408665df@example.com
+2026-12-26 15:31:58 INFO  [TestNG-test-ParallelTests-2] Log - Entering Password
+2026-12-26 15:31:58 INFO  [TestNG-test-ParallelTests-2] Log - Setting Newsletter subscription to: false
+2026-12-26 15:31:58 INFO  [TestNG-test-ParallelTests-2] Log - Setting Privacy Policy agreement to: true
+2026-12-26 15:31:58 INFO  [TestNG-test-ParallelTests-2] Log - Submitting registration form
+2026-12-26 15:31:58 INFO  [TestNG-test-ParallelTests-3] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:31:58 INFO  [TestNG-test-ParallelTests-2] BaseTest - Closing browser
+2026-12-26 15:31:58 INFO  [TestNG-test-ParallelTests-3] Log - Hovering category dropdown: Desktops
+2026-12-26 15:31:59 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:31:59 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:31:59 INFO  [TestNG-test-ParallelTests-3] Log - Selecting subcategory: PC
+2026-12-26 15:31:59 INFO  [TestNG-test-ParallelTests-3] BaseTest - Closing browser
+2026-12-26 15:32:00 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:32:00 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:32:00 INFO  [TestNG-test-ParallelTests-1] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:32:00 INFO  [TestNG-test-ParallelTests-1] Log - Searching for product: MacBook
+2026-12-26 15:32:01 INFO  [TestNG-test-ParallelTests-1] BaseTest - Closing browser
+2026-12-26 15:32:01 INFO  [TestNG-test-ParallelTests-2] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:32:01 INFO  [TestNG-test-ParallelTests-2] Log - Opening featured product: Apple Cinema 30"
+2026-12-26 15:32:02 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:32:02 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:32:03 INFO  [TestNG-test-ParallelTests-3] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:32:03 INFO  [TestNG-test-ParallelTests-3] Log - Navigating to direct category: Tablets
+2026-12-26 15:32:03 INFO  [TestNG-test-ParallelTests-2] Log - Clicking Add to Cart on Product Details page
+2026-12-26 15:32:03 INFO  [TestNG-test-ParallelTests-2] BaseTest - Closing browser
+2026-12-26 15:32:03 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:32:03 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:32:03 INFO  [TestNG-test-ParallelTests-3] BaseTest - Closing browser
+2026-12-26 15:32:05 INFO  [TestNG-test-ParallelTests-1] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:32:05 INFO  [TestNG-test-ParallelTests-1] Log - Searching for product: xyznonexistent123
+2026-12-26 15:32:05 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:32:05 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:32:06 INFO  [TestNG-test-ParallelTests-1] BaseTest - Closing browser
+2026-12-26 15:32:06 INFO  [TestNG-test-ParallelTests-2] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:32:06 INFO  [TestNG-test-ParallelTests-2] Log - Opening featured product: MacBook
+2026-12-26 15:32:06 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:32:06 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:32:07 INFO  [TestNG-test-ParallelTests-2] Log - Opening product image gallery lightbox
+2026-12-26 15:32:07 INFO  [TestNG-test-ParallelTests-2] Log - Advancing to next gallery image
+2026-12-26 15:32:07 INFO  [TestNG-test-ParallelTests-2] Log - Closing image gallery lightbox
+2026-12-26 15:32:07 INFO  [TestNG-test-ParallelTests-2] BaseTest - Closing browser
+2026-12-26 15:32:08 INFO  [TestNG-test-ParallelTests-3] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:32:08 INFO  [TestNG-test-ParallelTests-3] Log - Navigating to direct category: Phones & PDAs
+2026-12-26 15:32:08 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:32:08 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:32:09 INFO  [TestNG-test-ParallelTests-3] BaseTest - Closing browser
+2026-12-26 15:32:09 INFO  [TestNG-test-ParallelTests-1] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:32:09 INFO  [TestNG-test-ParallelTests-1] Log - Searching for product: @#$%^&*
+2026-12-26 15:32:09 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:32:09 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:32:10 INFO  [TestNG-test-ParallelTests-1] BaseTest - Closing browser
+2026-12-26 15:32:11 INFO  [TestNG-test-ParallelTests-2] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:32:11 INFO  [TestNG-test-ParallelTests-2] Log - Clicking store logo to navigate to Home page
+2026-12-26 15:32:11 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:32:11 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:32:12 INFO  [TestNG-test-ParallelTests-2] Log - Opening featured product: MacBook
+2026-12-26 15:32:12 INFO  [TestNG-test-ParallelTests-3] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:32:12 INFO  [TestNG-test-ParallelTests-3] Log - Hovering category dropdown: Desktops
+2026-12-26 15:32:12 INFO  [TestNG-test-ParallelTests-2] Log - Entering raw quantity: 0
+2026-12-26 15:32:12 INFO  [TestNG-test-ParallelTests-2] Log - Clicking Add to Cart on Product Details page
+2026-12-26 15:32:12 INFO  [TestNG-test-ParallelTests-3] Log - Clicking Show All for category: Desktops
+2026-12-26 15:32:12 INFO  [TestNG-test-ParallelTests-2] Log - Clicking store logo to navigate to Home page
+2026-12-26 15:32:13 INFO  [TestNG-test-ParallelTests-2] Log - Opening featured product: MacBook
+2026-12-26 15:32:13 INFO  [TestNG-test-ParallelTests-3] Log - Sorting category listing by: Name (A - Z)
+2026-12-26 15:32:13 INFO  [TestNG-test-ParallelTests-2] Log - Entering raw quantity: -2
+2026-12-26 15:32:13 INFO  [TestNG-test-ParallelTests-2] Log - Clicking Add to Cart on Product Details page
+2026-12-26 15:32:14 INFO  [TestNG-test-ParallelTests-2] Log - Clicking store logo to navigate to Home page
+2026-12-26 15:32:14 INFO  [TestNG-test-ParallelTests-3] Log - Sorting category listing by: Price (Low > High)
+2026-12-26 15:32:14 INFO  [TestNG-test-ParallelTests-2] Log - Opening featured product: MacBook
+2026-12-26 15:32:14 INFO  [TestNG-test-ParallelTests-3] Log - Sorting category listing by: Rating (Highest)
+2026-12-26 15:32:15 INFO  [TestNG-test-ParallelTests-1] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:32:15 INFO  [TestNG-test-ParallelTests-2] Log - Entering raw quantity: abc
+2026-12-26 15:32:15 INFO  [TestNG-test-ParallelTests-1] Log - Searching for product: 
+2026-12-26 15:32:15 INFO  [TestNG-test-ParallelTests-2] Log - Clicking Add to Cart on Product Details page
+2026-12-26 15:32:15 INFO  [TestNG-test-ParallelTests-2] BaseTest - Closing browser
+2026-12-26 15:32:15 INFO  [TestNG-test-ParallelTests-3] Log - Sorting category listing by: Model (A - Z)
+2026-12-26 15:32:15 INFO  [TestNG-test-ParallelTests-1] BaseTest - Closing browser
+2026-12-26 15:32:15 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:32:15 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:32:16 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:32:16 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:32:16 INFO  [TestNG-test-ParallelTests-3] BaseTest - Closing browser
+2026-12-26 15:32:16 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:32:16 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:32:18 INFO  [TestNG-test-ParallelTests-2] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:32:18 INFO  [TestNG-test-ParallelTests-2] Log - Opening featured product: Canon EOS 5D
+2026-12-26 15:32:18 INFO  [TestNG-test-ParallelTests-1] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:32:18 INFO  [TestNG-test-ParallelTests-1] Log - Searching for product: MacBook
+2026-12-26 15:32:19 INFO  [TestNG-test-ParallelTests-2] Log - Clicking Add to Cart on Product Details page
+2026-12-26 15:32:19 INFO  [TestNG-test-ParallelTests-1] Log - Switching search results to List view
+2026-12-26 15:32:19 INFO  [TestNG-test-ParallelTests-2] BaseTest - Closing browser
+2026-12-26 15:32:19 INFO  [TestNG-test-ParallelTests-1] Log - Switching search results to Grid view
+2026-12-26 15:32:20 INFO  [TestNG-test-ParallelTests-1] Log - Sorting search results by: Price (Low > High)
+2026-12-26 15:32:20 INFO  [TestNG-test-ParallelTests-3] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:32:20 INFO  [TestNG-test-ParallelTests-3] Log - Hovering category dropdown: Desktops
+2026-12-26 15:32:20 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:32:20 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:32:20 INFO  [TestNG-test-ParallelTests-1] Log - Setting search results limit to: 25
+2026-12-26 15:32:20 INFO  [TestNG-test-ParallelTests-3] Log - Clicking Show All for category: Desktops
+2026-12-26 15:32:20 INFO  [TestNG-test-ParallelTests-1] BaseTest - Closing browser
+2026-12-26 15:32:20 INFO  [TestNG-test-ParallelTests-3] Log - Switching category listing to List view
+2026-12-26 15:32:21 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:32:21 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:32:21 INFO  [TestNG-test-ParallelTests-3] Log - Switching category listing to Grid view
+2026-12-26 15:32:21 INFO  [TestNG-test-ParallelTests-3] Log - Clicking pagination link: 2
+2026-12-26 15:32:21 INFO  [TestNG-test-ParallelTests-3] Log - Selecting category display limit: 25
+2026-12-26 15:32:22 INFO  [TestNG-test-ParallelTests-3] BaseTest - Closing browser
+2026-12-26 15:32:23 INFO  [TestNG-test-ParallelTests-2] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:32:23 INFO  [TestNG-test-ParallelTests-2] Log - Searching for product: MacBook
+2026-12-26 15:32:23 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:32:23 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:32:24 INFO  [TestNG-test-ParallelTests-2] Log - Opening product from search results: MacBook
+2026-12-26 15:32:24 INFO  [TestNG-test-ParallelTests-1] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:32:24 INFO  [TestNG-test-ParallelTests-1] Log - Searching for product: Intel
+2026-12-26 15:32:24 INFO  [TestNG-test-ParallelTests-2] Log - Opening Specification tab
+2026-12-26 15:32:24 INFO  [TestNG-test-ParallelTests-2] Log - Opening Reviews tab
+2026-12-26 15:32:25 INFO  [TestNG-test-ParallelTests-2] Log - Opening Description tab
+2026-12-26 15:32:25 INFO  [TestNG-test-ParallelTests-2] BaseTest - Closing browser
+2026-12-26 15:32:25 INFO  [TestNG-test-ParallelTests-1] Log - Refining search criteria: keyword=Intel, category=20
+2026-12-26 15:32:25 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:32:25 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:32:26 INFO  [TestNG-test-ParallelTests-1] BaseTest - Closing browser
+2026-12-26 15:32:26 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:32:26 INFO  [TestNG-test-ParallelTests-3] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:32:26 INFO  [TestNG-test-ParallelTests-3] Log - Searching for product: MacBook
+2026-12-26 15:32:26 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:32:27 INFO  [TestNG-test-ParallelTests-3] Log - Adding product to compare from search results: MacBook
+2026-12-26 15:32:28 INFO  [TestNG-test-ParallelTests-3] Log - Searching for product: iPhone
+2026-12-26 15:32:28 INFO  [TestNG-test-ParallelTests-2] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:32:28 INFO  [TestNG-test-ParallelTests-2] Log - Searching for product: iPhone
+2026-12-26 15:32:29 INFO  [TestNG-test-ParallelTests-3] Log - Adding product to compare from search results: iPhone
+2026-12-26 15:32:29 INFO  [TestNG-test-ParallelTests-2] Log - Opening product from search results: iPhone
+2026-12-26 15:32:30 INFO  [TestNG-test-ParallelTests-2] Log - Opening Reviews tab
+2026-12-26 15:32:30 INFO  [TestNG-test-ParallelTests-3] Log - Adding compared product to cart: MacBook
+2026-12-26 15:32:30 INFO  [TestNG-test-ParallelTests-2] Log - Opening Description tab
+2026-12-26 15:32:30 INFO  [TestNG-test-ParallelTests-2] BaseTest - Closing browser
+2026-12-26 15:32:30 INFO  [TestNG-test-ParallelTests-3] Log - Removing product from comparison: MacBook
+2026-12-26 15:32:30 INFO  [TestNG-test-ParallelTests-1] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:32:30 INFO  [TestNG-test-ParallelTests-1] Log - Opening My Account dropdown
+2026-12-26 15:32:30 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:32:30 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:32:30 INFO  [TestNG-test-ParallelTests-3] Log - Removing product from comparison: iPhone
+2026-12-26 15:32:31 INFO  [TestNG-test-ParallelTests-1] Log - Selecting My Account option: Register
+2026-12-26 15:32:31 INFO  [TestNG-test-ParallelTests-3] BaseTest - Closing browser
+2026-12-26 15:32:31 INFO  [TestNG-test-ParallelTests-1] Log - Entering First Name: Hallie
+2026-12-26 15:32:31 INFO  [TestNG-test-ParallelTests-1] Log - Entering Last Name: Pacheco
+2026-12-26 15:32:31 INFO  [TestNG-test-ParallelTests-1] Log - Entering E-Mail: chkval_7e9f3921@example.com
+2026-12-26 15:32:31 INFO  [TestNG-test-ParallelTests-1] Log - Entering Password
+2026-12-26 15:32:31 INFO  [TestNG-test-ParallelTests-1] Log - Setting Newsletter subscription to: false
+2026-12-26 15:32:31 INFO  [TestNG-test-ParallelTests-1] Log - Setting Privacy Policy agreement to: true
+2026-12-26 15:32:31 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:32:31 INFO  [TestNG-test-ParallelTests-1] Log - Submitting registration form
+2026-12-26 15:32:31 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:32:32 INFO  [TestNG-test-ParallelTests-1] Log - Searching for product: iPhone
+2026-12-26 15:32:33 INFO  [TestNG-test-ParallelTests-1] Log - Opening product from search results: iPhone
+2026-12-26 15:32:33 INFO  [TestNG-test-ParallelTests-2] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:32:33 INFO  [TestNG-test-ParallelTests-2] Log - Opening featured product: Apple Cinema 30"
+2026-12-26 15:32:33 INFO  [TestNG-test-ParallelTests-1] Log - Setting product quantity to: 1
+2026-12-26 15:32:33 INFO  [TestNG-test-ParallelTests-1] Log - Clicking Add to Cart on Product Details page
+2026-12-26 15:32:34 INFO  [TestNG-test-ParallelTests-1] Log - Clicking top-bar Shopping Cart link
+2026-12-26 15:32:34 INFO  [TestNG-test-ParallelTests-2] BaseTest - Closing browser
+2026-12-26 15:32:34 INFO  [TestNG-test-ParallelTests-1] Log - Clicking Checkout button on Shopping Cart page
+2026-12-26 15:32:35 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:32:35 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:32:35 INFO  [TestNG-test-ParallelTests-3] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:32:35 INFO  [TestNG-test-ParallelTests-3] Log - Searching for product: MacBook
+2026-12-26 15:32:35 INFO  [TestNG-test-ParallelTests-1] Log - Submitting empty logged-in shipping address to verify validation
+2026-12-26 15:32:36 INFO  [TestNG-test-ParallelTests-1] Log - Filling logged-in shipping address
+2026-12-26 15:32:36 INFO  [TestNG-test-ParallelTests-3] Log - Adding product to compare from search results: MacBook
+2026-12-26 15:32:36 INFO  [TestNG-test-ParallelTests-3] Log - Searching for product: iPhone
+2026-12-26 15:32:36 INFO  [TestNG-test-ParallelTests-1] BaseTest - Closing browser
+2026-12-26 15:32:37 INFO  [TestNG-test-ParallelTests-3] Log - Adding product to compare from search results: iPhone
+2026-12-26 15:32:37 INFO  [TestNG-test-ParallelTests-2] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:32:37 INFO  [TestNG-test-ParallelTests-2] Log - Opening featured product: MacBook
+2026-12-26 15:32:38 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:32:38 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:32:38 INFO  [TestNG-test-ParallelTests-3] BaseTest - Closing browser
+2026-12-26 15:32:38 INFO  [TestNG-test-ParallelTests-2] Log - Opening Reviews tab
+2026-12-26 15:32:38 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:32:38 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:32:38 INFO  [TestNG-test-ParallelTests-2] BaseTest - Closing browser
+2026-12-26 15:32:39 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:32:39 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:32:40 INFO  [TestNG-test-ParallelTests-1] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:32:40 INFO  [TestNG-test-ParallelTests-1] Log - Searching for product: iPhone
+2026-12-26 15:32:41 INFO  [TestNG-test-ParallelTests-3] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:32:41 INFO  [TestNG-test-ParallelTests-3] Log - Searching for product: MacBook
+2026-12-26 15:32:41 INFO  [TestNG-test-ParallelTests-1] Log - Opening product from search results: iPhone
+2026-12-26 15:32:42 INFO  [TestNG-test-ParallelTests-1] Log - Setting product quantity to: 1
+2026-12-26 15:32:42 INFO  [TestNG-test-ParallelTests-1] Log - Clicking Add to Cart on Product Details page
+2026-12-26 15:32:42 INFO  [TestNG-test-ParallelTests-3] Log - Adding product to compare from search results: MacBook
+2026-12-26 15:32:42 INFO  [TestNG-test-ParallelTests-3] Log - Searching for product: MacBook
+2026-12-26 15:32:43 INFO  [TestNG-test-ParallelTests-1] Log - Searching for product: MacBook
+2026-12-26 15:32:43 INFO  [TestNG-test-ParallelTests-2] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:32:43 INFO  [TestNG-test-ParallelTests-2] Log - Opening My Account dropdown
+2026-12-26 15:32:43 INFO  [TestNG-test-ParallelTests-1] Log - Opening product from search results: MacBook
+2026-12-26 15:32:43 INFO  [TestNG-test-ParallelTests-2] Log - Selecting My Account option: Register
+2026-12-26 15:32:43 INFO  [TestNG-test-ParallelTests-3] Log - Adding product to compare from search results: MacBook
+2026-12-26 15:32:44 INFO  [TestNG-test-ParallelTests-2] Log - Entering First Name: Peter
+2026-12-26 15:32:44 INFO  [TestNG-test-ParallelTests-1] Log - Setting product quantity to: 1
+2026-12-26 15:32:44 INFO  [TestNG-test-ParallelTests-1] Log - Clicking Add to Cart on Product Details page
+2026-12-26 15:32:44 INFO  [TestNG-test-ParallelTests-2] Log - Entering Last Name: Lynn
+2026-12-26 15:32:44 INFO  [TestNG-test-ParallelTests-2] Log - Entering E-Mail: addrcrud_27226ec2@example.com
+2026-12-26 15:32:44 INFO  [TestNG-test-ParallelTests-2] Log - Entering Password
+2026-12-26 15:32:44 INFO  [TestNG-test-ParallelTests-2] Log - Setting Newsletter subscription to: false
+2026-12-26 15:32:44 INFO  [TestNG-test-ParallelTests-2] Log - Setting Privacy Policy agreement to: true
+2026-12-26 15:32:44 INFO  [TestNG-test-ParallelTests-2] Log - Submitting registration form
+2026-12-26 15:32:44 INFO  [TestNG-test-ParallelTests-1] Log - Clicking top-bar Shopping Cart link
+2026-12-26 15:32:44 INFO  [TestNG-test-ParallelTests-3] Log - Searching for product: iPhone
+2026-12-26 15:32:45 INFO  [TestNG-test-ParallelTests-2] Log - Clicking Continue on registration success page
+2026-12-26 15:32:45 INFO  [TestNG-test-ParallelTests-3] Log - Adding product to compare from search results: iPhone
+2026-12-26 15:32:45 INFO  [TestNG-test-ParallelTests-3] Log - Searching for product: MacBook Air
+2026-12-26 15:32:45 INFO  [TestNG-test-ParallelTests-2] Log - Navigating to Address Book
+2026-12-26 15:32:45 INFO  [TestNG-test-ParallelTests-1] Log - Clicking Checkout button on Shopping Cart page
+2026-12-26 15:32:46 INFO  [TestNG-test-ParallelTests-2] Log - Clicking New Address button
+2026-12-26 15:32:46 INFO  [TestNG-test-ParallelTests-1] Log - Selecting Guest Checkout option
+2026-12-26 15:32:46 INFO  [TestNG-test-ParallelTests-1] Log - Filling guest checkout personal and shipping details
+2026-12-26 15:32:46 INFO  [TestNG-test-ParallelTests-2] Log - Saving address for city: London
+2026-12-26 15:32:47 INFO  [TestNG-test-ParallelTests-3] Log - Adding product to compare from search results: MacBook Air
+2026-12-26 15:32:47 INFO  [TestNG-test-ParallelTests-1] Log - Selecting Flat Rate Shipping Method
+2026-12-26 15:32:48 INFO  [TestNG-test-ParallelTests-3] Log - Searching for product: MacBook Pro
+2026-12-26 15:32:53 ERROR [TestNG-test-ParallelTests-2] Log - org.opentest4j.AssertionFailedError: Locator expected to contain text
+Error: element(s) not found
+Expected: Your address has been successfully added
+Received: - navigation:
+  - list:
+    - listitem:
+      - link "$ Currency ":
+        - /url: "#"
+        - strong: $
+        - text: Currency 
+    - listitem
+  - list:
+    - listitem:
+      - link "":
+        - /url: http://127.0.0.1:8081/index.php?route=information/contact&language=en-gb
+      - text: "123456789"
+    - listitem:
+      - link " My Account ":
+        - /url: http://127.0.0.1:8081/index.php?route=account/account&language=en-gb&customer_token=cdf8a4dfb246af839a2c9c53f3
+    - listitem:
+      - link " Wish List (0)":
+        - /url: http://127.0.0.1:8081/index.php?route=account/wishlist&language=en-gb&customer_token=cdf8a4dfb246af839a2c9c53f3
+    - listitem:
+      - link " Shopping Cart":
+        - /url: http://127.0.0.1:8081/index.php?route=checkout/cart&language=en-gb
+    - listitem:
+      - link " Checkout":
+        - /url: http://127.0.0.1:8081/index.php?route=checkout/checkout&language=en-gb
+- banner:
+  - link "Your Store":
+    - /url: http://127.0.0.1:8081/index.php?route=common/home&language=en-gb
+    - img "Your Store"
+  - textbox "Search"
+  - button ""
+  - button " 0 item(s) - $0.00"
+- main:
+  - navigation:
+    - list:
+      - listitem:
+        - link "Desktops":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=20
+      - listitem:
+        - link "Laptops & Notebooks":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=18
+      - listitem:
+        - link "Components":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=25
+      - listitem:
+        - link "Tablets":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=57
+      - listitem:
+        - link "Software":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=17
+      - listitem:
+        - link "Phones & PDAs":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=24
+      - listitem:
+        - link "Cameras":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=33
+      - listitem:
+        - link "MP3 Players":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=34
+  - list:
+    - listitem:
+      - link "":
+        - /url: http://127.0.0.1:8081/index.php?route=common/home&language=en-gb
+    - listitem:
+      - link "Account":
+        - /url: http://127.0.0.1:8081/index.php?route=account/account&language=en-gb&customer_token=cdf8a4dfb246af839a2c9c53f3
+    - listitem:
+      - link "Address Book":
+        - /url: http://127.0.0.1:8081/index.php?route=account/address&language=en-gb&customer_token=cdf8a4dfb246af839a2c9c53f3
+    - listitem:
+      - link "Add Address":
+        - /url: http://127.0.0.1:8081/index.php?route=account/address.form&language=en-gb&customer_token=cdf8a4dfb246af839a2c9c53f3
+  - heading "Add Address" [level=1]
+  - group:
+    - text: "* First Name"
+    - textbox "* First Name":
+      - /placeholder: First Name
+      - text: Oliver
+    - text: "* Last Name"
+    - textbox "* Last Name":
+      - /placeholder: Last Name
+      - text: Grant
+    - text: Company
+    - textbox "Company": Automation Ltd
+    - text: "* Address 1"
+    - textbox "* Address 1":
+      - /placeholder: Address 1
+      - text: 14 Fleet Street
+    - text: Address 2
+    - textbox "Address 2": Floor 2
+    - text: "* City"
+    - textbox "* City":
+      - /placeholder: City
+      - text: London
+    - text: "* Post Code"
+    - textbox "* Post Code":
+      - /placeholder: Post Code
+      - text: EC4Y 1AA
+    - text: "* Country"
+    - combobox "* Country":
+      - option "--- Please Select ---"
+      - option "Aaland Islands"
+      - option "Afghanistan"
+      - option "Albania"
+      - option "Algeria"
+      - option "American Samoa"
+      - option "Andorra"
+      - option "Angola"
+      - option "Anguilla"
+      - option "Antarctica"
+      - option "Antigua and Barbuda"
+      - option "Argentina"
+      - option "Armenia"
+      - option "Aruba"
+      - option "Ascension Island (British)"
+      - option "Australia"
+      - option "Austria"
+      - option "Azerbaijan"
+      - option "Bahamas"
+      - option "Bahrain"
+      - option "Bangladesh"
+      - option "Barbados"
+      - option "Belarus"
+      - option "Belgium"
+      - option "Belize"
+      - option "Benin"
+      - option "Bermuda"
+      - option "Bhutan"
+      - option "Bolivia"
+      - option "Bonaire, Sint Eustatius and Saba"
+      - option "Bosnia and Herzegovina"
+      - option "Botswana"
+      - option "Bouvet Island"
+      - option "Brazil"
+      - option "British Indian Ocean Territory"
+      - option "Brunei Darussalam"
+      - option "Bulgaria"
+      - option "Burkina Faso"
+      - option "Burundi"
+      - option "Cambodia"
+      - option "Cameroon"
+      - option "Canada"
+      - option "Canary Islands"
+      - option "Cape Verde"
+      - option "Cayman Islands"
+      - option "Central African Republic"
+      - option "Chad"
+      - option "Chile"
+      - option "China"
+      - option "Christmas Island"
+      - option "Cocos (Keeling) Islands"
+      - option "Colombia"
+      - option "Comoros"
+      - option "Congo"
+      - option "Cook Islands"
+      - option "Costa Rica"
+      - option "Cote D'Ivoire"
+      - option "Croatia"
+      - option "Cuba"
+      - option "Curacao"
+      - option "Cyprus"
+      - option "Czech Republic"
+      - option "Democratic Republic of Congo"
+      - option "Denmark"
+      - option "Djibouti"
+      - option "Dominica"
+      - option "Dominican Republic"
+      - option "East Timor"
+      - option "Ecuador"
+      - option "Egypt"
+      - option "El Salvador"
+      - option "Equatorial Guinea"
+      - option "Eritrea"
+      - option "Estonia"
+      - option "Ethiopia"
+      - option "Falkland Islands (Malvinas)"
+      - option "Faroe Islands"
+      - option "Fiji"
+      - option "Finland"
+      - option "France, Metropolitan"
+      - option "French Guiana"
+      - option "French Polynesia"
+      - option "French Southern Territories"
+      - option "FYROM"
+      - option "Gabon"
+      - option "Gambia"
+      - option "Georgia"
+      - option "Germany"
+      - option "Ghana"
+      - option "Gibraltar"
+      - option "Greece"
+      - option "Greenland"
+      - option "Grenada"
+      - option "Guadeloupe"
+      - option "Guam"
+      - option "Guatemala"
+      - option "Guernsey"
+      - option "Guinea"
+      - option "Guinea-Bissau"
+      - option "Guyana"
+      - option "Haiti"
+      - option "Heard and Mc Donald Islands"
+      - option "Honduras"
+      - option "Hong Kong"
+      - option "Hungary"
+      - option "Iceland"
+      - option "India"
+      - option "Indonesia"
+      - option "Iran (Islamic Republic of)"
+      - option "Iraq"
+      - option "Ireland"
+      - option "Isle of Man"
+      - option "Israel"
+      - option "Italy"
+      - option "Jamaica"
+      - option "Japan"
+      - option "Jersey"
+      - option "Jordan"
+      - option "Kazakhstan"
+      - option "Kenya"
+      - option "Kiribati"
+      - option "Kosovo, Republic of"
+      - option "Kuwait"
+      - option "Kyrgyzstan"
+      - option "Lao People's Democratic Republic"
+      - option "Latvia"
+      - option "Lebanon"
+      - option "Lesotho"
+      - option "Liberia"
+      - option "Libyan Arab Jamahiriya"
+      - option "Liechtenstein"
+      - option "Lithuania"
+      - option "Luxembourg"
+      - option "Macau"
+      - option "Madagascar"
+      - option "Malawi"
+      - option "Malaysia"
+      - option "Maldives"
+      - option "Mali"
+      - option "Malta"
+      - option "Marshall Islands"
+      - option "Martinique"
+      - option "Mauritania"
+      - option "Mauritius"
+      - option "Mayotte"
+      - option "Mexico"
+      - option "Micronesia, Federated States of"
+      - option "Moldova, Republic of"
+      - option "Monaco"
+      - option "Mongolia"
+      - option "Montenegro"
+      - option "Montserrat"
+      - option "Morocco"
+      - option "Mozambique"
+      - option "Myanmar"
+      - option "Namibia"
+      - option "Nauru"
+      - option "Nepal"
+      - option "Netherlands"
+      - option "Netherlands Antilles"
+      - option "New Caledonia"
+      - option "New Zealand"
+      - option "Nicaragua"
+      - option "Niger"
+      - option "Nigeria"
+      - option "Niue"
+      - option "Norfolk Island"
+      - option "North Korea"
+      - option "Northern Mariana Islands"
+      - option "Norway"
+      - option "Oman"
+      - option "Pakistan"
+      - option "Palau"
+      - option "Palestinian Territory, Occupied"
+      - option "Panama"
+      - option "Papua New Guinea"
+      - option "Paraguay"
+      - option "Peru"
+      - option "Philippines"
+      - option "Pitcairn"
+      - option "Poland"
+      - option "Portugal"
+      - option "Puerto Rico"
+      - option "Qatar"
+      - option "Reunion"
+      - option "România"
+      - option "Russian Federation"
+      - option "Rwanda"
+      - option "Saint Kitts and Nevis"
+      - option "Saint Lucia"
+      - option "Saint Vincent and the Grenadines"
+      - option "Samoa"
+      - option "San Marino"
+      - option "Sao Tome and Principe"
+      - option "Saudi Arabia"
+      - option "Senegal"
+      - option "Serbia"
+      - option "Seychelles"
+      - option "Sierra Leone"
+      - option "Singapore"
+      - option "Slovak Republic"
+      - option "Slovenia"
+      - option "Solomon Islands"
+      - option "Somalia"
+      - option "South Africa"
+      - option "South Georgia & South Sandwich Islands"
+      - option "South Korea"
+      - option "South Sudan"
+      - option "Spain"
+      - option "Sri Lanka"
+      - option "St. Barthelemy"
+      - option "St. Helena"
+      - option "St. Martin (French part)"
+      - option "St. Pierre and Miquelon"
+      - option "Sudan"
+      - option "Suriname"
+      - option "Svalbard and Jan Mayen Islands"
+      - option "Swaziland"
+      - option "Sweden"
+      - option "Switzerland"
+      - option "Syrian Arab Republic"
+      - option "Taiwan"
+      - option "Tajikistan"
+      - option "Tanzania, United Republic of"
+      - option "Thailand"
+      - option "Togo"
+      - option "Tokelau"
+      - option "Tonga"
+      - option "Trinidad and Tobago"
+      - option "Tristan da Cunha"
+      - option "Tunisia"
+      - option "Turkey"
+      - option "Turkmenistan"
+      - option "Turks and Caicos Islands"
+      - option "Tuvalu"
+      - option "Uganda"
+      - option "Ukraine"
+      - option "United Arab Emirates"
+      - option "United Kingdom" [selected]
+      - option "United States"
+      - option "United States Minor Outlying Islands"
+      - option "Uruguay"
+      - option "Uzbekistan"
+      - option "Vanuatu"
+      - option "Vatican City State (Holy See)"
+      - option "Venezuela"
+      - option "Viet Nam"
+      - option "Virgin Islands (British)"
+      - option "Virgin Islands (U.S.)"
+      - option "Wallis and Futuna Islands"
+      - option "Western Sahara"
+      - option "Yemen"
+      - option "Zambia"
+      - option "Zimbabwe"
+    - text: "* Region / State"
+    - combobox "* Region / State":
+      - option "--- Please Select ---"
+      - option "Aberdeen"
+      - option "Aberdeenshire"
+      - option "Anglesey"
+      - option "Angus"
+      - option "Argyll and Bute"
+      - option "Bedfordshire"
+      - option "Berkshire"
+      - option "Blaenau Gwent"
+      - option "Bridgend"
+      - option "Bristol"
+      - option "Buckinghamshire"
+      - option "Caerphilly"
+      - option "Cambridgeshire"
+      - option "Cardiff"
+      - option "Carmarthenshire"
+      - option "Ceredigion"
+      - option "Cheshire"
+      - option "Clackmannanshire"
+      - option "Conwy"
+      - option "Cornwall"
+      - option "County Antrim"
+      - option "County Armagh"
+      - option "County Down"
+      - option "County Fermanagh"
+      - option "County Londonderry"
+      - option "County Tyrone"
+      - option "Cumbria"
+      - option "Denbighshire"
+      - option "Derbyshire"
+      - option "Devon"
+      - option "Dorset"
+      - option "Dumfries and Galloway"
+      - option "Dundee"
+      - option "Durham"
+      - option "East Ayrshire"
+      - option "East Dunbartonshire"
+      - option "East Lothian"
+      - option "East Renfrewshire"
+      - option "East Riding of Yorkshire"
+      - option "East Sussex"
+      - option "Edinburgh"
+      - option "Essex"
+      - option "Falkirk"
+      - option "Fife"
+      - option "Flintshire"
+      - option "Glasgow"
+      - option "Gloucestershire"
+      - option "Greater London" [selected]
+      - option "Greater Manchester"
+      - option "Gwynedd"
+      - option "Hampshire"
+      - option "Herefordshire"
+      - option "Hertfordshire"
+      - option "Highlands"
+      - option "Inverclyde"
+      - option "Isle of Wight"
+      - option "Kent"
+      - option "Lancashire"
+      - option "Leicestershire"
+      - option "Lincolnshire"
+      - option "Merseyside"
+      - option "Merthyr Tydfil"
+      - option "Midlothian"
+      - option "Monmouthshire"
+      - option "Moray"
+      - option "Neath Port Talbot"
+      - option "Newport"
+      - option "Norfolk"
+      - option "North Ayrshire"
+      - option "North Lanarkshire"
+      - option "North Yorkshire"
+      - option "Northamptonshire"
+      - option "Northumberland"
+      - option "Nottinghamshire"
+      - option "Orkney Islands"
+      - option "Oxfordshire"
+      - option "Pembrokeshire"
+      - option "Perth and Kinross"
+      - option "Powys"
+      - option "Renfrewshire"
+      - option "Rhondda Cynon Taff"
+      - option "Rutland"
+      - option "Scottish Borders"
+      - option "Shetland Islands"
+      - option "Shropshire"
+      - option "Somerset"
+      - option "South Ayrshire"
+      - option "South Lanarkshire"
+      - option "South Yorkshire"
+      - option "Staffordshire"
+      - option "Stirling"
+      - option "Suffolk"
+      - option "Surrey"
+      - option "Swansea"
+      - option "Torfaen"
+      - option "Tyne and Wear"
+      - option "Vale of Glamorgan"
+      - option "Warwickshire"
+      - option "West Dunbartonshire"
+      - option "West Lothian"
+      - option "West Midlands"
+      - option "West Sussex"
+      - option "West Yorkshire"
+      - option "Western Isles"
+      - option "Wiltshire"
+      - option "Worcestershire"
+      - option "Wrexham"
+    - text: Default Address
+    - radio "Yes"
+    - text: "Yes"
+    - radio "No" [checked]
+    - text: "No"
+  - link "Back":
+    - /url: http://127.0.0.1:8081/index.php?route=account/address&language=en-gb&customer_token=cdf8a4dfb246af839a2c9c53f3
+  - button "" [disabled]
+  - complementary:
+    - link "My Account":
+      - /url: http://127.0.0.1:8081/index.php?route=account/account&language=en-gb&customer_token=cdf8a4dfb246af839a2c9c53f3
+    - link "Edit Account":
+      - /url: http://127.0.0.1:8081/index.php?route=account/edit&language=en-gb&customer_token=cdf8a4dfb246af839a2c9c53f3
+    - link "Password":
+      - /url: http://127.0.0.1:8081/index.php?route=account/password&language=en-gb&customer_token=cdf8a4dfb246af839a2c9c53f3
+    - link "Address Book":
+      - /url: http://127.0.0.1:8081/index.php?route=account/address&language=en-gb&customer_token=cdf8a4dfb246af839a2c9c53f3
+    - link "Wish List":
+      - /url: http://127.0.0.1:8081/index.php?route=account/wishlist&language=en-gb&customer_token=cdf8a4dfb246af839a2c9c53f3
+    - link "Order History":
+      - /url: http://127.0.0.1:8081/index.php?route=account/order&language=en-gb&customer_token=cdf8a4dfb246af839a2c9c53f3
+    - link "Downloads":
+      - /url: http://127.0.0.1:8081/index.php?route=account/download&language=en-gb&customer_token=cdf8a4dfb246af839a2c9c53f3
+    - link "Subscriptions":
+      - /url: http://127.0.0.1:8081/index.php?route=account/subscription&language=en-gb&customer_token=cdf8a4dfb246af839a2c9c53f3
+    - link "Reward Points":
+      - /url: http://127.0.0.1:8081/index.php?route=account/reward&language=en-gb&customer_token=cdf8a4dfb246af839a2c9c53f3
+    - link "Returns":
+      - /url: http://127.0.0.1:8081/index.php?route=account/returns&language=en-gb&customer_token=cdf8a4dfb246af839a2c9c53f3
+    - link "Transactions":
+      - /url: http://127.0.0.1:8081/index.php?route=account/transaction&language=en-gb&customer_token=cdf8a4dfb246af839a2c9c53f3
+    - link "Newsletter":
+      - /url: http://127.0.0.1:8081/index.php?route=account/newsletter&language=en-gb&customer_token=cdf8a4dfb246af839a2c9c53f3
+    - link "Logout":
+      - /url: http://127.0.0.1:8081/index.php?route=account/logout&language=en-gb
+- contentinfo:
+  - heading "Information" [level=5]
+  - list:
+    - listitem:
+      - link "Terms & Conditions":
+        - /url: http://127.0.0.1:8081/index.php?route=information/information&language=en-gb&information_id=2
+    - listitem:
+      - link "Delivery Information":
+        - /url: http://127.0.0.1:8081/index.php?route=information/information&language=en-gb&information_id=4
+    - listitem:
+      - link "About Us":
+        - /url: http://127.0.0.1:8081/index.php?route=information/information&language=en-gb&information_id=1
+    - listitem:
+      - link "Privacy Policy":
+        - /url: http://127.0.0.1:8081/index.php?route=information/information&language=en-gb&information_id=3
+  - heading "Customer Service" [level=5]
+  - list:
+    - listitem:
+      - link "Contact Us":
+        - /url: http://127.0.0.1:8081/index.php?route=information/contact&language=en-gb
+    - listitem:
+      - link "Returns":
+        - /url: http://127.0.0.1:8081/index.php?route=account/returns.add&language=en-gb
+    - listitem:
+      - link "Site Map":
+        - /url: http://127.0.0.1:8081/index.php?route=information/sitemap&language=en-gb
+  - heading "Extras" [level=5]
+  - list:
+    - listitem:
+      - link "Brands":
+        - /url: http://127.0.0.1:8081/index.php?route=product/manufacturer&language=en-gb
+    - listitem:
+      - link "Gift Certificates":
+        - /url: http://127.0.0.1:8081/index.php?route=checkout/voucher&language=en-gb
+    - listitem:
+      - link "Affiliate":
+        - /url: http://127.0.0.1:8081/index.php?route=account/affiliate&language=en-gb&customer_token=cdf8a4dfb246af839a2c9c53f3
+    - listitem:
+      - link "Specials":
+        - /url: http://127.0.0.1:8081/index.php?route=product/special&language=en-gb&customer_token=cdf8a4dfb246af839a2c9c53f3
+  - heading "My Account" [level=5]
+  - list:
+    - listitem:
+      - link "My Account":
+        - /url: http://127.0.0.1:8081/index.php?route=account/account&language=en-gb&customer_token=cdf8a4dfb246af839a2c9c53f3
+    - listitem:
+      - link "Order History":
+        - /url: http://127.0.0.1:8081/index.php?route=account/order&language=en-gb&customer_token=cdf8a4dfb246af839a2c9c53f3
+    - listitem:
+      - link "Wish List":
+        - /url: http://127.0.0.1:8081/index.php?route=account/wishlist&language=en-gb&customer_token=cdf8a4dfb246af839a2c9c53f3
+    - listitem:
+      - link "Newsletter":
+        - /url: http://127.0.0.1:8081/index.php?route=account/newsletter&language=en-gb&customer_token=cdf8a4dfb246af839a2c9c53f3
+  - separator
+  - paragraph:
+    - text: Powered By
+    - link "OpenCart":
+      - /url: https://www.opencart.com
+    - text: Your Store © 2026
+
+Call log:
+  - Assert "containsText" locator("#alert .alert.alert-success, .alert.alert-success").first() with timeout 5000ms
+  - waiting for locator("#alert .alert.alert-success, .alert.alert-success").first()
+2026-12-26 15:32:53 INFO  [TestNG-test-ParallelTests-2] Log - Failure Reason: Locator expected to contain text
+Error: element(s) not found
+Expected: Your address has been successfully added
+Received: - navigation:
+  - list:
+    - listitem:
+      - link "$ Currency ":
+        - /url: "#"
+        - strong: $
+        - text: Currency 
+    - listitem
+  - list:
+    - listitem:
+      - link "":
+        - /url: http://127.0.0.1:8081/index.php?route=information/contact&language=en-gb
+      - text: "123456789"
+    - listitem:
+      - link " My Account ":
+        - /url: http://127.0.0.1:8081/index.php?route=account/account&language=en-gb&customer_token=cdf8a4dfb246af839a2c9c53f3
+    - listitem:
+      - link " Wish List (0)":
+        - /url: http://127.0.0.1:8081/index.php?route=account/wishlist&language=en-gb&customer_token=cdf8a4dfb246af839a2c9c53f3
+    - listitem:
+      - link " Shopping Cart":
+        - /url: http://127.0.0.1:8081/index.php?route=checkout/cart&language=en-gb
+    - listitem:
+      - link " Checkout":
+        - /url: http://127.0.0.1:8081/index.php?route=checkout/checkout&language=en-gb
+- banner:
+  - link "Your Store":
+    - /url: http://127.0.0.1:8081/index.php?route=common/home&language=en-gb
+    - img "Your Store"
+  - textbox "Search"
+  - button ""
+  - button " 0 item(s) - $0.00"
+- main:
+  - navigation:
+    - list:
+      - listitem:
+        - link "Desktops":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=20
+      - listitem:
+        - link "Laptops & Notebooks":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=18
+      - listitem:
+        - link "Components":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=25
+      - listitem:
+        - link "Tablets":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=57
+      - listitem:
+        - link "Software":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=17
+      - listitem:
+        - link "Phones & PDAs":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=24
+      - listitem:
+        - link "Cameras":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=33
+      - listitem:
+        - link "MP3 Players":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=34
+  - list:
+    - listitem:
+      - link "":
+        - /url: http://127.0.0.1:8081/index.php?route=common/home&language=en-gb
+    - listitem:
+      - link "Account":
+        - /url: http://127.0.0.1:8081/index.php?route=account/account&language=en-gb&customer_token=cdf8a4dfb246af839a2c9c53f3
+    - listitem:
+      - link "Address Book":
+        - /url: http://127.0.0.1:8081/index.php?route=account/address&language=en-gb&customer_token=cdf8a4dfb246af839a2c9c53f3
+    - listitem:
+      - link "Add Address":
+        - /url: http://127.0.0.1:8081/index.php?route=account/address.form&language=en-gb&customer_token=cdf8a4dfb246af839a2c9c53f3
+  - heading "Add Address" [level=1]
+  - group:
+    - text: "* First Name"
+    - textbox "* First Name":
+      - /placeholder: First Name
+      - text: Oliver
+    - text: "* Last Name"
+    - textbox "* Last Name":
+      - /placeholder: Last Name
+      - text: Grant
+    - text: Company
+    - textbox "Company": Automation Ltd
+    - text: "* Address 1"
+    - textbox "* Address 1":
+      - /placeholder: Address 1
+      - text: 14 Fleet Street
+    - text: Address 2
+    - textbox "Address 2": Floor 2
+    - text: "* City"
+    - textbox "* City":
+      - /placeholder: City
+      - text: London
+    - text: "* Post Code"
+    - textbox "* Post Code":
+      - /placeholder: Post Code
+      - text: EC4Y 1AA
+    - text: "* Country"
+    - combobox "* Country":
+      - option "--- Please Select ---"
+      - option "Aaland Islands"
+      - option "Afghanistan"
+      - option "Albania"
+      - option "Algeria"
+      - option "American Samoa"
+      - option "Andorra"
+      - option "Angola"
+      - option "Anguilla"
+      - option "Antarctica"
+      - option "Antigua and Barbuda"
+      - option "Argentina"
+      - option "Armenia"
+      - option "Aruba"
+      - option "Ascension Island (British)"
+      - option "Australia"
+      - option "Austria"
+      - option "Azerbaijan"
+      - option "Bahamas"
+      - option "Bahrain"
+      - option "Bangladesh"
+      - option "Barbados"
+      - option "Belarus"
+      - option "Belgium"
+      - option "Belize"
+      - option "Benin"
+      - option "Bermuda"
+      - option "Bhutan"
+      - option "Bolivia"
+      - option "Bonaire, Sint Eustatius and Saba"
+      - option "Bosnia and Herzegovina"
+      - option "Botswana"
+      - option "Bouvet Island"
+      - option "Brazil"
+      - option "British Indian Ocean Territory"
+      - option "Brunei Darussalam"
+      - option "Bulgaria"
+      - option "Burkina Faso"
+      - option "Burundi"
+      - option "Cambodia"
+      - option "Cameroon"
+      - option "Canada"
+      - option "Canary Islands"
+      - option "Cape Verde"
+      - option "Cayman Islands"
+      - option "Central African Republic"
+      - option "Chad"
+      - option "Chile"
+      - option "China"
+      - option "Christmas Island"
+      - option "Cocos (Keeling) Islands"
+      - option "Colombia"
+      - option "Comoros"
+      - option "Congo"
+      - option "Cook Islands"
+      - option "Costa Rica"
+      - option "Cote D'Ivoire"
+      - option "Croatia"
+      - option "Cuba"
+      - option "Curacao"
+      - option "Cyprus"
+      - option "Czech Republic"
+      - option "Democratic Republic of Congo"
+      - option "Denmark"
+      - option "Djibouti"
+      - option "Dominica"
+      - option "Dominican Republic"
+      - option "East Timor"
+      - option "Ecuador"
+      - option "Egypt"
+      - option "El Salvador"
+      - option "Equatorial Guinea"
+      - option "Eritrea"
+      - option "Estonia"
+      - option "Ethiopia"
+      - option "Falkland Islands (Malvinas)"
+      - option "Faroe Islands"
+      - option "Fiji"
+      - option "Finland"
+      - option "France, Metropolitan"
+      - option "French Guiana"
+      - option "French Polynesia"
+      - option "French Southern Territories"
+      - option "FYROM"
+      - option "Gabon"
+      - option "Gambia"
+      - option "Georgia"
+      - option "Germany"
+      - option "Ghana"
+      - option "Gibraltar"
+      - option "Greece"
+      - option "Greenland"
+      - option "Grenada"
+      - option "Guadeloupe"
+      - option "Guam"
+      - option "Guatemala"
+      - option "Guernsey"
+      - option "Guinea"
+      - option "Guinea-Bissau"
+      - option "Guyana"
+      - option "Haiti"
+      - option "Heard and Mc Donald Islands"
+      - option "Honduras"
+      - option "Hong Kong"
+      - option "Hungary"
+      - option "Iceland"
+      - option "India"
+      - option "Indonesia"
+      - option "Iran (Islamic Republic of)"
+      - option "Iraq"
+      - option "Ireland"
+      - option "Isle of Man"
+      - option "Israel"
+      - option "Italy"
+      - option "Jamaica"
+      - option "Japan"
+      - option "Jersey"
+      - option "Jordan"
+      - option "Kazakhstan"
+      - option "Kenya"
+      - option "Kiribati"
+      - option "Kosovo, Republic of"
+      - option "Kuwait"
+      - option "Kyrgyzstan"
+      - option "Lao People's Democratic Republic"
+      - option "Latvia"
+      - option "Lebanon"
+      - option "Lesotho"
+      - option "Liberia"
+      - option "Libyan Arab Jamahiriya"
+      - option "Liechtenstein"
+      - option "Lithuania"
+      - option "Luxembourg"
+      - option "Macau"
+      - option "Madagascar"
+      - option "Malawi"
+      - option "Malaysia"
+      - option "Maldives"
+      - option "Mali"
+      - option "Malta"
+      - option "Marshall Islands"
+      - option "Martinique"
+      - option "Mauritania"
+      - option "Mauritius"
+      - option "Mayotte"
+      - option "Mexico"
+      - option "Micronesia, Federated States of"
+      - option "Moldova, Republic of"
+      - option "Monaco"
+      - option "Mongolia"
+      - option "Montenegro"
+      - option "Montserrat"
+      - option "Morocco"
+      - option "Mozambique"
+      - option "Myanmar"
+      - option "Namibia"
+      - option "Nauru"
+      - option "Nepal"
+      - option "Netherlands"
+      - option "Netherlands Antilles"
+      - option "New Caledonia"
+      - option "New Zealand"
+      - option "Nicaragua"
+      - option "Niger"
+      - option "Nigeria"
+      - option "Niue"
+      - option "Norfolk Island"
+      - option "North Korea"
+      - option "Northern Mariana Islands"
+      - option "Norway"
+      - option "Oman"
+      - option "Pakistan"
+      - option "Palau"
+      - option "Palestinian Territory, Occupied"
+      - option "Panama"
+      - option "Papua New Guinea"
+      - option "Paraguay"
+      - option "Peru"
+      - option "Philippines"
+      - option "Pitcairn"
+      - option "Poland"
+      - option "Portugal"
+      - option "Puerto Rico"
+      - option "Qatar"
+      - option "Reunion"
+      - option "România"
+      - option "Russian Federation"
+      - option "Rwanda"
+      - option "Saint Kitts and Nevis"
+      - option "Saint Lucia"
+      - option "Saint Vincent and the Grenadines"
+      - option "Samoa"
+      - option "San Marino"
+      - option "Sao Tome and Principe"
+      - option "Saudi Arabia"
+      - option "Senegal"
+      - option "Serbia"
+      - option "Seychelles"
+      - option "Sierra Leone"
+      - option "Singapore"
+      - option "Slovak Republic"
+      - option "Slovenia"
+      - option "Solomon Islands"
+      - option "Somalia"
+      - option "South Africa"
+      - option "South Georgia & South Sandwich Islands"
+      - option "South Korea"
+      - option "South Sudan"
+      - option "Spain"
+      - option "Sri Lanka"
+      - option "St. Barthelemy"
+      - option "St. Helena"
+      - option "St. Martin (French part)"
+      - option "St. Pierre and Miquelon"
+      - option "Sudan"
+      - option "Suriname"
+      - option "Svalbard and Jan Mayen Islands"
+      - option "Swaziland"
+      - option "Sweden"
+      - option "Switzerland"
+      - option "Syrian Arab Republic"
+      - option "Taiwan"
+      - option "Tajikistan"
+      - option "Tanzania, United Republic of"
+      - option "Thailand"
+      - option "Togo"
+      - option "Tokelau"
+      - option "Tonga"
+      - option "Trinidad and Tobago"
+      - option "Tristan da Cunha"
+      - option "Tunisia"
+      - option "Turkey"
+      - option "Turkmenistan"
+      - option "Turks and Caicos Islands"
+      - option "Tuvalu"
+      - option "Uganda"
+      - option "Ukraine"
+      - option "United Arab Emirates"
+      - option "United Kingdom" [selected]
+      - option "United States"
+      - option "United States Minor Outlying Islands"
+      - option "Uruguay"
+      - option "Uzbekistan"
+      - option "Vanuatu"
+      - option "Vatican City State (Holy See)"
+      - option "Venezuela"
+      - option "Viet Nam"
+      - option "Virgin Islands (British)"
+      - option "Virgin Islands (U.S.)"
+      - option "Wallis and Futuna Islands"
+      - option "Western Sahara"
+      - option "Yemen"
+      - option "Zambia"
+      - option "Zimbabwe"
+    - text: "* Region / State"
+    - combobox "* Region / State":
+      - option "--- Please Select ---"
+      - option "Aberdeen"
+      - option "Aberdeenshire"
+      - option "Anglesey"
+      - option "Angus"
+      - option "Argyll and Bute"
+      - option "Bedfordshire"
+      - option "Berkshire"
+      - option "Blaenau Gwent"
+      - option "Bridgend"
+      - option "Bristol"
+      - option "Buckinghamshire"
+      - option "Caerphilly"
+      - option "Cambridgeshire"
+      - option "Cardiff"
+      - option "Carmarthenshire"
+      - option "Ceredigion"
+      - option "Cheshire"
+      - option "Clackmannanshire"
+      - option "Conwy"
+      - option "Cornwall"
+      - option "County Antrim"
+      - option "County Armagh"
+      - option "County Down"
+      - option "County Fermanagh"
+      - option "County Londonderry"
+      - option "County Tyrone"
+      - option "Cumbria"
+      - option "Denbighshire"
+      - option "Derbyshire"
+      - option "Devon"
+      - option "Dorset"
+      - option "Dumfries and Galloway"
+      - option "Dundee"
+      - option "Durham"
+      - option "East Ayrshire"
+      - option "East Dunbartonshire"
+      - option "East Lothian"
+      - option "East Renfrewshire"
+      - option "East Riding of Yorkshire"
+      - option "East Sussex"
+      - option "Edinburgh"
+      - option "Essex"
+      - option "Falkirk"
+      - option "Fife"
+      - option "Flintshire"
+      - option "Glasgow"
+      - option "Gloucestershire"
+      - option "Greater London" [selected]
+      - option "Greater Manchester"
+      - option "Gwynedd"
+      - option "Hampshire"
+      - option "Herefordshire"
+      - option "Hertfordshire"
+      - option "Highlands"
+      - option "Inverclyde"
+      - option "Isle of Wight"
+      - option "Kent"
+      - option "Lancashire"
+      - option "Leicestershire"
+      - option "Lincolnshire"
+      - option "Merseyside"
+      - option "Merthyr Tydfil"
+      - option "Midlothian"
+      - option "Monmouthshire"
+      - option "Moray"
+      - option "Neath Port Talbot"
+      - option "Newport"
+      - option "Norfolk"
+      - option "North Ayrshire"
+      - option "North Lanarkshire"
+      - option "North Yorkshire"
+      - option "Northamptonshire"
+      - option "Northumberland"
+      - option "Nottinghamshire"
+      - option "Orkney Islands"
+      - option "Oxfordshire"
+      - option "Pembrokeshire"
+      - option "Perth and Kinross"
+      - option "Powys"
+      - option "Renfrewshire"
+      - option "Rhondda Cynon Taff"
+      - option "Rutland"
+      - option "Scottish Borders"
+      - option "Shetland Islands"
+      - option "Shropshire"
+      - option "Somerset"
+      - option "South Ayrshire"
+      - option "South Lanarkshire"
+      - option "South Yorkshire"
+      - option "Staffordshire"
+      - option "Stirling"
+      - option "Suffolk"
+      - option "Surrey"
+      - option "Swansea"
+      - option "Torfaen"
+      - option "Tyne and Wear"
+      - option "Vale of Glamorgan"
+      - option "Warwickshire"
+      - option "West Dunbartonshire"
+      - option "West Lothian"
+      - option "West Midlands"
+      - option "West Sussex"
+      - option "West Yorkshire"
+      - option "Western Isles"
+      - option "Wiltshire"
+      - option "Worcestershire"
+      - option "Wrexham"
+    - text: Default Address
+    - radio "Yes"
+    - text: "Yes"
+    - radio "No" [checked]
+    - text: "No"
+  - link "Back":
+    - /url: http://127.0.0.1:8081/index.php?route=account/address&language=en-gb&customer_token=cdf8a4dfb246af839a2c9c53f3
+  - button "" [disabled]
+  - complementary:
+    - link "My Account":
+      - /url: http://127.0.0.1:8081/index.php?route=account/account&language=en-gb&customer_token=cdf8a4dfb246af839a2c9c53f3
+    - link "Edit Account":
+      - /url: http://127.0.0.1:8081/index.php?route=account/edit&language=en-gb&customer_token=cdf8a4dfb246af839a2c9c53f3
+    - link "Password":
+      - /url: http://127.0.0.1:8081/index.php?route=account/password&language=en-gb&customer_token=cdf8a4dfb246af839a2c9c53f3
+    - link "Address Book":
+      - /url: http://127.0.0.1:8081/index.php?route=account/address&language=en-gb&customer_token=cdf8a4dfb246af839a2c9c53f3
+    - link "Wish List":
+      - /url: http://127.0.0.1:8081/index.php?route=account/wishlist&language=en-gb&customer_token=cdf8a4dfb246af839a2c9c53f3
+    - link "Order History":
+      - /url: http://127.0.0.1:8081/index.php?route=account/order&language=en-gb&customer_token=cdf8a4dfb246af839a2c9c53f3
+    - link "Downloads":
+      - /url: http://127.0.0.1:8081/index.php?route=account/download&language=en-gb&customer_token=cdf8a4dfb246af839a2c9c53f3
+    - link "Subscriptions":
+      - /url: http://127.0.0.1:8081/index.php?route=account/subscription&language=en-gb&customer_token=cdf8a4dfb246af839a2c9c53f3
+    - link "Reward Points":
+      - /url: http://127.0.0.1:8081/index.php?route=account/reward&language=en-gb&customer_token=cdf8a4dfb246af839a2c9c53f3
+    - link "Returns":
+      - /url: http://127.0.0.1:8081/index.php?route=account/returns&language=en-gb&customer_token=cdf8a4dfb246af839a2c9c53f3
+    - link "Transactions":
+      - /url: http://127.0.0.1:8081/index.php?route=account/transaction&language=en-gb&customer_token=cdf8a4dfb246af839a2c9c53f3
+    - link "Newsletter":
+      - /url: http://127.0.0.1:8081/index.php?route=account/newsletter&language=en-gb&customer_token=cdf8a4dfb246af839a2c9c53f3
+    - link "Logout":
+      - /url: http://127.0.0.1:8081/index.php?route=account/logout&language=en-gb
+- contentinfo:
+  - heading "Information" [level=5]
+  - list:
+    - listitem:
+      - link "Terms & Conditions":
+        - /url: http://127.0.0.1:8081/index.php?route=information/information&language=en-gb&information_id=2
+    - listitem:
+      - link "Delivery Information":
+        - /url: http://127.0.0.1:8081/index.php?route=information/information&language=en-gb&information_id=4
+    - listitem:
+      - link "About Us":
+        - /url: http://127.0.0.1:8081/index.php?route=information/information&language=en-gb&information_id=1
+    - listitem:
+      - link "Privacy Policy":
+        - /url: http://127.0.0.1:8081/index.php?route=information/information&language=en-gb&information_id=3
+  - heading "Customer Service" [level=5]
+  - list:
+    - listitem:
+      - link "Contact Us":
+        - /url: http://127.0.0.1:8081/index.php?route=information/contact&language=en-gb
+    - listitem:
+      - link "Returns":
+        - /url: http://127.0.0.1:8081/index.php?route=account/returns.add&language=en-gb
+    - listitem:
+      - link "Site Map":
+        - /url: http://127.0.0.1:8081/index.php?route=information/sitemap&language=en-gb
+  - heading "Extras" [level=5]
+  - list:
+    - listitem:
+      - link "Brands":
+        - /url: http://127.0.0.1:8081/index.php?route=product/manufacturer&language=en-gb
+    - listitem:
+      - link "Gift Certificates":
+        - /url: http://127.0.0.1:8081/index.php?route=checkout/voucher&language=en-gb
+    - listitem:
+      - link "Affiliate":
+        - /url: http://127.0.0.1:8081/index.php?route=account/affiliate&language=en-gb&customer_token=cdf8a4dfb246af839a2c9c53f3
+    - listitem:
+      - link "Specials":
+        - /url: http://127.0.0.1:8081/index.php?route=product/special&language=en-gb&customer_token=cdf8a4dfb246af839a2c9c53f3
+  - heading "My Account" [level=5]
+  - list:
+    - listitem:
+      - link "My Account":
+        - /url: http://127.0.0.1:8081/index.php?route=account/account&language=en-gb&customer_token=cdf8a4dfb246af839a2c9c53f3
+    - listitem:
+      - link "Order History":
+        - /url: http://127.0.0.1:8081/index.php?route=account/order&language=en-gb&customer_token=cdf8a4dfb246af839a2c9c53f3
+    - listitem:
+      - link "Wish List":
+        - /url: http://127.0.0.1:8081/index.php?route=account/wishlist&language=en-gb&customer_token=cdf8a4dfb246af839a2c9c53f3
+    - listitem:
+      - link "Newsletter":
+        - /url: http://127.0.0.1:8081/index.php?route=account/newsletter&language=en-gb&customer_token=cdf8a4dfb246af839a2c9c53f3
+  - separator
+  - paragraph:
+    - text: Powered By
+    - link "OpenCart":
+      - /url: https://www.opencart.com
+    - text: Your Store © 2026
+
+Call log:
+  - Assert "containsText" locator("#alert .alert.alert-success, .alert.alert-success").first() with timeout 5000ms
+  - waiting for locator("#alert .alert.alert-success, .alert.alert-success").first()
+2026-12-26 15:32:54 ERROR [TestNG-test-ParallelTests-2] Log - Screenshot captured at failure
+2026-12-26 15:32:54 INFO  [TestNG-test-ParallelTests-2] BaseTest - Closing browser
+2026-12-26 15:32:55 INFO  [TestNG-test-ParallelTests-3] Log - Adding product to compare from search results: MacBook Pro
+2026-12-26 15:32:59 INFO  [TestNG-test-ParallelTests-1] Log - Selecting Cash On Delivery Payment Method
+2026-12-26 15:33:00 ERROR [TestNG-test-ParallelTests-3] Log - org.opentest4j.AssertionFailedError: Locator expected to contain text
+Error: element(s) not found
+Expected: Success: You have added
+Received: - navigation:
+  - list:
+    - listitem:
+      - link "$ Currency ":
+        - /url: "#"
+        - strong: $
+        - text: Currency 
+    - listitem
+  - list:
+    - listitem:
+      - link "":
+        - /url: http://127.0.0.1:8081/index.php?route=information/contact&language=en-gb
+      - text: "123456789"
+    - listitem:
+      - link " My Account ":
+        - /url: ""
+    - listitem:
+      - link " Wish List (0)":
+        - /url: http://127.0.0.1:8081/index.php?route=account/wishlist&language=en-gb
+    - listitem:
+      - link " Shopping Cart":
+        - /url: http://127.0.0.1:8081/index.php?route=checkout/cart&language=en-gb
+    - listitem:
+      - link " Checkout":
+        - /url: http://127.0.0.1:8081/index.php?route=checkout/checkout&language=en-gb
+- banner:
+  - link "Your Store":
+    - /url: http://127.0.0.1:8081/index.php?route=common/home&language=en-gb
+    - img "Your Store"
+  - textbox "Search": MacBook Pro
+  - button ""
+  - button " 0 item(s) - $0.00"
+- main:
+  - navigation:
+    - list:
+      - listitem:
+        - link "Desktops":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=20
+      - listitem:
+        - link "Laptops & Notebooks":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=18
+      - listitem:
+        - link "Components":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=25
+      - listitem:
+        - link "Tablets":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=57
+      - listitem:
+        - link "Software":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=17
+      - listitem:
+        - link "Phones & PDAs":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=24
+      - listitem:
+        - link "Cameras":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=33
+      - listitem:
+        - link "MP3 Players":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=34
+  - list:
+    - listitem:
+      - link "":
+        - /url: http://127.0.0.1:8081/index.php?route=common/home&language=en-gb
+    - listitem:
+      - link "Search":
+        - /url: http://127.0.0.1:8081/index.php?route=product/search&language=en-gb&search=MacBook+Pro
+  - heading "Search - MacBook Pro" [level=1]
+  - text: Search Criteria
+  - textbox "Search Criteria":
+    - /placeholder: Keywords
+    - text: MacBook Pro
+  - checkbox "Search in product descriptions"
+  - text: Search in product descriptions
+  - combobox:
+    - option "All Categories" [selected]
+    - option "Desktops"
+    - option "PC"
+    - option "Mac"
+    - option "Laptops & Notebooks"
+    - option "Macs"
+    - option "Windows"
+    - option "Components"
+    - option "Mice and Trackballs"
+    - option "Monitors"
+    - option "test 1"
+    - option "test 2"
+    - option "Printers"
+    - option "Scanners"
+    - option "Web Cameras"
+    - option "Tablets"
+    - option "Software"
+    - option "Phones & PDAs"
+    - option "Cameras"
+    - option "MP3 Players"
+    - option "test 11"
+    - option "test 12"
+    - option "test 15"
+    - option "test 16"
+    - option "test 17"
+    - option "test 18"
+    - option "test 19"
+    - option "test 20"
+    - option "test 25"
+    - option "test 21"
+    - option "test 22"
+    - option "test 23"
+    - option "test 24"
+    - option "test 4"
+    - option "test 5"
+    - option "test 6"
+    - option "test 7"
+    - option "test 8"
+    - option "test 9"
+  - checkbox "Search in subcategories" [disabled]
+  - text: Search in subcategories
+  - button "Search"
+  - separator
+  - heading "Products meeting the search criteria" [level=2]
+  - link " Product Compare (3)":
+    - /url: http://127.0.0.1:8081/index.php?route=product/compare&language=en-gb
+  - button ""
+  - button ""
+  - text: Sort By
+  - combobox "Sort By":
+    - option "Default" [selected]
+    - option "Name (A - Z)"
+    - option "Name (Z - A)"
+    - option "Price (Low > High)"
+    - option "Price (High > Low)"
+    - option "Rating (Highest)"
+    - option "Rating (Lowest)"
+    - option "Model (A - Z)"
+    - option "Model (Z - A)"
+  - text: Show
+  - combobox "Show":
+    - option "10" [selected]
+    - option "25"
+    - option "50"
+    - option "75"
+    - option "100"
+  - link "MacBook":
+    - /url: http://127.0.0.1:8081/index.php?route=product/product&language=en-gb&product_id=43&search=MacBook+Pro
+    - img "MacBook"
+  - heading "MacBook" [level=4]:
+    - link "MacBook":
+      - /url: http://127.0.0.1:8081/index.php?route=product/product&language=en-gb&product_id=43&search=MacBook+Pro
+  - paragraph: Intel Core 2 Duo processor Powered by an Intel Core 2 Duo processor at speeds up to 2.16GHz, t..
+  - text: "$602.00 Ex Tax: $500.00"
+  - button ""
+  - button ""
+  - button ""
+  - link "MacBook Air":
+    - /url: http://127.0.0.1:8081/index.php?route=product/product&language=en-gb&product_id=44&search=MacBook+Pro
+    - img "MacBook Air"
+  - heading "MacBook Air" [level=4]:
+    - link "MacBook Air":
+      - /url: http://127.0.0.1:8081/index.php?route=product/product&language=en-gb&product_id=44&search=MacBook+Pro
+  - paragraph: MacBook Air is ultrathin, ultraportable, and ultra unlike anything else. But you don’t lose in..
+  - text: "$1,202.00 Ex Tax: $1,000.00"
+  - button ""
+  - button ""
+  - button ""
+  - link "MacBook Pro":
+    - /url: http://127.0.0.1:8081/index.php?route=product/product&language=en-gb&product_id=45&search=MacBook+Pro
+    - img "MacBook Pro"
+  - heading "MacBook Pro" [level=4]:
+    - link "MacBook Pro":
+      - /url: http://127.0.0.1:8081/index.php?route=product/product&language=en-gb&product_id=45&search=MacBook+Pro
+  - paragraph: Latest Intel mobile architecture Powered by the most advanced mobile processors from Intel, ..
+  - text: "$2,000.00 Ex Tax: $2,000.00"
+  - button ""
+  - button ""
+  - button "Compare this Product" [disabled]: 
+  - link "Palm Treo Pro":
+    - /url: http://127.0.0.1:8081/index.php?route=product/product&language=en-gb&product_id=29&search=MacBook+Pro
+    - img "Palm Treo Pro"
+  - heading "Palm Treo Pro" [level=4]:
+    - link "Palm Treo Pro":
+      - /url: http://127.0.0.1:8081/index.php?route=product/product&language=en-gb&product_id=29&search=MacBook+Pro
+  - paragraph: Redefine your workday with the Palm Treo Pro smartphone. Perfectly balanced, you can respond to busi..
+  - text: "$337.99 Ex Tax: $279.99"
+  - button ""
+  - button ""
+  - button ""
+  - link "Product 8":
+    - /url: http://127.0.0.1:8081/index.php?route=product/product&language=en-gb&product_id=35&search=MacBook+Pro
+    - img "Product 8"
+  - heading "Product 8" [level=4]:
+    - link "Product 8":
+      - /url: http://127.0.0.1:8081/index.php?route=product/product&language=en-gb&product_id=35&search=MacBook+Pro
+  - paragraph: Product 8..
+  - text: "$122.00 Ex Tax: $100.00"
+  - button ""
+  - button ""
+  - button ""
+  - text: Showing 1 to 5 of 5 (1 Pages)
+- contentinfo:
+  - heading "Information" [level=5]
+  - list:
+    - listitem:
+      - link "Terms & Conditions":
+        - /url: http://127.0.0.1:8081/index.php?route=information/information&language=en-gb&information_id=2
+    - listitem:
+      - link "Delivery Information":
+        - /url: http://127.0.0.1:8081/index.php?route=information/information&language=en-gb&information_id=4
+    - listitem:
+      - link "About Us":
+        - /url: http://127.0.0.1:8081/index.php?route=information/information&language=en-gb&information_id=1
+    - listitem:
+      - link "Privacy Policy":
+        - /url: http://127.0.0.1:8081/index.php?route=information/information&language=en-gb&information_id=3
+  - heading "Customer Service" [level=5]
+  - list:
+    - listitem:
+      - link "Contact Us":
+        - /url: http://127.0.0.1:8081/index.php?route=information/contact&language=en-gb
+    - listitem:
+      - link "Returns":
+        - /url: http://127.0.0.1:8081/index.php?route=account/returns.add&language=en-gb
+    - listitem:
+      - link "Site Map":
+        - /url: http://127.0.0.1:8081/index.php?route=information/sitemap&language=en-gb
+  - heading "Extras" [level=5]
+  - list:
+    - listitem:
+      - link "Brands":
+        - /url: http://127.0.0.1:8081/index.php?route=product/manufacturer&language=en-gb
+    - listitem:
+      - link "Gift Certificates":
+        - /url: http://127.0.0.1:8081/index.php?route=checkout/voucher&language=en-gb
+    - listitem:
+      - link "Affiliate":
+        - /url: http://127.0.0.1:8081/index.php?route=account/affiliate&language=en-gb
+    - listitem:
+      - link "Specials":
+        - /url: http://127.0.0.1:8081/index.php?route=product/special&language=en-gb
+  - heading "My Account" [level=5]
+  - list:
+    - listitem:
+      - link "My Account":
+        - /url: http://127.0.0.1:8081/index.php?route=account/account&language=en-gb
+    - listitem:
+      - link "Order History":
+        - /url: http://127.0.0.1:8081/index.php?route=account/order&language=en-gb
+    - listitem:
+      - link "Wish List":
+        - /url: http://127.0.0.1:8081/index.php?route=account/wishlist&language=en-gb
+    - listitem:
+      - link "Newsletter":
+        - /url: http://127.0.0.1:8081/index.php?route=account/newsletter&language=en-gb
+  - separator
+  - paragraph:
+    - text: Powered By
+    - link "OpenCart":
+      - /url: https://www.opencart.com
+    - text: Your Store © 2026
+
+Call log:
+  - Assert "containsText" locator("#alert .alert.alert-success, .alert.alert-success").first() with timeout 5000ms
+  - waiting for locator("#alert .alert.alert-success, .alert.alert-success").first()
+2026-12-26 15:33:00 INFO  [TestNG-test-ParallelTests-3] Log - Failure Reason: Locator expected to contain text
+Error: element(s) not found
+Expected: Success: You have added
+Received: - navigation:
+  - list:
+    - listitem:
+      - link "$ Currency ":
+        - /url: "#"
+        - strong: $
+        - text: Currency 
+    - listitem
+  - list:
+    - listitem:
+      - link "":
+        - /url: http://127.0.0.1:8081/index.php?route=information/contact&language=en-gb
+      - text: "123456789"
+    - listitem:
+      - link " My Account ":
+        - /url: ""
+    - listitem:
+      - link " Wish List (0)":
+        - /url: http://127.0.0.1:8081/index.php?route=account/wishlist&language=en-gb
+    - listitem:
+      - link " Shopping Cart":
+        - /url: http://127.0.0.1:8081/index.php?route=checkout/cart&language=en-gb
+    - listitem:
+      - link " Checkout":
+        - /url: http://127.0.0.1:8081/index.php?route=checkout/checkout&language=en-gb
+- banner:
+  - link "Your Store":
+    - /url: http://127.0.0.1:8081/index.php?route=common/home&language=en-gb
+    - img "Your Store"
+  - textbox "Search": MacBook Pro
+  - button ""
+  - button " 0 item(s) - $0.00"
+- main:
+  - navigation:
+    - list:
+      - listitem:
+        - link "Desktops":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=20
+      - listitem:
+        - link "Laptops & Notebooks":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=18
+      - listitem:
+        - link "Components":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=25
+      - listitem:
+        - link "Tablets":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=57
+      - listitem:
+        - link "Software":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=17
+      - listitem:
+        - link "Phones & PDAs":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=24
+      - listitem:
+        - link "Cameras":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=33
+      - listitem:
+        - link "MP3 Players":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=34
+  - list:
+    - listitem:
+      - link "":
+        - /url: http://127.0.0.1:8081/index.php?route=common/home&language=en-gb
+    - listitem:
+      - link "Search":
+        - /url: http://127.0.0.1:8081/index.php?route=product/search&language=en-gb&search=MacBook+Pro
+  - heading "Search - MacBook Pro" [level=1]
+  - text: Search Criteria
+  - textbox "Search Criteria":
+    - /placeholder: Keywords
+    - text: MacBook Pro
+  - checkbox "Search in product descriptions"
+  - text: Search in product descriptions
+  - combobox:
+    - option "All Categories" [selected]
+    - option "Desktops"
+    - option "PC"
+    - option "Mac"
+    - option "Laptops & Notebooks"
+    - option "Macs"
+    - option "Windows"
+    - option "Components"
+    - option "Mice and Trackballs"
+    - option "Monitors"
+    - option "test 1"
+    - option "test 2"
+    - option "Printers"
+    - option "Scanners"
+    - option "Web Cameras"
+    - option "Tablets"
+    - option "Software"
+    - option "Phones & PDAs"
+    - option "Cameras"
+    - option "MP3 Players"
+    - option "test 11"
+    - option "test 12"
+    - option "test 15"
+    - option "test 16"
+    - option "test 17"
+    - option "test 18"
+    - option "test 19"
+    - option "test 20"
+    - option "test 25"
+    - option "test 21"
+    - option "test 22"
+    - option "test 23"
+    - option "test 24"
+    - option "test 4"
+    - option "test 5"
+    - option "test 6"
+    - option "test 7"
+    - option "test 8"
+    - option "test 9"
+  - checkbox "Search in subcategories" [disabled]
+  - text: Search in subcategories
+  - button "Search"
+  - separator
+  - heading "Products meeting the search criteria" [level=2]
+  - link " Product Compare (3)":
+    - /url: http://127.0.0.1:8081/index.php?route=product/compare&language=en-gb
+  - button ""
+  - button ""
+  - text: Sort By
+  - combobox "Sort By":
+    - option "Default" [selected]
+    - option "Name (A - Z)"
+    - option "Name (Z - A)"
+    - option "Price (Low > High)"
+    - option "Price (High > Low)"
+    - option "Rating (Highest)"
+    - option "Rating (Lowest)"
+    - option "Model (A - Z)"
+    - option "Model (Z - A)"
+  - text: Show
+  - combobox "Show":
+    - option "10" [selected]
+    - option "25"
+    - option "50"
+    - option "75"
+    - option "100"
+  - link "MacBook":
+    - /url: http://127.0.0.1:8081/index.php?route=product/product&language=en-gb&product_id=43&search=MacBook+Pro
+    - img "MacBook"
+  - heading "MacBook" [level=4]:
+    - link "MacBook":
+      - /url: http://127.0.0.1:8081/index.php?route=product/product&language=en-gb&product_id=43&search=MacBook+Pro
+  - paragraph: Intel Core 2 Duo processor Powered by an Intel Core 2 Duo processor at speeds up to 2.16GHz, t..
+  - text: "$602.00 Ex Tax: $500.00"
+  - button ""
+  - button ""
+  - button ""
+  - link "MacBook Air":
+    - /url: http://127.0.0.1:8081/index.php?route=product/product&language=en-gb&product_id=44&search=MacBook+Pro
+    - img "MacBook Air"
+  - heading "MacBook Air" [level=4]:
+    - link "MacBook Air":
+      - /url: http://127.0.0.1:8081/index.php?route=product/product&language=en-gb&product_id=44&search=MacBook+Pro
+  - paragraph: MacBook Air is ultrathin, ultraportable, and ultra unlike anything else. But you don’t lose in..
+  - text: "$1,202.00 Ex Tax: $1,000.00"
+  - button ""
+  - button ""
+  - button ""
+  - link "MacBook Pro":
+    - /url: http://127.0.0.1:8081/index.php?route=product/product&language=en-gb&product_id=45&search=MacBook+Pro
+    - img "MacBook Pro"
+  - heading "MacBook Pro" [level=4]:
+    - link "MacBook Pro":
+      - /url: http://127.0.0.1:8081/index.php?route=product/product&language=en-gb&product_id=45&search=MacBook+Pro
+  - paragraph: Latest Intel mobile architecture Powered by the most advanced mobile processors from Intel, ..
+  - text: "$2,000.00 Ex Tax: $2,000.00"
+  - button ""
+  - button ""
+  - button "Compare this Product" [disabled]: 
+  - link "Palm Treo Pro":
+    - /url: http://127.0.0.1:8081/index.php?route=product/product&language=en-gb&product_id=29&search=MacBook+Pro
+    - img "Palm Treo Pro"
+  - heading "Palm Treo Pro" [level=4]:
+    - link "Palm Treo Pro":
+      - /url: http://127.0.0.1:8081/index.php?route=product/product&language=en-gb&product_id=29&search=MacBook+Pro
+  - paragraph: Redefine your workday with the Palm Treo Pro smartphone. Perfectly balanced, you can respond to busi..
+  - text: "$337.99 Ex Tax: $279.99"
+  - button ""
+  - button ""
+  - button ""
+  - link "Product 8":
+    - /url: http://127.0.0.1:8081/index.php?route=product/product&language=en-gb&product_id=35&search=MacBook+Pro
+    - img "Product 8"
+  - heading "Product 8" [level=4]:
+    - link "Product 8":
+      - /url: http://127.0.0.1:8081/index.php?route=product/product&language=en-gb&product_id=35&search=MacBook+Pro
+  - paragraph: Product 8..
+  - text: "$122.00 Ex Tax: $100.00"
+  - button ""
+  - button ""
+  - button ""
+  - text: Showing 1 to 5 of 5 (1 Pages)
+- contentinfo:
+  - heading "Information" [level=5]
+  - list:
+    - listitem:
+      - link "Terms & Conditions":
+        - /url: http://127.0.0.1:8081/index.php?route=information/information&language=en-gb&information_id=2
+    - listitem:
+      - link "Delivery Information":
+        - /url: http://127.0.0.1:8081/index.php?route=information/information&language=en-gb&information_id=4
+    - listitem:
+      - link "About Us":
+        - /url: http://127.0.0.1:8081/index.php?route=information/information&language=en-gb&information_id=1
+    - listitem:
+      - link "Privacy Policy":
+        - /url: http://127.0.0.1:8081/index.php?route=information/information&language=en-gb&information_id=3
+  - heading "Customer Service" [level=5]
+  - list:
+    - listitem:
+      - link "Contact Us":
+        - /url: http://127.0.0.1:8081/index.php?route=information/contact&language=en-gb
+    - listitem:
+      - link "Returns":
+        - /url: http://127.0.0.1:8081/index.php?route=account/returns.add&language=en-gb
+    - listitem:
+      - link "Site Map":
+        - /url: http://127.0.0.1:8081/index.php?route=information/sitemap&language=en-gb
+  - heading "Extras" [level=5]
+  - list:
+    - listitem:
+      - link "Brands":
+        - /url: http://127.0.0.1:8081/index.php?route=product/manufacturer&language=en-gb
+    - listitem:
+      - link "Gift Certificates":
+        - /url: http://127.0.0.1:8081/index.php?route=checkout/voucher&language=en-gb
+    - listitem:
+      - link "Affiliate":
+        - /url: http://127.0.0.1:8081/index.php?route=account/affiliate&language=en-gb
+    - listitem:
+      - link "Specials":
+        - /url: http://127.0.0.1:8081/index.php?route=product/special&language=en-gb
+  - heading "My Account" [level=5]
+  - list:
+    - listitem:
+      - link "My Account":
+        - /url: http://127.0.0.1:8081/index.php?route=account/account&language=en-gb
+    - listitem:
+      - link "Order History":
+        - /url: http://127.0.0.1:8081/index.php?route=account/order&language=en-gb
+    - listitem:
+      - link "Wish List":
+        - /url: http://127.0.0.1:8081/index.php?route=account/wishlist&language=en-gb
+    - listitem:
+      - link "Newsletter":
+        - /url: http://127.0.0.1:8081/index.php?route=account/newsletter&language=en-gb
+  - separator
+  - paragraph:
+    - text: Powered By
+    - link "OpenCart":
+      - /url: https://www.opencart.com
+    - text: Your Store © 2026
+
+Call log:
+  - Assert "containsText" locator("#alert .alert.alert-success, .alert.alert-success").first() with timeout 5000ms
+  - waiting for locator("#alert .alert.alert-success, .alert.alert-success").first()
+2026-12-26 15:33:01 ERROR [TestNG-test-ParallelTests-3] Log - Screenshot captured at failure
+2026-12-26 15:33:01 INFO  [TestNG-test-ParallelTests-3] BaseTest - Closing browser
+2026-12-26 15:33:10 ERROR [TestNG-test-ParallelTests-1] Log - com.opencart.exceptions.ElementActionException: Timed out trying to wait for visible on Locator@#modal-payment
+2026-12-26 15:33:10 INFO  [TestNG-test-ParallelTests-1] Log - Failure Reason: Timed out trying to wait for visible on Locator@#modal-payment
+2026-12-26 15:33:10 ERROR [TestNG-test-ParallelTests-1] Log - Screenshot captured at failure
+2026-12-26 15:33:10 INFO  [TestNG-test-ParallelTests-1] BaseTest - Closing browser
+2026-12-26 15:33:14 INFO  [TestNG-test-ParallelTests-2] BaseTest - Failure Playwright trace saved: reports\Execution_20261226_153106\Traces\verifyAddressBookCrudAndLastDeleteGuard_20261226_153254_trace.zip
+2026-12-26 15:33:14 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:33:14 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:33:16 INFO  [TestNG-test-ParallelTests-2] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:33:16 INFO  [TestNG-test-ParallelTests-2] Log - Opening My Account dropdown
+2026-12-26 15:33:16 INFO  [TestNG-test-ParallelTests-3] BaseTest - Failure Playwright trace saved: reports\Execution_20261226_153106\Traces\verifyDuplicateAndComparisonLimit_20261226_153301_trace.zip
+2026-12-26 15:33:16 INFO  [TestNG-test-ParallelTests-2] Log - Selecting My Account option: Register
+2026-12-26 15:33:16 INFO  [TestNG-test-ParallelTests-2] Log - Entering First Name: Erik
+2026-12-26 15:33:16 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:33:16 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:33:16 INFO  [TestNG-test-ParallelTests-2] Log - Entering Last Name: Moss
+2026-12-26 15:33:16 INFO  [TestNG-test-ParallelTests-2] Log - Entering E-Mail: addrempty_d72e8f53@example.com
+2026-12-26 15:33:17 INFO  [TestNG-test-ParallelTests-2] Log - Entering Password
+2026-12-26 15:33:17 INFO  [TestNG-test-ParallelTests-2] Log - Setting Newsletter subscription to: false
+2026-12-26 15:33:17 INFO  [TestNG-test-ParallelTests-2] Log - Setting Privacy Policy agreement to: true
+2026-12-26 15:33:17 INFO  [TestNG-test-ParallelTests-2] Log - Submitting registration form
+2026-12-26 15:33:17 INFO  [TestNG-test-ParallelTests-2] Log - Clicking Continue on registration success page
+2026-12-26 15:33:17 INFO  [TestNG-test-ParallelTests-2] Log - Navigating to Address Book
+2026-12-26 15:33:18 INFO  [TestNG-test-ParallelTests-2] Log - Clicking New Address button
+2026-12-26 15:33:18 INFO  [TestNG-test-ParallelTests-1] BaseTest - Failure Playwright trace saved: reports\Execution_20261226_153106\Traces\verifyCheckoutFlowsWithCartMapParity_20261226_153310_trace.zip
+2026-12-26 15:33:19 INFO  [TestNG-test-ParallelTests-2] Log - Submitting empty address form
+2026-12-26 15:33:19 INFO  [TestNG-test-ParallelTests-3] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:33:19 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:33:19 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:33:19 INFO  [TestNG-test-ParallelTests-2] BaseTest - Closing browser
+2026-12-26 15:33:19 INFO  [TestNG-test-ParallelTests-3] BaseTest - Closing browser
+2026-12-26 15:33:19 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:33:19 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:33:19 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:33:19 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:33:21 INFO  [TestNG-test-ParallelTests-1] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:33:21 INFO  [TestNG-test-ParallelTests-1] Log - Opening My Account dropdown
+2026-12-26 15:33:22 INFO  [TestNG-test-ParallelTests-1] Log - Selecting My Account option: Register
+2026-12-26 15:33:22 INFO  [TestNG-test-ParallelTests-1] Log - Entering First Name: Emma
+2026-12-26 15:33:23 INFO  [TestNG-test-ParallelTests-1] Log - Entering Last Name: Watson
+2026-12-26 15:33:23 INFO  [TestNG-test-ParallelTests-1] Log - Entering E-Mail: userchk_1875b118@example.com
+2026-12-26 15:33:23 INFO  [TestNG-test-ParallelTests-1] Log - Entering Password
+2026-12-26 15:33:23 INFO  [TestNG-test-ParallelTests-1] Log - Setting Newsletter subscription to: false
+2026-12-26 15:33:23 INFO  [TestNG-test-ParallelTests-1] Log - Setting Privacy Policy agreement to: true
+2026-12-26 15:33:23 INFO  [TestNG-test-ParallelTests-1] Log - Submitting registration form
+2026-12-26 15:33:23 INFO  [TestNG-test-ParallelTests-2] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:33:23 INFO  [TestNG-test-ParallelTests-2] Log - Clicking footer link: Contact Us
+2026-12-26 15:33:24 INFO  [TestNG-test-ParallelTests-2] Log - Submitting Contact Us enquiry
+2026-12-26 15:33:24 INFO  [TestNG-test-ParallelTests-1] Log - Searching for product: iPhone
+2026-12-26 15:33:24 INFO  [TestNG-test-ParallelTests-2] BaseTest - Closing browser
+2026-12-26 15:33:24 INFO  [TestNG-test-ParallelTests-1] Log - Opening product from search results: iPhone
+2026-12-26 15:33:25 INFO  [TestNG-test-ParallelTests-3] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:33:25 INFO  [TestNG-test-ParallelTests-3] Log - Clicking footer link: About Us
+2026-12-26 15:33:25 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:33:25 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:33:25 INFO  [TestNG-test-ParallelTests-1] Log - Setting product quantity to: 2
+2026-12-26 15:33:25 INFO  [TestNG-test-ParallelTests-1] Log - Clicking Add to Cart on Product Details page
+2026-12-26 15:33:25 INFO  [TestNG-test-ParallelTests-1] Log - Clicking top-bar Shopping Cart link
+2026-12-26 15:33:26 INFO  [TestNG-test-ParallelTests-3] BaseTest - Closing browser
+2026-12-26 15:33:26 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:33:26 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:33:26 INFO  [TestNG-test-ParallelTests-1] Log - Clicking Checkout button on Shopping Cart page
+2026-12-26 15:33:27 INFO  [TestNG-test-ParallelTests-1] Log - Filling logged-in shipping address
+2026-12-26 15:33:28 INFO  [TestNG-test-ParallelTests-2] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:33:28 INFO  [TestNG-test-ParallelTests-2] Log - Clicking footer link: Contact Us
+2026-12-26 15:33:28 INFO  [TestNG-test-ParallelTests-1] Log - Selecting Flat Rate Shipping Method
+2026-12-26 15:33:29 INFO  [TestNG-test-ParallelTests-2] Log - Submitting Contact Us enquiry
+2026-12-26 15:33:29 INFO  [TestNG-test-ParallelTests-1] Log - Selecting Cash On Delivery Payment Method
+2026-12-26 15:33:29 INFO  [TestNG-test-ParallelTests-2] BaseTest - Closing browser
+2026-12-26 15:33:29 INFO  [TestNG-test-ParallelTests-1] Log - Entering order comment
+2026-12-26 15:33:29 INFO  [TestNG-test-ParallelTests-3] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:33:29 INFO  [TestNG-test-ParallelTests-3] Log - Clicking footer link: Privacy Policy
+2026-12-26 15:33:30 INFO  [TestNG-test-ParallelTests-1] Log - Confirming order
+2026-12-26 15:33:30 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:33:30 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:33:30 INFO  [TestNG-test-ParallelTests-1] BaseTest - Closing browser
+2026-12-26 15:33:30 INFO  [TestNG-test-ParallelTests-3] BaseTest - Closing browser
+2026-12-26 15:33:30 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:33:30 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:33:30 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:33:30 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:33:32 INFO  [TestNG-test-ParallelTests-2] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:33:32 INFO  [TestNG-test-ParallelTests-2] Log - Clicking footer link: Contact Us
+2026-12-26 15:33:33 INFO  [TestNG-test-ParallelTests-2] Log - Submitting Contact Us enquiry
+2026-12-26 15:33:34 INFO  [TestNG-test-ParallelTests-3] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:33:34 INFO  [TestNG-test-ParallelTests-3] Log - Clicking footer link: Terms & Conditions
+2026-12-26 15:33:34 INFO  [TestNG-test-ParallelTests-2] BaseTest - Closing browser
+2026-12-26 15:33:34 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:33:34 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:33:34 INFO  [TestNG-test-ParallelTests-1] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:33:34 INFO  [TestNG-test-ParallelTests-1] Log - Searching for product: iPhone
+2026-12-26 15:33:34 INFO  [TestNG-test-ParallelTests-3] BaseTest - Closing browser
+2026-12-26 15:33:35 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:33:35 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:33:35 INFO  [TestNG-test-ParallelTests-1] Log - Opening product from search results: iPhone
+2026-12-26 15:33:35 INFO  [TestNG-test-ParallelTests-1] Log - Setting product quantity to: 1
+2026-12-26 15:33:35 INFO  [TestNG-test-ParallelTests-1] Log - Clicking Add to Cart on Product Details page
+2026-12-26 15:33:36 INFO  [TestNG-test-ParallelTests-1] Log - Clicking top-bar Shopping Cart link
+2026-12-26 15:33:36 INFO  [TestNG-test-ParallelTests-1] Log - Clicking Checkout button on Shopping Cart page
+2026-12-26 15:33:37 INFO  [TestNG-test-ParallelTests-2] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:33:37 INFO  [TestNG-test-ParallelTests-2] Log - Hovering category dropdown: Desktops
+2026-12-26 15:33:37 INFO  [TestNG-test-ParallelTests-1] BaseTest - Closing browser
+2026-12-26 15:33:37 INFO  [TestNG-test-ParallelTests-2] Log - Clicking Show All for category: Desktops
+2026-12-26 15:33:38 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:33:38 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:33:38 INFO  [TestNG-test-ParallelTests-2] Log - Opening product from category listing: MacBook
+2026-12-26 15:33:38 INFO  [TestNG-test-ParallelTests-3] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:33:38 INFO  [TestNG-test-ParallelTests-3] Log - Clicking footer link: Delivery Information
+2026-12-26 15:33:39 INFO  [TestNG-test-ParallelTests-2] Log - Clicking Compare this Product on Product Details page
+2026-12-26 15:33:39 INFO  [TestNG-test-ParallelTests-2] Log - Navigating to direct category: Phones & PDAs
+2026-12-26 15:33:39 INFO  [TestNG-test-ParallelTests-3] BaseTest - Closing browser
+2026-12-26 15:33:39 INFO  [TestNG-test-ParallelTests-2] Log - Opening product from category listing: iPhone
+2026-12-26 15:33:40 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:33:40 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:33:40 INFO  [TestNG-test-ParallelTests-2] Log - Clicking Compare this Product on Product Details page
+2026-12-26 15:33:41 INFO  [TestNG-test-ParallelTests-1] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:33:41 INFO  [TestNG-test-ParallelTests-2] Log - Adding compared product to cart: MacBook
+2026-12-26 15:33:41 INFO  [TestNG-test-ParallelTests-2] Log - Clicking top-bar Shopping Cart link
+2026-12-26 15:33:41 INFO  [TestNG-test-ParallelTests-1] BaseTest - Closing browser
+2026-12-26 15:33:41 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:33:42 INFO  [TestNG-test-ParallelTests-3] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:33:42 INFO  [TestNG-test-ParallelTests-3] Log - Clicking footer link: Site Map
+2026-12-26 15:33:43 INFO  [TestNG-test-ParallelTests-3] BaseTest - Closing browser
+2026-12-26 15:33:43 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:33:43 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:33:45 INFO  [TestNG-test-ParallelTests-3] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:33:45 INFO  [TestNG-test-ParallelTests-3] Log - Clicking footer link: Brands
+2026-12-26 15:33:45 INFO  [TestNG-test-ParallelTests-3] BaseTest - Closing browser
+2026-12-26 15:33:45 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:33:45 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:33:47 INFO  [TestNG-test-ParallelTests-3] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:33:47 INFO  [TestNG-test-ParallelTests-3] Log - Clicking footer link: Specials
+2026-12-26 15:33:48 INFO  [TestNG-test-ParallelTests-2] BaseTest - Closing browser
+2026-12-26 15:33:48 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:33:48 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:33:48 INFO  [TestNG-test-ParallelTests-3] BaseTest - Closing browser
+2026-12-26 15:33:48 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:33:48 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:33:50 INFO  [TestNG-test-ParallelTests-2] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:33:50 INFO  [TestNG-test-ParallelTests-2] Log - Searching for product: iPhone
+2026-12-26 15:33:50 INFO  [TestNG-test-ParallelTests-2] Log - Opening product from search results: iPhone
+2026-12-26 15:33:51 INFO  [TestNG-test-ParallelTests-3] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:33:51 INFO  [TestNG-test-ParallelTests-3] Log - Clicking footer link: Gift Certificates
+2026-12-26 15:33:51 INFO  [TestNG-test-ParallelTests-2] Log - Setting product quantity to: 1
+2026-12-26 15:33:51 INFO  [TestNG-test-ParallelTests-2] Log - Clicking Add to Cart on Product Details page
+2026-12-26 15:33:51 INFO  [TestNG-test-ParallelTests-2] Log - Clicking top-bar Shopping Cart link
+2026-12-26 15:33:51 INFO  [TestNG-test-ParallelTests-3] BaseTest - Closing browser
+2026-12-26 15:33:52 INFO  [TestNG-test-ParallelTests-2] Log - Clicking Checkout button on Shopping Cart page
+2026-12-26 15:33:52 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:33:52 INFO  [TestNG-test-ParallelTests-2] Log - Selecting Guest Checkout option
+2026-12-26 15:33:52 INFO  [TestNG-test-ParallelTests-2] Log - Filling guest checkout personal and shipping details
+2026-12-26 15:33:53 INFO  [TestNG-test-ParallelTests-2] Log - Selecting Flat Rate Shipping Method
+2026-12-26 15:33:53 INFO  [TestNG-test-ParallelTests-2] Log - Selecting Cash On Delivery Payment Method
+2026-12-26 15:33:54 INFO  [TestNG-test-ParallelTests-2] Log - Confirming order
+2026-12-26 15:33:54 INFO  [TestNG-test-ParallelTests-2] BaseTest - Closing browser
+2026-12-26 15:33:54 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:33:54 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:33:56 INFO  [TestNG-test-ParallelTests-2] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:33:56 INFO  [TestNG-test-ParallelTests-2] Log - Opening My Account dropdown
+2026-12-26 15:33:56 INFO  [TestNG-test-ParallelTests-2] Log - Selecting My Account option: Register
+2026-12-26 15:33:56 INFO  [TestNG-test-ParallelTests-2] Log - Entering First Name: Kiaan
+2026-12-26 15:33:56 INFO  [TestNG-test-ParallelTests-2] Log - Entering Last Name: Newton
+2026-12-26 15:33:56 INFO  [TestNG-test-ParallelTests-2] Log - Entering E-Mail: e2e2_d40a86b3@example.com
+2026-12-26 15:33:56 INFO  [TestNG-test-ParallelTests-2] Log - Entering Password
+2026-12-26 15:33:56 INFO  [TestNG-test-ParallelTests-2] Log - Setting Newsletter subscription to: false
+2026-12-26 15:33:56 INFO  [TestNG-test-ParallelTests-2] Log - Setting Privacy Policy agreement to: true
+2026-12-26 15:33:56 INFO  [TestNG-test-ParallelTests-2] Log - Submitting registration form
+2026-12-26 15:33:57 INFO  [TestNG-test-ParallelTests-2] Log - Opening My Account dropdown
+2026-12-26 15:33:57 INFO  [TestNG-test-ParallelTests-2] Log - Selecting My Account option: Logout
+2026-12-26 15:33:57 INFO  [TestNG-test-ParallelTests-2] Log - Opening My Account dropdown
+2026-12-26 15:33:57 INFO  [TestNG-test-ParallelTests-2] Log - Selecting My Account option: Login
+2026-12-26 15:33:57 INFO  [TestNG-test-ParallelTests-2] Log - Entering login email: e2e2_d40a86b3@example.com
+2026-12-26 15:33:57 INFO  [TestNG-test-ParallelTests-2] Log - Entering login password
+2026-12-26 15:33:57 INFO  [TestNG-test-ParallelTests-2] Log - Clicking Login button
+2026-12-26 15:33:58 INFO  [TestNG-test-ParallelTests-2] Log - Searching for product: iPhone
+2026-12-26 15:33:58 INFO  [TestNG-test-ParallelTests-2] Log - Opening product from search results: iPhone
+2026-12-26 15:33:58 INFO  [TestNG-test-ParallelTests-2] Log - Setting product quantity to: 1
+2026-12-26 15:33:58 INFO  [TestNG-test-ParallelTests-2] Log - Clicking Add to Cart on Product Details page
+2026-12-26 15:33:58 INFO  [TestNG-test-ParallelTests-2] Log - Clicking top-bar Shopping Cart link
+2026-12-26 15:33:59 INFO  [TestNG-test-ParallelTests-2] Log - Updating cart quantity for iPhone to 2
+2026-12-26 15:33:59 INFO  [TestNG-test-ParallelTests-2] Log - Clicking top-bar Shopping Cart link
+2026-12-26 15:34:06 INFO  [TestNG-test-ParallelTests-2] Log - Clicking Checkout button on Shopping Cart page
+2026-12-26 15:34:06 INFO  [TestNG-test-ParallelTests-2] Log - Filling logged-in shipping address
+2026-12-26 15:34:06 INFO  [TestNG-test-ParallelTests-2] Log - Selecting Flat Rate Shipping Method
+2026-12-26 15:34:07 INFO  [TestNG-test-ParallelTests-2] Log - Selecting Cash On Delivery Payment Method
+2026-12-26 15:34:07 INFO  [TestNG-test-ParallelTests-2] Log - Confirming order
+2026-12-26 15:34:07 INFO  [TestNG-test-ParallelTests-2] BaseTest - Closing browser
+2026-12-26 15:34:08 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:34:08 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:34:09 INFO  [TestNG-test-ParallelTests-2] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:34:09 INFO  [TestNG-test-ParallelTests-2] Log - Opening My Account dropdown
+2026-12-26 15:34:09 INFO  [TestNG-test-ParallelTests-2] Log - Selecting My Account option: Register
+2026-12-26 15:34:10 INFO  [TestNG-test-ParallelTests-2] Log - Entering First Name: Reuben
+2026-12-26 15:34:10 INFO  [TestNG-test-ParallelTests-2] Log - Entering Last Name: Cobb
+2026-12-26 15:34:10 INFO  [TestNG-test-ParallelTests-2] Log - Entering E-Mail: e2e6_e815ccf8@example.com
+2026-12-26 15:34:10 INFO  [TestNG-test-ParallelTests-2] Log - Entering Password
+2026-12-26 15:34:10 INFO  [TestNG-test-ParallelTests-2] Log - Setting Newsletter subscription to: false
+2026-12-26 15:34:10 INFO  [TestNG-test-ParallelTests-2] Log - Setting Privacy Policy agreement to: true
+2026-12-26 15:34:10 INFO  [TestNG-test-ParallelTests-2] Log - Submitting registration form
+2026-12-26 15:34:10 INFO  [TestNG-test-ParallelTests-2] Log - Clicking Continue on registration success page
+2026-12-26 15:34:11 INFO  [TestNG-test-ParallelTests-2] Log - Navigating to Edit Account Information
+2026-12-26 15:34:11 INFO  [TestNG-test-ParallelTests-2] Log - Updating account info: VerifiedFirst VerifiedLast
+2026-12-26 15:34:11 INFO  [TestNG-test-ParallelTests-2] Log - Opening My Account dropdown
+2026-12-26 15:34:11 INFO  [TestNG-test-ParallelTests-2] Log - Selecting My Account option: Logout
+2026-12-26 15:34:11 INFO  [TestNG-test-ParallelTests-2] Log - Opening My Account dropdown
+2026-12-26 15:34:11 INFO  [TestNG-test-ParallelTests-2] Log - Selecting My Account option: Login
+2026-12-26 15:34:12 INFO  [TestNG-test-ParallelTests-2] Log - Entering login email: e2e6_e815ccf8@example.com
+2026-12-26 15:34:12 INFO  [TestNG-test-ParallelTests-2] Log - Entering login password
+2026-12-26 15:34:12 INFO  [TestNG-test-ParallelTests-2] Log - Clicking Login button
+2026-12-26 15:34:12 INFO  [TestNG-test-ParallelTests-2] Log - Navigating to Edit Account Information
+2026-12-26 15:34:12 INFO  [TestNG-test-ParallelTests-2] Log - Opening My Account dropdown
+2026-12-26 15:34:12 INFO  [TestNG-test-ParallelTests-2] Log - Selecting My Account option: Logout
+2026-12-26 15:34:13 INFO  [TestNG-test-ParallelTests-2] BaseTest - Closing browser
+2026-12-26 15:34:13 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:34:13 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:34:14 INFO  [TestNG-test-ParallelTests-2] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:34:14 INFO  [TestNG-test-ParallelTests-2] Log - Opening My Account dropdown
+2026-12-26 15:34:15 INFO  [TestNG-test-ParallelTests-2] Log - Selecting My Account option: Register
+2026-12-26 15:34:15 INFO  [TestNG-test-ParallelTests-2] Log - Entering First Name: Bo
+2026-12-26 15:34:15 INFO  [TestNG-test-ParallelTests-2] Log - Entering Last Name: Lynn
+2026-12-26 15:34:15 INFO  [TestNG-test-ParallelTests-2] Log - Entering E-Mail: e2e3_9f78efe2@example.com
+2026-12-26 15:34:15 INFO  [TestNG-test-ParallelTests-2] Log - Entering Password
+2026-12-26 15:34:15 INFO  [TestNG-test-ParallelTests-2] Log - Setting Newsletter subscription to: false
+2026-12-26 15:34:15 INFO  [TestNG-test-ParallelTests-2] Log - Setting Privacy Policy agreement to: true
+2026-12-26 15:34:15 INFO  [TestNG-test-ParallelTests-2] Log - Submitting registration form
+2026-12-26 15:34:16 INFO  [TestNG-test-ParallelTests-2] Log - Searching for product: iPhone
+2026-12-26 15:34:16 INFO  [TestNG-test-ParallelTests-2] Log - Opening product from search results: iPhone
+2026-12-26 15:34:16 INFO  [TestNG-test-ParallelTests-2] Log - Clicking Add to Wish List on Product Details page
+2026-12-26 15:34:16 INFO  [TestNG-test-ParallelTests-2] Log - Clicking top-bar Wish List link
+2026-12-26 15:34:17 INFO  [TestNG-test-ParallelTests-2] Log - Moving product from Wishlist to Cart: iPhone
+2026-12-26 15:34:17 INFO  [TestNG-test-ParallelTests-2] Log - Clicking top-bar Shopping Cart link
+2026-12-26 15:34:17 INFO  [TestNG-test-ParallelTests-2] Log - Clicking Checkout button on Shopping Cart page
+2026-12-26 15:34:18 INFO  [TestNG-test-ParallelTests-2] Log - Filling logged-in shipping address
+2026-12-26 15:34:18 INFO  [TestNG-test-ParallelTests-2] Log - Selecting Flat Rate Shipping Method
+2026-12-26 15:34:19 INFO  [TestNG-test-ParallelTests-2] Log - Selecting Cash On Delivery Payment Method
+2026-12-26 15:34:19 INFO  [TestNG-test-ParallelTests-2] Log - Confirming order
+2026-12-26 15:34:19 INFO  [TestNG-test-ParallelTests-2] BaseTest - Closing browser
+2026-12-26 15:34:20 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:34:20 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:34:21 INFO  [TestNG-test-ParallelTests-2] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:34:21 INFO  [TestNG-test-ParallelTests-2] Log - Searching for product: MacBook
+2026-12-26 15:34:22 INFO  [TestNG-test-ParallelTests-2] Log - Opening product from search results: MacBook
+2026-12-26 15:34:22 INFO  [TestNG-test-ParallelTests-2] Log - Setting product quantity to: 1
+2026-12-26 15:34:22 INFO  [TestNG-test-ParallelTests-2] Log - Clicking Add to Cart on Product Details page
+2026-12-26 15:34:22 INFO  [TestNG-test-ParallelTests-2] Log - Searching for product: iPhone
+2026-12-26 15:34:22 INFO  [TestNG-test-ParallelTests-2] Log - Opening product from search results: iPhone
+2026-12-26 15:34:23 INFO  [TestNG-test-ParallelTests-2] Log - Setting product quantity to: 1
+2026-12-26 15:34:23 INFO  [TestNG-test-ParallelTests-2] Log - Clicking Add to Cart on Product Details page
+2026-12-26 15:34:23 INFO  [TestNG-test-ParallelTests-2] Log - Clicking top-bar Shopping Cart link
+2026-12-26 15:34:23 INFO  [TestNG-test-ParallelTests-2] Log - Removing product from cart: MacBook
+2026-12-26 15:34:23 INFO  [TestNG-test-ParallelTests-2] Log - Removing product from cart: iPhone
+2026-12-26 15:34:24 INFO  [TestNG-test-ParallelTests-2] BaseTest - Closing browser
+2026-12-26 15:34:24 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:34:24 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:34:25 INFO  [TestNG-test-ParallelTests-2] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:34:25 INFO  [TestNG-test-ParallelTests-2] Log - Opening My Account dropdown
+2026-12-26 15:34:26 INFO  [TestNG-test-ParallelTests-2] Log - Selecting My Account option: Register
+2026-12-26 15:34:26 INFO  [TestNG-test-ParallelTests-2] Log - Entering First Name: Kamdyn
+2026-12-26 15:34:26 INFO  [TestNG-test-ParallelTests-2] Log - Entering Last Name: Moses
+2026-12-26 15:34:26 INFO  [TestNG-test-ParallelTests-2] Log - Entering E-Mail: e2e1_8134d80e@example.com
+2026-12-26 15:34:26 INFO  [TestNG-test-ParallelTests-2] Log - Entering Password
+2026-12-26 15:34:26 INFO  [TestNG-test-ParallelTests-2] Log - Setting Newsletter subscription to: false
+2026-12-26 15:34:26 INFO  [TestNG-test-ParallelTests-2] Log - Setting Privacy Policy agreement to: true
+2026-12-26 15:34:26 INFO  [TestNG-test-ParallelTests-2] Log - Submitting registration form
+2026-12-26 15:34:27 INFO  [TestNG-test-ParallelTests-2] Log - Navigating to direct category: Phones & PDAs
+2026-12-26 15:34:27 INFO  [TestNG-test-ParallelTests-2] Log - Opening product from category listing: iPhone
+2026-12-26 15:34:27 INFO  [TestNG-test-ParallelTests-2] Log - Clicking Add to Cart on Product Details page
+2026-12-26 15:34:27 INFO  [TestNG-test-ParallelTests-2] Log - Clicking top-bar Shopping Cart link
+2026-12-26 15:34:28 INFO  [TestNG-test-ParallelTests-2] Log - Clicking Checkout button on Shopping Cart page
+2026-12-26 15:34:28 INFO  [TestNG-test-ParallelTests-2] Log - Filling logged-in shipping address
+2026-12-26 15:34:29 INFO  [TestNG-test-ParallelTests-2] Log - Selecting Flat Rate Shipping Method
+2026-12-26 15:34:29 INFO  [TestNG-test-ParallelTests-2] Log - Selecting Cash On Delivery Payment Method
+2026-12-26 15:34:29 INFO  [TestNG-test-ParallelTests-2] Log - Confirming order
+2026-12-26 15:34:30 INFO  [TestNG-test-ParallelTests-2] Log - Opening My Account dropdown
+2026-12-26 15:34:30 INFO  [TestNG-test-ParallelTests-2] Log - Selecting My Account option: Logout
+2026-12-26 15:34:30 INFO  [TestNG-test-ParallelTests-2] Log - Opening My Account dropdown
+2026-12-26 15:34:30 INFO  [TestNG-test-ParallelTests-2] BaseTest - Closing browser
+2026-12-26 15:34:30 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:34:31 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:34:32 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:34:32 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 15:34:33 INFO  [main] Log - Selecting My Account option: Login
+2026-12-26 15:34:33 INFO  [main] Log - Entering login email: pwtest_1797391640970@example.com
+2026-12-26 15:34:33 INFO  [main] Log - Entering login password
+2026-12-26 15:34:33 INFO  [main] Log - Clicking Login button
+2026-12-26 15:34:33 INFO  [main] BaseTest - Closing browser
+2026-12-26 15:34:34 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:34:34 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:34:35 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:34:35 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 15:34:36 INFO  [main] Log - Selecting My Account option: Login
+2026-12-26 15:34:36 INFO  [main] Log - Entering login email: invalid_email_only
+2026-12-26 15:34:36 INFO  [main] Log - Entering login password
+2026-12-26 15:34:36 INFO  [main] Log - Clicking Login button
+2026-12-26 15:34:36 INFO  [main] BaseTest - Closing browser
+2026-12-26 15:34:36 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:34:36 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:34:38 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:34:38 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 15:34:38 INFO  [main] Log - Selecting My Account option: Login
+2026-12-26 15:34:38 INFO  [main] Log - Entering login email: bad_user_abc
+2026-12-26 15:34:38 INFO  [main] Log - Entering login password
+2026-12-26 15:34:38 INFO  [main] Log - Clicking Login button
+2026-12-26 15:34:39 INFO  [main] BaseTest - Closing browser
+2026-12-26 15:34:39 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:34:39 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:34:40 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:34:40 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 15:34:41 INFO  [main] Log - Selecting My Account option: Login
+2026-12-26 15:34:41 INFO  [main] Log - Entering login email: nobody_998877@example.com
+2026-12-26 15:34:41 INFO  [main] Log - Entering login password
+2026-12-26 15:34:41 INFO  [main] Log - Clicking Login button
+2026-12-26 15:34:41 INFO  [main] BaseTest - Closing browser
+2026-12-26 15:34:41 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:34:41 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:34:43 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:34:43 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 15:34:43 INFO  [main] Log - Selecting My Account option: Login
+2026-12-26 15:34:43 INFO  [main] Log - Entering login email: 
+2026-12-26 15:34:43 INFO  [main] Log - Entering login password
+2026-12-26 15:34:43 INFO  [main] Log - Clicking Login button
+2026-12-26 15:34:43 INFO  [main] BaseTest - Closing browser
+2026-12-26 15:34:44 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:34:44 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:34:45 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:34:45 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 15:34:45 INFO  [main] Log - Selecting My Account option: Login
+2026-12-26 15:34:46 INFO  [main] BaseTest - Closing browser
+2026-12-26 15:34:46 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:34:46 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:34:47 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:34:47 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 15:34:48 INFO  [main] Log - Selecting My Account option: Register
+2026-12-26 15:34:48 INFO  [main] Log - Entering First Name: Lock
+2026-12-26 15:34:48 INFO  [main] Log - Entering Last Name: Test
+2026-12-26 15:34:48 INFO  [main] Log - Entering E-Mail: lockchk_6a532007@example.com
+2026-12-26 15:34:48 INFO  [main] Log - Entering Password
+2026-12-26 15:34:48 INFO  [main] Log - Setting Newsletter subscription to: false
+2026-12-26 15:34:48 INFO  [main] Log - Setting Privacy Policy agreement to: true
+2026-12-26 15:34:48 INFO  [main] Log - Submitting registration form
+2026-12-26 15:34:48 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 15:34:48 INFO  [main] Log - Selecting My Account option: Logout
+2026-12-26 15:34:49 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 15:34:49 INFO  [main] Log - Selecting My Account option: Login
+2026-12-26 15:34:49 INFO  [main] Log - Entering login email: lockchk_6a532007@example.com
+2026-12-26 15:34:49 INFO  [main] Log - Entering login password
+2026-12-26 15:34:49 INFO  [main] Log - Clicking Login button
+2026-12-26 15:34:49 INFO  [main] Log - Entering login email: lockchk_6a532007@example.com
+2026-12-26 15:34:49 INFO  [main] Log - Entering login password
+2026-12-26 15:34:49 INFO  [main] Log - Clicking Login button
+2026-12-26 15:34:50 INFO  [main] Log - Entering login email: lockchk_6a532007@example.com
+2026-12-26 15:34:50 INFO  [main] Log - Entering login password
+2026-12-26 15:34:50 INFO  [main] Log - Clicking Login button
+2026-12-26 15:34:50 INFO  [main] Log - Entering login email: lockchk_6a532007@example.com
+2026-12-26 15:34:50 INFO  [main] Log - Entering login password
+2026-12-26 15:34:50 INFO  [main] Log - Clicking Login button
+2026-12-26 15:34:50 INFO  [main] Log - Entering login email: lockchk_6a532007@example.com
+2026-12-26 15:34:50 INFO  [main] Log - Entering login password
+2026-12-26 15:34:50 INFO  [main] Log - Clicking Login button
+2026-12-26 15:34:51 INFO  [main] Log - Entering login email: lockchk_6a532007@example.com
+2026-12-26 15:34:51 INFO  [main] Log - Entering login password
+2026-12-26 15:34:51 INFO  [main] Log - Clicking Login button
+2026-12-26 15:34:51 INFO  [main] BaseTest - Closing browser
+2026-12-26 15:34:51 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:34:51 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:34:53 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:34:53 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 15:34:53 INFO  [main] Log - Selecting My Account option: Login
+2026-12-26 15:34:53 INFO  [main] Log - Entering login email: pwtest_1797391640970@example.com
+2026-12-26 15:34:53 INFO  [main] Log - Entering login password
+2026-12-26 15:34:53 INFO  [main] Log - Clicking Login button
+2026-12-26 15:34:54 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 15:34:54 INFO  [main] BaseTest - Closing browser
+2026-12-26 15:34:54 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:34:54 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:34:56 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:34:56 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 15:34:56 INFO  [main] Log - Selecting My Account option: Login
+2026-12-26 15:34:56 INFO  [main] Log - Entering login email: pwtest_1797391640970@example.com
+2026-12-26 15:34:56 INFO  [main] Log - Entering login password
+2026-12-26 15:34:56 INFO  [main] Log - Clicking Login button
+2026-12-26 15:34:57 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 15:34:57 INFO  [main] Log - Selecting My Account option: Logout
+2026-12-26 15:34:58 INFO  [main] BaseTest - Closing browser
+2026-12-26 15:34:58 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:34:58 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:34:59 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:34:59 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 15:35:00 INFO  [main] Log - Selecting My Account option: Login
+2026-12-26 15:35:00 INFO  [main] Log - Entering login email: pwtest_1797391640970@example.com
+2026-12-26 15:35:00 INFO  [main] Log - Entering login password
+2026-12-26 15:35:00 INFO  [main] Log - Clicking Login button
+2026-12-26 15:35:00 INFO  [main] BaseTest - Closing browser
+2026-12-26 15:35:01 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:35:01 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:35:02 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:35:02 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 15:35:02 INFO  [main] Log - Selecting My Account option: Login
+2026-12-26 15:35:02 INFO  [main] Log - Entering login email: pwtest_1797391640970@example.com
+2026-12-26 15:35:03 INFO  [main] Log - Entering login password
+2026-12-26 15:35:03 INFO  [main] Log - Clicking Login button
+2026-12-26 15:35:03 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 15:35:03 INFO  [main] Log - Selecting My Account option: Logout
+2026-12-26 15:35:03 INFO  [main] Log - Clicking Continue on Account Logout page
+2026-12-26 15:35:04 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 15:35:04 INFO  [main] BaseTest - Closing browser
+2026-12-26 15:35:04 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:35:04 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:35:05 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:35:05 INFO  [main] Log - Searching for product: MacBook
+2026-12-26 15:35:06 INFO  [main] Log - Opening product from search results: MacBook
+2026-12-26 15:35:06 INFO  [main] Log - Setting product quantity to: 1
+2026-12-26 15:35:06 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-26 15:35:06 INFO  [main] Log - Searching for product: MacBook
+2026-12-26 15:35:07 INFO  [main] Log - Opening product from search results: MacBook
+2026-12-26 15:35:07 INFO  [main] Log - Setting product quantity to: 1
+2026-12-26 15:35:07 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-26 15:35:07 INFO  [main] Log - Clicking top-bar Shopping Cart link
+2026-12-26 15:35:08 INFO  [main] BaseTest - Closing browser
+2026-12-26 15:35:08 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:35:08 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:35:09 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:35:09 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 15:35:10 INFO  [main] Log - Selecting My Account option: Login
+2026-12-26 15:35:10 INFO  [main] Log - Entering login email: pwtest_1797391640970@example.com
+2026-12-26 15:35:10 INFO  [main] Log - Entering login password
+2026-12-26 15:35:10 INFO  [main] Log - Clicking Login button
+2026-12-26 15:35:10 INFO  [main] Log - Clicking top-bar Shopping Cart link
+2026-12-26 15:35:10 INFO  [main] Log - Searching for product: MacBook
+2026-12-26 15:35:11 INFO  [main] Log - Opening product from search results: MacBook
+2026-12-26 15:35:11 INFO  [main] Log - Setting product quantity to: 1
+2026-12-26 15:35:11 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-26 15:35:11 INFO  [main] Log - Clicking top-bar Shopping Cart link
+2026-12-26 15:35:12 INFO  [main] Log - Clicking top-bar Shopping Cart link
+2026-12-26 15:35:12 INFO  [main] Log - Clicking Checkout button on Shopping Cart page
+2026-12-26 15:35:13 INFO  [main] Log - Clicking top-bar Shopping Cart link
+2026-12-26 15:35:13 INFO  [main] Log - Removing product from cart: MacBook
+2026-12-26 15:35:13 INFO  [main] BaseTest - Closing browser
+2026-12-26 15:35:14 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:35:14 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:35:15 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:35:15 INFO  [main] Log - Searching for product: MacBook
+2026-12-26 15:35:16 INFO  [main] Log - Opening product from search results: MacBook
+2026-12-26 15:35:16 INFO  [main] Log - Setting product quantity to: 1
+2026-12-26 15:35:16 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-26 15:35:16 INFO  [main] Log - Clicking top-bar Shopping Cart link
+2026-12-26 15:35:16 INFO  [main] Log - Applying coupon code: INVALID99
+2026-12-26 15:35:17 INFO  [main] BaseTest - Closing browser
+2026-12-26 15:35:17 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:35:17 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:35:18 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:35:18 INFO  [main] Log - Searching for product: MacBook
+2026-12-26 15:35:19 INFO  [main] Log - Opening product from search results: MacBook
+2026-12-26 15:35:19 INFO  [main] Log - Setting product quantity to: 1
+2026-12-26 15:35:19 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-26 15:35:20 INFO  [main] Log - Clicking top-bar Shopping Cart link
+2026-12-26 15:35:20 INFO  [main] Log - Applying coupon code: 
+2026-12-26 15:35:20 INFO  [main] BaseTest - Closing browser
+2026-12-26 15:35:20 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:35:20 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:35:22 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:35:22 INFO  [main] Log - Searching for product: MacBook
+2026-12-26 15:35:22 INFO  [main] Log - Opening product from search results: MacBook
+2026-12-26 15:35:22 INFO  [main] Log - Setting product quantity to: 1
+2026-12-26 15:35:23 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-26 15:35:23 INFO  [main] Log - Clicking top-bar Shopping Cart link
+2026-12-26 15:35:23 INFO  [main] Log - Applying gift certificate code: VOUCH99
+2026-12-26 15:35:23 INFO  [main] BaseTest - Closing browser
+2026-12-26 15:35:23 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:35:23 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:35:25 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:35:25 INFO  [main] Log - Searching for product: MacBook
+2026-12-26 15:35:25 INFO  [main] Log - Opening product from search results: MacBook
+2026-12-26 15:35:26 INFO  [main] Log - Setting product quantity to: 1
+2026-12-26 15:35:26 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-26 15:35:26 INFO  [main] Log - Clicking top-bar Shopping Cart link
+2026-12-26 15:35:26 INFO  [main] Log - Applying gift certificate code: 
+2026-12-26 15:35:26 INFO  [main] BaseTest - Closing browser
+2026-12-26 15:35:27 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:35:27 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:35:28 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:35:28 INFO  [main] Log - Clicking store logo to navigate to Home page
+2026-12-26 15:35:29 INFO  [main] Log - Searching for product: MacBook
+2026-12-26 15:35:29 INFO  [main] Log - Opening product from search results: MacBook
+2026-12-26 15:35:29 INFO  [main] Log - Setting product quantity to: 1
+2026-12-26 15:35:29 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-26 15:35:29 INFO  [main] Log - Clicking top-bar Shopping Cart link
+2026-12-26 15:35:30 INFO  [main] Log - Submitting raw cart quantity '0' for MacBook
+2026-12-26 15:35:30 INFO  [main] Log - Clicking store logo to navigate to Home page
+2026-12-26 15:35:30 INFO  [main] Log - Searching for product: MacBook
+2026-12-26 15:35:31 INFO  [main] Log - Opening product from search results: MacBook
+2026-12-26 15:35:31 INFO  [main] Log - Setting product quantity to: 1
+2026-12-26 15:35:31 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-26 15:35:31 INFO  [main] Log - Clicking top-bar Shopping Cart link
+2026-12-26 15:35:31 INFO  [main] Log - Submitting raw cart quantity '-1' for MacBook
+2026-12-26 15:35:32 INFO  [main] Log - Clicking store logo to navigate to Home page
+2026-12-26 15:35:32 INFO  [main] Log - Searching for product: MacBook
+2026-12-26 15:35:32 INFO  [main] Log - Opening product from search results: MacBook
+2026-12-26 15:35:33 INFO  [main] Log - Setting product quantity to: 1
+2026-12-26 15:35:33 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-26 15:35:33 INFO  [main] Log - Clicking top-bar Shopping Cart link
+2026-12-26 15:35:33 INFO  [main] Log - Submitting raw cart quantity 'abc' for MacBook
+2026-12-26 15:35:34 INFO  [main] BaseTest - Closing browser
+2026-12-26 15:35:34 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:35:34 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:35:35 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:35:35 INFO  [main] Log - Searching for product: MacBook
+2026-12-26 15:35:36 INFO  [main] Log - Opening product from search results: MacBook
+2026-12-26 15:35:36 INFO  [main] Log - Setting product quantity to: 1
+2026-12-26 15:35:36 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-26 15:35:37 INFO  [main] Log - Opening header mini-cart dropdown
+2026-12-26 15:35:37 INFO  [main] Log - Removing item from mini-cart: MacBook
+2026-12-26 15:35:37 INFO  [main] BaseTest - Closing browser
+2026-12-26 15:35:37 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:35:37 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:35:39 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:35:39 INFO  [main] Log - Searching for product: MacBook
+2026-12-26 15:35:39 INFO  [main] Log - Opening product from search results: MacBook
+2026-12-26 15:35:39 INFO  [main] Log - Setting product quantity to: 99999
+2026-12-26 15:35:39 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-26 15:35:40 INFO  [main] Log - Clicking top-bar Shopping Cart link
+2026-12-26 15:35:40 INFO  [main] BaseTest - Closing browser
+2026-12-26 15:35:40 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:35:40 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:35:42 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:35:42 INFO  [main] Log - Searching for product: MacBook
+2026-12-26 15:35:42 INFO  [main] Log - Opening product from search results: MacBook
+2026-12-26 15:35:42 INFO  [main] Log - Setting product quantity to: 1
+2026-12-26 15:35:43 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-26 15:35:43 INFO  [main] Log - Searching for product: iPhone
+2026-12-26 15:35:43 INFO  [main] Log - Opening product from search results: iPhone
+2026-12-26 15:35:43 INFO  [main] Log - Setting product quantity to: 1
+2026-12-26 15:35:43 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-26 15:35:44 INFO  [main] Log - Clicking top-bar Shopping Cart link
+2026-12-26 15:35:44 INFO  [main] Log - Removing product from cart: iPhone
+2026-12-26 15:35:44 INFO  [main] Log - Removing product from cart: MacBook
+2026-12-26 15:35:44 INFO  [main] BaseTest - Closing browser
+2026-12-26 15:35:45 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:35:45 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:35:46 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:35:46 INFO  [main] Log - Searching for product: MacBook
+2026-12-26 15:35:47 INFO  [main] Log - Opening product from search results: MacBook
+2026-12-26 15:35:47 INFO  [main] Log - Setting product quantity to: 1
+2026-12-26 15:35:47 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-26 15:35:47 INFO  [main] Log - Searching for product: iPhone
+2026-12-26 15:35:47 INFO  [main] Log - Opening product from search results: iPhone
+2026-12-26 15:35:48 INFO  [main] Log - Setting product quantity to: 2
+2026-12-26 15:35:48 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-26 15:35:48 INFO  [main] Log - Clicking top-bar Shopping Cart link
+2026-12-26 15:35:49 INFO  [main] BaseTest - Closing browser
+2026-12-26 15:35:49 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:35:49 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:35:50 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:35:50 INFO  [main] Log - Searching for product: MacBook
+2026-12-26 15:35:51 INFO  [main] Log - Opening product from search results: MacBook
+2026-12-26 15:35:51 INFO  [main] Log - Setting product quantity to: 2
+2026-12-26 15:35:51 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-26 15:35:51 INFO  [main] Log - Clicking top-bar Shopping Cart link
+2026-12-26 15:35:52 INFO  [main] Log - Updating cart quantity for MacBook to 3
+2026-12-26 15:35:52 INFO  [main] BaseTest - Closing browser
+2026-12-26 15:35:52 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:35:52 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:35:53 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:35:53 INFO  [main] Log - Searching for product: iPhone
+2026-12-26 15:35:54 INFO  [main] Log - Opening product from search results: iPhone
+2026-12-26 15:35:54 INFO  [main] Log - Setting product quantity to: 1
+2026-12-26 15:35:54 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-26 15:35:54 INFO  [main] Log - Clicking top-bar Shopping Cart link
+2026-12-26 15:35:55 INFO  [main] Log - Updating cart quantity for iPhone to 2
+2026-12-26 15:35:55 INFO  [main] BaseTest - Closing browser
+2026-12-26 15:35:55 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:35:55 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:35:57 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:35:57 INFO  [main] Log - Clicking Add to Wish List on featured card: MacBook
+2026-12-26 15:35:57 INFO  [main] Log - Clicking top-bar Wish List link
+2026-12-26 15:36:04 INFO  [main] BaseTest - Closing browser
+2026-12-26 15:36:04 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:36:04 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:36:06 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:36:06 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 15:36:06 INFO  [main] Log - Selecting My Account option: Login
+2026-12-26 15:36:06 INFO  [main] Log - Entering login email: pwtest_1797391640970@example.com
+2026-12-26 15:36:06 INFO  [main] Log - Entering login password
+2026-12-26 15:36:06 INFO  [main] Log - Clicking Login button
+2026-12-26 15:36:07 INFO  [main] Log - Clicking top-bar Wish List link
+2026-12-26 15:36:07 INFO  [main] Log - Clicking top-bar Shopping Cart link
+2026-12-26 15:36:07 INFO  [main] Log - Searching for product: MacBook
+2026-12-26 15:36:07 INFO  [main] Log - Opening product from search results: MacBook
+2026-12-26 15:36:08 INFO  [main] Log - Clicking Add to Wish List on Product Details page
+2026-12-26 15:36:08 INFO  [main] Log - Searching for product: MacBook
+2026-12-26 15:36:08 INFO  [main] Log - Opening product from search results: MacBook
+2026-12-26 15:36:08 INFO  [main] Log - Clicking Add to Wish List on Product Details page
+2026-12-26 15:36:09 INFO  [main] Log - Searching for product: iPhone
+2026-12-26 15:36:09 INFO  [main] Log - Opening product from search results: iPhone
+2026-12-26 15:36:09 INFO  [main] Log - Clicking Add to Wish List on Product Details page
+2026-12-26 15:36:09 INFO  [main] Log - Clicking top-bar Wish List link
+2026-12-26 15:36:10 INFO  [main] Log - Removing product from Wishlist: MacBook
+2026-12-26 15:36:10 INFO  [main] Log - Removing product from Wishlist: iPhone
+2026-12-26 15:36:10 INFO  [main] BaseTest - Closing browser
+2026-12-26 15:36:10 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:36:10 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:36:12 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:36:12 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 15:36:12 INFO  [main] Log - Selecting My Account option: Login
+2026-12-26 15:36:12 INFO  [main] Log - Entering login email: pwtest_1797391640970@example.com
+2026-12-26 15:36:12 INFO  [main] Log - Entering login password
+2026-12-26 15:36:12 INFO  [main] Log - Clicking Login button
+2026-12-26 15:36:13 INFO  [main] Log - Clicking top-bar Wish List link
+2026-12-26 15:36:13 INFO  [main] Log - Clicking top-bar Shopping Cart link
+2026-12-26 15:36:13 INFO  [main] Log - Searching for product: MacBook
+2026-12-26 15:36:13 INFO  [main] Log - Opening product from search results: MacBook
+2026-12-26 15:36:14 INFO  [main] Log - Clicking Add to Wish List on Product Details page
+2026-12-26 15:36:14 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 15:36:14 INFO  [main] Log - Selecting My Account option: Logout
+2026-12-26 15:36:14 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 15:36:14 INFO  [main] Log - Selecting My Account option: Login
+2026-12-26 15:36:14 INFO  [main] Log - Entering login email: pwtest_1797391640970@example.com
+2026-12-26 15:36:15 INFO  [main] Log - Entering login password
+2026-12-26 15:36:15 INFO  [main] Log - Clicking Login button
+2026-12-26 15:36:15 INFO  [main] Log - Clicking top-bar Wish List link
+2026-12-26 15:36:15 INFO  [main] Log - Moving product from Wishlist to Cart: MacBook
+2026-12-26 15:36:15 INFO  [main] Log - Removing product from Wishlist: MacBook
+2026-12-26 15:36:15 INFO  [main] Log - Clicking top-bar Shopping Cart link
+2026-12-26 15:36:21 INFO  [main] Log - Removing product from cart: MacBook
+2026-12-26 15:36:22 INFO  [main] BaseTest - Closing browser
+2026-12-26 15:36:22 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:36:22 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:36:23 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:36:23 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 15:36:24 INFO  [main] Log - Selecting My Account option: Login
+2026-12-26 15:36:24 INFO  [main] Log - Entering login email: pwtest_1797391640970@example.com
+2026-12-26 15:36:24 INFO  [main] Log - Entering login password
+2026-12-26 15:36:24 INFO  [main] Log - Clicking Login button
+2026-12-26 15:36:24 INFO  [main] BaseTest - Closing browser
+2026-12-26 15:36:25 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:36:25 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:36:26 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:36:26 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 15:36:26 INFO  [main] Log - Selecting My Account option: Register
+2026-12-26 15:36:27 INFO  [main] Log - Entering First Name: Peter
+2026-12-26 15:36:27 INFO  [main] Log - Entering Last Name: Nelson
+2026-12-26 15:36:27 INFO  [main] Log - Entering E-Mail: chgpwd_a9808fb9@example.com
+2026-12-26 15:36:27 INFO  [main] Log - Entering Password
+2026-12-26 15:36:27 INFO  [main] Log - Setting Newsletter subscription to: false
+2026-12-26 15:36:27 INFO  [main] Log - Setting Privacy Policy agreement to: true
+2026-12-26 15:36:27 INFO  [main] Log - Submitting registration form
+2026-12-26 15:36:27 INFO  [main] Log - Clicking Continue on registration success page
+2026-12-26 15:36:27 INFO  [main] Log - Navigating to Change Password
+2026-12-26 15:36:28 INFO  [main] Log - Submitting password change form
+2026-12-26 15:36:28 INFO  [main] Log - Submitting password change form
+2026-12-26 15:36:28 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 15:36:28 INFO  [main] Log - Selecting My Account option: Logout
+2026-12-26 15:36:28 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 15:36:29 INFO  [main] Log - Selecting My Account option: Login
+2026-12-26 15:36:29 INFO  [main] Log - Entering login email: chgpwd_a9808fb9@example.com
+2026-12-26 15:36:29 INFO  [main] Log - Entering login password
+2026-12-26 15:36:29 INFO  [main] Log - Clicking Login button
+2026-12-26 15:36:29 INFO  [main] BaseTest - Closing browser
+2026-12-26 15:36:29 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:36:29 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:36:31 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:36:31 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 15:36:31 INFO  [main] Log - Selecting My Account option: Register
+2026-12-26 15:36:31 INFO  [main] Log - Entering First Name: Mckenzie
+2026-12-26 15:36:31 INFO  [main] Log - Entering Last Name: Leal
+2026-12-26 15:36:31 INFO  [main] Log - Entering E-Mail: editacc_987ad582@example.com
+2026-12-26 15:36:31 INFO  [main] Log - Entering Password
+2026-12-26 15:36:31 INFO  [main] Log - Setting Newsletter subscription to: false
+2026-12-26 15:36:31 INFO  [main] Log - Setting Privacy Policy agreement to: true
+2026-12-26 15:36:31 INFO  [main] Log - Submitting registration form
+2026-12-26 15:36:32 INFO  [main] Log - Clicking Continue on registration success page
+2026-12-26 15:36:32 INFO  [main] Log - Navigating to Edit Account Information
+2026-12-26 15:36:32 INFO  [main] Log - Updating account info:  
+2026-12-26 15:36:32 INFO  [main] Log - Updating account info: UpdatedFirst UpdatedLast
+2026-12-26 15:36:33 INFO  [main] BaseTest - Closing browser
+2026-12-26 15:36:33 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:36:33 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:36:34 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:36:34 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 15:36:35 INFO  [main] Log - Selecting My Account option: Register
+2026-12-26 15:36:35 INFO  [main] Log - Entering First Name: Veda
+2026-12-26 15:36:35 INFO  [main] Log - Entering Last Name: Jacobs
+2026-12-26 15:36:35 INFO  [main] Log - Entering E-Mail: news_99cfdf17@example.com
+2026-12-26 15:36:35 INFO  [main] Log - Entering Password
+2026-12-26 15:36:35 INFO  [main] Log - Setting Newsletter subscription to: false
+2026-12-26 15:36:35 INFO  [main] Log - Setting Privacy Policy agreement to: true
+2026-12-26 15:36:35 INFO  [main] Log - Submitting registration form
+2026-12-26 15:36:36 INFO  [main] Log - Clicking Continue on registration success page
+2026-12-26 15:36:36 INFO  [main] Log - Navigating to Newsletter Subscription
+2026-12-26 15:36:36 INFO  [main] Log - Setting newsletter subscription to: true
+2026-12-26 15:36:36 INFO  [main] Log - Navigating to Newsletter Subscription
+2026-12-26 15:36:37 INFO  [main] Log - Setting newsletter subscription to: false
+2026-12-26 15:36:37 INFO  [main] BaseTest - Closing browser
+2026-12-26 15:36:37 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:36:37 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:36:39 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:36:39 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 15:36:39 INFO  [main] Log - Selecting My Account option: Register
+2026-12-26 15:36:39 INFO  [main] Log - Entering First Name: Lexie
+2026-12-26 15:36:39 INFO  [main] Log - Entering Last Name: Pacheco
+2026-12-26 15:36:39 INFO  [main] Log - Entering E-Mail: ordhist_4ac8b001@example.com
+2026-12-26 15:36:39 INFO  [main] Log - Entering Password
+2026-12-26 15:36:39 INFO  [main] Log - Setting Newsletter subscription to: false
+2026-12-26 15:36:39 INFO  [main] Log - Setting Privacy Policy agreement to: true
+2026-12-26 15:36:39 INFO  [main] Log - Submitting registration form
+2026-12-26 15:36:40 INFO  [main] Log - Searching for product: iPhone
+2026-12-26 15:36:40 INFO  [main] Log - Opening product from search results: iPhone
+2026-12-26 15:36:40 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-26 15:36:40 INFO  [main] Log - Clicking top-bar Shopping Cart link
+2026-12-26 15:36:41 INFO  [main] Log - Clicking Checkout button on Shopping Cart page
+2026-12-26 15:36:41 INFO  [main] Log - Filling logged-in shipping address
+2026-12-26 15:36:42 INFO  [main] Log - Selecting Flat Rate Shipping Method
+2026-12-26 15:36:42 INFO  [main] Log - Selecting Cash On Delivery Payment Method
+2026-12-26 15:36:42 INFO  [main] Log - Confirming order
+2026-12-26 15:36:42 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 15:36:43 INFO  [main] Log - Selecting My Account option: My Account
+2026-12-26 15:36:43 INFO  [main] Log - Navigating to Order History
+2026-12-26 15:36:43 INFO  [main] Log - Clicking View button on latest order
+2026-12-26 15:36:43 INFO  [main] BaseTest - Closing browser
+2026-12-26 15:36:44 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:36:44 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:36:45 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:36:45 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 15:36:45 INFO  [main] Log - Selecting My Account option: Login
+2026-12-26 15:36:46 INFO  [main] Log - Entering login email: pwtest_1797391640970@example.com
+2026-12-26 15:36:46 INFO  [main] Log - Entering login password
+2026-12-26 15:36:46 INFO  [main] Log - Clicking Login button
+2026-12-26 15:36:46 INFO  [main] Log - Navigating to Downloads
+2026-12-26 15:36:46 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 15:36:46 INFO  [main] Log - Selecting My Account option: My Account
+2026-12-26 15:36:47 INFO  [main] Log - Navigating to Your Reward Points
+2026-12-26 15:36:47 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 15:36:47 INFO  [main] Log - Selecting My Account option: My Account
+2026-12-26 15:36:47 INFO  [main] Log - Navigating to Your Transactions
+2026-12-26 15:36:47 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 15:36:47 INFO  [main] Log - Selecting My Account option: My Account
+2026-12-26 15:36:48 INFO  [main] Log - Navigating to Product Returns
+2026-12-26 15:36:48 INFO  [main] BaseTest - Closing browser
+2026-12-26 15:36:48 INFO  [main] BaseTest - ========== Test Execution Completed ==========

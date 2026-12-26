@@ -1,0 +1,4691 @@
+
+
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<title>OpenCart Automation Report</title>
+<link rel="apple-touch-icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png">
+<link rel="shortcut icon" href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png">
+<link href="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@ce8b10435bcbae260c334c0d0c6b61d2c19b6168/spark/css/spark-style.css" rel="stylesheet" />
+<link href="https://stackpath.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@7cc78ce/spark/js/jsontree.js"></script>
+<style type="text/css"></style></head><body class="spa -report standard">
+  <div class="app">
+    <div class="layout">
+<div class="header navbar">
+<div class="vheader">
+<div class="nav-logo">
+<a href="#">
+<div class="logo" style="background-image: url('https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@b00a2d0486596e73dd7326beacf352c639623a0e/commons/img/logo.png')"></div>
+</a>
+</div>
+<ul class="nav-left">
+<li class="search-box">
+<a class="search-toggle" href="#">
+<i class="search-icon fa fa-search"></i>
+<i class="search-icon-close fa fa-close"></i>
+</a>
+</li>
+<li class="search-input"><input id="search-tests" class="form-control" type="text" placeholder="Search..."></li>
+</ul>
+<ul class="nav-right">
+<li class="m-r-10">
+<a href="#"><span class="badge badge-primary">OpenCart Playwright Execution Report</span></a>
+</li>
+<li class="m-r-10">
+<a href="#"><span class="badge badge-primary">Dec 19, 2026 10:29:38 am</span></a>
+</li>
+</ul>
+</div>
+</div><div class="side-nav">
+<div class="side-nav-inner">
+<ul class="side-nav-menu">
+<li class="nav-item dropdown" onclick="toggleView('test-view')">
+<a id="nav-test" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-list"></i></span>
+</a>
+</li>
+<li class="nav-item dropdown" onclick="toggleView('exception-view')">
+<a id="nav-exception" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-bug"></i></span>
+</a>
+</li>
+<li class="nav-item dropdown" onclick="toggleView('dashboard-view')">
+<a id="nav-dashboard" class="dropdown-toggle" href="#">
+<span class="ico"><i class="fa fa-bar-chart"></i></span>
+</a>
+</li>
+</ul>
+</div>
+</div>      <div class="vcontainer">
+        <div class="main-content">
+<div class="test-wrapper row view test-view">
+  <div class="test-list">
+    <div class="test-list-tools">
+<ul class="tools pull-left">
+<li><a href="#"><span class="font-size-14">Tests</span></a></li>
+</ul>
+<ul class="tools text-right">
+<li class="dropdown">
+<a href="#" class="dropdown-toggle" data-toggle="dropdown"><i class="fa fa-exclamation-circle"></i></a>
+<ul id="status-toggle" class="dropdown-menu dropdown-md p-v-0">
+<a class="dropdown-item" status="pass" href="#"><span>Pass</span><span class="status success"></span></a>
+<a class="dropdown-item" status="fail" href="#"><span>Fail</span><span class="status danger"></span></a>
+<div class="dropdown-divider"></div>
+<a status="clear" class="dropdown-item" href="#"><span>Clear</span><span class="pull-right"><i class="fa fa-close"></i></span></a>
+</ul>
+</li>
+</ul>
+</div>    <div class="test-list-wrapper scrollable">
+      <ul class="test-list-item">
+        <li class="test-item"  status="fail" test-id="1"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifyAddressBookCrudAndLastDeleteGuard</p>
+            <p class="text-sm">
+              <span>10:29:45 am</span> / <span>00:00:09:728</span>
+              <span class="badge fail-bg log float-right">Fail</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-fail">verifyAddressBookCrudAndLastDeleteGuard</h5>
+<span class='badge badge-success'>12.19.2026 10:29:45 am</span>
+<span class='badge badge-danger'>12.19.2026 10:29:54 am</span>
+<span class='badge badge-default'>00:00:09:728</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=1</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:29:45 am</td>
+        <td>
+          Opening My Account dropdown
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:29:45 am</td>
+        <td>
+          Selecting My Account option: Register
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:29:45 am</td>
+        <td>
+          Entering First Name: Veda
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:29:45 am</td>
+        <td>
+          Entering Last Name: Hess
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:29:45 am</td>
+        <td>
+          Entering E-Mail: addrcrud_5ee7b8c8@example.com
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:29:45 am</td>
+        <td>
+          Entering Password
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:29:45 am</td>
+        <td>
+          Setting Newsletter subscription to: false
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:29:45 am</td>
+        <td>
+          Setting Privacy Policy agreement to: true
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:29:45 am</td>
+        <td>
+          Submitting registration form
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:29:46 am</td>
+        <td>
+          Clicking Continue on registration success page
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:29:46 am</td>
+        <td>
+          Navigating to Address Book
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:29:46 am</td>
+        <td>
+          Clicking New Address button
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:29:47 am</td>
+        <td>
+          Saving address for city: London
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:29:47 am</td>
+        <td>
+          Clicking New Address button
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:29:47 am</td>
+        <td>
+          Saving address for city: Bristol
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:29:48 am</td>
+        <td>
+          Clicking Edit on address matching: London
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:29:48 am</td>
+        <td>
+          Saving address for city: Manchester
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:29:49 am</td>
+        <td>
+          Clicking Delete on address matching: Bristol
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>10:29:54 am</td>
+        <td>
+          <textarea readonly class="code-block">org.opentest4j.AssertionFailedError: Locator expected to contain text
+Error: element(s) not found
+Expected: Your address has been successfully deleted
+Received: - navigation:
+  - list:
+    - listitem:
+      - link "$ Currency ":
+        - /url: "#"
+        - strong: $
+        - text: Currency 
+    - listitem
+  - list:
+    - listitem:
+      - link "":
+        - /url: http://127.0.0.1:8081/index.php?route=information/contact&language=en-gb
+      - text: "123456789"
+    - listitem:
+      - link " My Account ":
+        - /url: http://127.0.0.1:8081/index.php?route=account/account&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - listitem:
+      - link " Wish List (0)":
+        - /url: http://127.0.0.1:8081/index.php?route=account/wishlist&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - listitem:
+      - link " Shopping Cart":
+        - /url: http://127.0.0.1:8081/index.php?route=checkout/cart&language=en-gb
+    - listitem:
+      - link " Checkout":
+        - /url: http://127.0.0.1:8081/index.php?route=checkout/checkout&language=en-gb
+- banner:
+  - link "Your Store":
+    - /url: http://127.0.0.1:8081/index.php?route=common/home&language=en-gb
+    - img "Your Store"
+  - textbox "Search"
+  - button ""
+  - button " 0 item(s) - $0.00"
+- main:
+  - navigation:
+    - list:
+      - listitem:
+        - link "Desktops":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=20
+      - listitem:
+        - link "Laptops & Notebooks":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=18
+      - listitem:
+        - link "Components":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=25
+      - listitem:
+        - link "Tablets":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=57
+      - listitem:
+        - link "Software":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=17
+      - listitem:
+        - link "Phones & PDAs":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=24
+      - listitem:
+        - link "Cameras":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=33
+      - listitem:
+        - link "MP3 Players":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=34
+  - list:
+    - listitem:
+      - link "":
+        - /url: http://127.0.0.1:8081/index.php?route=common/home&language=en-gb
+    - listitem:
+      - link "Account":
+        - /url: http://127.0.0.1:8081/index.php?route=account/account&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - listitem:
+      - link "Address Book":
+        - /url: http://127.0.0.1:8081/index.php?route=account/address&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+  - heading "Address Book Entries" [level=1]
+  - text: " Warning: Default address required!"
+  - button
+  - table:
+    - rowgroup:
+      - row "Oliver Grant Automation Ltd 14 Fleet Street Floor 2 Manchester, Greater London M1 1AE United Kingdom  ":
+        - cell "Oliver Grant Automation Ltd 14 Fleet Street Floor 2 Manchester, Greater London M1 1AE United Kingdom"
+        - cell " ":
+          - link "":
+            - /url: http://127.0.0.1:8081/index.php?route=account/address.form&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9&address_id=26
+          - link "":
+            - /url: http://127.0.0.1:8081/index.php?route=account/address.delete&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9&address_id=26
+      - row "Second User Second Co 99 Oxford Street Bristol, Greater London BS1 1AA United Kingdom  Delete":
+        - cell "Second User Second Co 99 Oxford Street Bristol, Greater London BS1 1AA United Kingdom"
+        - cell " Delete":
+          - link "":
+            - /url: http://127.0.0.1:8081/index.php?route=account/address.form&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9&address_id=27
+          - link "Delete":
+            - /url: http://127.0.0.1:8081/index.php?route=account/address.delete&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9&address_id=27
+            - text: 
+  - link "Back":
+    - /url: http://127.0.0.1:8081/index.php?route=account/account&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+  - link "New Address":
+    - /url: http://127.0.0.1:8081/index.php?route=account/address.form&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+  - complementary:
+    - link "My Account":
+      - /url: http://127.0.0.1:8081/index.php?route=account/account&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - link "Edit Account":
+      - /url: http://127.0.0.1:8081/index.php?route=account/edit&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - link "Password":
+      - /url: http://127.0.0.1:8081/index.php?route=account/password&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - link "Address Book":
+      - /url: http://127.0.0.1:8081/index.php?route=account/address&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - link "Wish List":
+      - /url: http://127.0.0.1:8081/index.php?route=account/wishlist&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - link "Order History":
+      - /url: http://127.0.0.1:8081/index.php?route=account/order&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - link "Downloads":
+      - /url: http://127.0.0.1:8081/index.php?route=account/download&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - link "Subscriptions":
+      - /url: http://127.0.0.1:8081/index.php?route=account/subscription&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - link "Reward Points":
+      - /url: http://127.0.0.1:8081/index.php?route=account/reward&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - link "Returns":
+      - /url: http://127.0.0.1:8081/index.php?route=account/returns&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - link "Transactions":
+      - /url: http://127.0.0.1:8081/index.php?route=account/transaction&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - link "Newsletter":
+      - /url: http://127.0.0.1:8081/index.php?route=account/newsletter&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - link "Logout":
+      - /url: http://127.0.0.1:8081/index.php?route=account/logout&language=en-gb
+- contentinfo:
+  - heading "Information" [level=5]
+  - list:
+    - listitem:
+      - link "Terms & Conditions":
+        - /url: http://127.0.0.1:8081/index.php?route=information/information&language=en-gb&information_id=2
+    - listitem:
+      - link "Delivery Information":
+        - /url: http://127.0.0.1:8081/index.php?route=information/information&language=en-gb&information_id=4
+    - listitem:
+      - link "About Us":
+        - /url: http://127.0.0.1:8081/index.php?route=information/information&language=en-gb&information_id=1
+    - listitem:
+      - link "Privacy Policy":
+        - /url: http://127.0.0.1:8081/index.php?route=information/information&language=en-gb&information_id=3
+  - heading "Customer Service" [level=5]
+  - list:
+    - listitem:
+      - link "Contact Us":
+        - /url: http://127.0.0.1:8081/index.php?route=information/contact&language=en-gb
+    - listitem:
+      - link "Returns":
+        - /url: http://127.0.0.1:8081/index.php?route=account/returns.add&language=en-gb
+    - listitem:
+      - link "Site Map":
+        - /url: http://127.0.0.1:8081/index.php?route=information/sitemap&language=en-gb
+  - heading "Extras" [level=5]
+  - list:
+    - listitem:
+      - link "Brands":
+        - /url: http://127.0.0.1:8081/index.php?route=product/manufacturer&language=en-gb
+    - listitem:
+      - link "Gift Certificates":
+        - /url: http://127.0.0.1:8081/index.php?route=checkout/voucher&language=en-gb
+    - listitem:
+      - link "Affiliate":
+        - /url: http://127.0.0.1:8081/index.php?route=account/affiliate&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - listitem:
+      - link "Specials":
+        - /url: http://127.0.0.1:8081/index.php?route=product/special&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+  - heading "My Account" [level=5]
+  - list:
+    - listitem:
+      - link "My Account":
+        - /url: http://127.0.0.1:8081/index.php?route=account/account&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - listitem:
+      - link "Order History":
+        - /url: http://127.0.0.1:8081/index.php?route=account/order&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - listitem:
+      - link "Wish List":
+        - /url: http://127.0.0.1:8081/index.php?route=account/wishlist&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - listitem:
+      - link "Newsletter":
+        - /url: http://127.0.0.1:8081/index.php?route=account/newsletter&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+  - separator
+  - paragraph:
+    - text: Powered By
+    - link "OpenCart":
+      - /url: https://www.opencart.com
+    - text: Your Store © 2026
+- tooltip "Delete"
+
+Call log:
+  - Assert "containsText" locator("#alert .alert.alert-success, .alert.alert-success").first() with timeout 5000ms
+  - waiting for locator("#alert .alert.alert-success, .alert.alert-success").first()
+    - locator resolved to <div class="alert alert-success alert-dismissible">…</div>
+    - unexpected value " Your address has been successfully updated"
+	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:81)
+	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:47)
+	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:39)
+	at com.microsoft.playwright.impl.LocatorAssertionsImpl.containsText(LocatorAssertionsImpl.java:75)
+	at com.microsoft.playwright.assertions.LocatorAssertions.containsText(LocatorAssertions.java:1024)
+	at com.opencart.tests.AddressBookTest.verifyAddressBookCrudAndLastDeleteGuard(AddressBookTest.java:110)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</textarea>
+          
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:29:54 am</td>
+        <td>
+          Failure Reason: Locator expected to contain text
+Error: element(s) not found
+Expected: Your address has been successfully deleted
+Received: - navigation:
+  - list:
+    - listitem:
+      - link "$ Currency ":
+        - /url: "#"
+        - strong: $
+        - text: Currency 
+    - listitem
+  - list:
+    - listitem:
+      - link "":
+        - /url: http://127.0.0.1:8081/index.php?route=information/contact&language=en-gb
+      - text: "123456789"
+    - listitem:
+      - link " My Account ":
+        - /url: http://127.0.0.1:8081/index.php?route=account/account&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - listitem:
+      - link " Wish List (0)":
+        - /url: http://127.0.0.1:8081/index.php?route=account/wishlist&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - listitem:
+      - link " Shopping Cart":
+        - /url: http://127.0.0.1:8081/index.php?route=checkout/cart&language=en-gb
+    - listitem:
+      - link " Checkout":
+        - /url: http://127.0.0.1:8081/index.php?route=checkout/checkout&language=en-gb
+- banner:
+  - link "Your Store":
+    - /url: http://127.0.0.1:8081/index.php?route=common/home&language=en-gb
+    - img "Your Store"
+  - textbox "Search"
+  - button ""
+  - button " 0 item(s) - $0.00"
+- main:
+  - navigation:
+    - list:
+      - listitem:
+        - link "Desktops":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=20
+      - listitem:
+        - link "Laptops & Notebooks":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=18
+      - listitem:
+        - link "Components":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=25
+      - listitem:
+        - link "Tablets":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=57
+      - listitem:
+        - link "Software":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=17
+      - listitem:
+        - link "Phones & PDAs":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=24
+      - listitem:
+        - link "Cameras":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=33
+      - listitem:
+        - link "MP3 Players":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=34
+  - list:
+    - listitem:
+      - link "":
+        - /url: http://127.0.0.1:8081/index.php?route=common/home&language=en-gb
+    - listitem:
+      - link "Account":
+        - /url: http://127.0.0.1:8081/index.php?route=account/account&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - listitem:
+      - link "Address Book":
+        - /url: http://127.0.0.1:8081/index.php?route=account/address&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+  - heading "Address Book Entries" [level=1]
+  - text: " Warning: Default address required!"
+  - button
+  - table:
+    - rowgroup:
+      - row "Oliver Grant Automation Ltd 14 Fleet Street Floor 2 Manchester, Greater London M1 1AE United Kingdom  ":
+        - cell "Oliver Grant Automation Ltd 14 Fleet Street Floor 2 Manchester, Greater London M1 1AE United Kingdom"
+        - cell " ":
+          - link "":
+            - /url: http://127.0.0.1:8081/index.php?route=account/address.form&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9&address_id=26
+          - link "":
+            - /url: http://127.0.0.1:8081/index.php?route=account/address.delete&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9&address_id=26
+      - row "Second User Second Co 99 Oxford Street Bristol, Greater London BS1 1AA United Kingdom  Delete":
+        - cell "Second User Second Co 99 Oxford Street Bristol, Greater London BS1 1AA United Kingdom"
+        - cell " Delete":
+          - link "":
+            - /url: http://127.0.0.1:8081/index.php?route=account/address.form&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9&address_id=27
+          - link "Delete":
+            - /url: http://127.0.0.1:8081/index.php?route=account/address.delete&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9&address_id=27
+            - text: 
+  - link "Back":
+    - /url: http://127.0.0.1:8081/index.php?route=account/account&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+  - link "New Address":
+    - /url: http://127.0.0.1:8081/index.php?route=account/address.form&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+  - complementary:
+    - link "My Account":
+      - /url: http://127.0.0.1:8081/index.php?route=account/account&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - link "Edit Account":
+      - /url: http://127.0.0.1:8081/index.php?route=account/edit&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - link "Password":
+      - /url: http://127.0.0.1:8081/index.php?route=account/password&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - link "Address Book":
+      - /url: http://127.0.0.1:8081/index.php?route=account/address&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - link "Wish List":
+      - /url: http://127.0.0.1:8081/index.php?route=account/wishlist&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - link "Order History":
+      - /url: http://127.0.0.1:8081/index.php?route=account/order&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - link "Downloads":
+      - /url: http://127.0.0.1:8081/index.php?route=account/download&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - link "Subscriptions":
+      - /url: http://127.0.0.1:8081/index.php?route=account/subscription&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - link "Reward Points":
+      - /url: http://127.0.0.1:8081/index.php?route=account/reward&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - link "Returns":
+      - /url: http://127.0.0.1:8081/index.php?route=account/returns&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - link "Transactions":
+      - /url: http://127.0.0.1:8081/index.php?route=account/transaction&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - link "Newsletter":
+      - /url: http://127.0.0.1:8081/index.php?route=account/newsletter&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - link "Logout":
+      - /url: http://127.0.0.1:8081/index.php?route=account/logout&language=en-gb
+- contentinfo:
+  - heading "Information" [level=5]
+  - list:
+    - listitem:
+      - link "Terms & Conditions":
+        - /url: http://127.0.0.1:8081/index.php?route=information/information&language=en-gb&information_id=2
+    - listitem:
+      - link "Delivery Information":
+        - /url: http://127.0.0.1:8081/index.php?route=information/information&language=en-gb&information_id=4
+    - listitem:
+      - link "About Us":
+        - /url: http://127.0.0.1:8081/index.php?route=information/information&language=en-gb&information_id=1
+    - listitem:
+      - link "Privacy Policy":
+        - /url: http://127.0.0.1:8081/index.php?route=information/information&language=en-gb&information_id=3
+  - heading "Customer Service" [level=5]
+  - list:
+    - listitem:
+      - link "Contact Us":
+        - /url: http://127.0.0.1:8081/index.php?route=information/contact&language=en-gb
+    - listitem:
+      - link "Returns":
+        - /url: http://127.0.0.1:8081/index.php?route=account/returns.add&language=en-gb
+    - listitem:
+      - link "Site Map":
+        - /url: http://127.0.0.1:8081/index.php?route=information/sitemap&language=en-gb
+  - heading "Extras" [level=5]
+  - list:
+    - listitem:
+      - link "Brands":
+        - /url: http://127.0.0.1:8081/index.php?route=product/manufacturer&language=en-gb
+    - listitem:
+      - link "Gift Certificates":
+        - /url: http://127.0.0.1:8081/index.php?route=checkout/voucher&language=en-gb
+    - listitem:
+      - link "Affiliate":
+        - /url: http://127.0.0.1:8081/index.php?route=account/affiliate&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - listitem:
+      - link "Specials":
+        - /url: http://127.0.0.1:8081/index.php?route=product/special&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+  - heading "My Account" [level=5]
+  - list:
+    - listitem:
+      - link "My Account":
+        - /url: http://127.0.0.1:8081/index.php?route=account/account&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - listitem:
+      - link "Order History":
+        - /url: http://127.0.0.1:8081/index.php?route=account/order&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - listitem:
+      - link "Wish List":
+        - /url: http://127.0.0.1:8081/index.php?route=account/wishlist&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - listitem:
+      - link "Newsletter":
+        - /url: http://127.0.0.1:8081/index.php?route=account/newsletter&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+  - separator
+  - paragraph:
+    - text: Powered By
+    - link "OpenCart":
+      - /url: https://www.opencart.com
+    - text: Your Store © 2026
+- tooltip "Delete"
+
+Call log:
+  - Assert "containsText" locator("#alert .alert.alert-success, .alert.alert-success").first() with timeout 5000ms
+  - waiting for locator("#alert .alert.alert-success, .alert.alert-success").first()
+    - locator resolved to <div class="alert alert-success alert-dismissible">…</div>
+    - unexpected value " Your address has been successfully updated"
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log fail-bg">Fail</span></td>
+        <td>10:29:54 am</td>
+        <td>
+          Screenshot captured at failure
+    <div class="row mb-3"><div class="col-md-3">
+    
+
+<img data-featherlight='C:\CCST Project\TestDemoWebShopAutomation\reports\Execution_20261219_102937\screenshots\verifyAddressBookCrudAndLastDeleteGuard_20261219_102954.png' src="C:\CCST Project\TestDemoWebShopAutomation\reports\Execution_20261219_102937\screenshots\verifyAddressBookCrudAndLastDeleteGuard_20261219_102954.png">
+  
+    
+
+    </div></div>
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="2"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifyCategoryNavigationScenarios</p>
+            <p class="text-sm">
+              <span>10:29:58 am</span> / <span>00:00:00:797</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">verifyCategoryNavigationScenarios</h5>
+<span class='badge badge-success'>12.19.2026 10:29:58 am</span>
+<span class='badge badge-danger'>12.19.2026 10:29:59 am</span>
+<span class='badge badge-default'>00:00:00:797</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=2</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:29:58 am</td>
+        <td>
+          Hovering category dropdown: Desktops
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:29:59 am</td>
+        <td>
+          Clicking Show All for category: Desktops
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:29:59 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="3"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifyCategoryNavigationScenarios</p>
+            <p class="text-sm">
+              <span>10:30:01 am</span> / <span>00:00:00:957</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">verifyCategoryNavigationScenarios</h5>
+<span class='badge badge-success'>12.19.2026 10:30:01 am</span>
+<span class='badge badge-danger'>12.19.2026 10:30:02 am</span>
+<span class='badge badge-default'>00:00:00:957</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=3</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:01 am</td>
+        <td>
+          Hovering category dropdown: Desktops
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:01 am</td>
+        <td>
+          Selecting subcategory: Mac
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:30:02 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="4"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifyCategoryNavigationScenarios</p>
+            <p class="text-sm">
+              <span>10:30:04 am</span> / <span>00:00:00:861</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">verifyCategoryNavigationScenarios</h5>
+<span class='badge badge-success'>12.19.2026 10:30:04 am</span>
+<span class='badge badge-danger'>12.19.2026 10:30:05 am</span>
+<span class='badge badge-default'>00:00:00:861</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=4</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:04 am</td>
+        <td>
+          Hovering category dropdown: Desktops
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:04 am</td>
+        <td>
+          Selecting subcategory: PC
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:30:05 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="5"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifyCategoryNavigationScenarios</p>
+            <p class="text-sm">
+              <span>10:30:07 am</span> / <span>00:00:00:660</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">verifyCategoryNavigationScenarios</h5>
+<span class='badge badge-success'>12.19.2026 10:30:07 am</span>
+<span class='badge badge-danger'>12.19.2026 10:30:07 am</span>
+<span class='badge badge-default'>00:00:00:660</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=5</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:07 am</td>
+        <td>
+          Navigating to direct category: Tablets
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:30:07 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="6"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifyCategoryNavigationScenarios</p>
+            <p class="text-sm">
+              <span>10:30:09 am</span> / <span>00:00:00:666</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">verifyCategoryNavigationScenarios</h5>
+<span class='badge badge-success'>12.19.2026 10:30:09 am</span>
+<span class='badge badge-danger'>12.19.2026 10:30:10 am</span>
+<span class='badge badge-default'>00:00:00:666</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=6</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:09 am</td>
+        <td>
+          Navigating to direct category: Phones & PDAs
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:30:10 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="7"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifyCheckoutFlowsWithCartMapParity</p>
+            <p class="text-sm">
+              <span>10:30:12 am</span> / <span>00:00:05:029</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">verifyCheckoutFlowsWithCartMapParity</h5>
+<span class='badge badge-success'>12.19.2026 10:30:12 am</span>
+<span class='badge badge-danger'>12.19.2026 10:30:17 am</span>
+<span class='badge badge-default'>00:00:05:029</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=7</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:12 am</td>
+        <td>
+          Searching for product: iPhone
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:12 am</td>
+        <td>
+          Opening product from search results: iPhone
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:13 am</td>
+        <td>
+          Setting product quantity to: 1
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:13 am</td>
+        <td>
+          Clicking Add to Cart on Product Details page
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:13 am</td>
+        <td>
+          Searching for product: MacBook
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:13 am</td>
+        <td>
+          Opening product from search results: MacBook
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:14 am</td>
+        <td>
+          Setting product quantity to: 1
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:14 am</td>
+        <td>
+          Clicking Add to Cart on Product Details page
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:14 am</td>
+        <td>
+          Clicking top-bar Shopping Cart link
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:14 am</td>
+        <td>
+          Clicking Checkout button on Shopping Cart page
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:15 am</td>
+        <td>
+          Selecting Guest Checkout option
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:15 am</td>
+        <td>
+          Filling guest checkout personal and shipping details
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:16 am</td>
+        <td>
+          Selecting Flat Rate Shipping Method
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:16 am</td>
+        <td>
+          Selecting Cash On Delivery Payment Method
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:16 am</td>
+        <td>
+          Entering order comment
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:16 am</td>
+        <td>
+          Confirming order
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:30:17 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="8"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifyCheckoutFlowsWithCartMapParity</p>
+            <p class="text-sm">
+              <span>10:30:19 am</span> / <span>00:00:04:577</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">verifyCheckoutFlowsWithCartMapParity</h5>
+<span class='badge badge-success'>12.19.2026 10:30:19 am</span>
+<span class='badge badge-danger'>12.19.2026 10:30:23 am</span>
+<span class='badge badge-default'>00:00:04:577</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=8</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:19 am</td>
+        <td>
+          Opening My Account dropdown
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:19 am</td>
+        <td>
+          Selecting My Account option: Register
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:19 am</td>
+        <td>
+          Entering First Name: Emma
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:19 am</td>
+        <td>
+          Entering Last Name: Watson
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:19 am</td>
+        <td>
+          Entering E-Mail: userchk_9e68a2f0@example.com
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:19 am</td>
+        <td>
+          Entering Password
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:19 am</td>
+        <td>
+          Setting Newsletter subscription to: false
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:19 am</td>
+        <td>
+          Setting Privacy Policy agreement to: true
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:19 am</td>
+        <td>
+          Submitting registration form
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:20 am</td>
+        <td>
+          Searching for product: iPhone
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:20 am</td>
+        <td>
+          Opening product from search results: iPhone
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:21 am</td>
+        <td>
+          Setting product quantity to: 2
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:21 am</td>
+        <td>
+          Clicking Add to Cart on Product Details page
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:21 am</td>
+        <td>
+          Clicking top-bar Shopping Cart link
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:21 am</td>
+        <td>
+          Clicking Checkout button on Shopping Cart page
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:22 am</td>
+        <td>
+          Filling logged-in shipping address
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:22 am</td>
+        <td>
+          Selecting Flat Rate Shipping Method
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:22 am</td>
+        <td>
+          Selecting Cash On Delivery Payment Method
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:23 am</td>
+        <td>
+          Entering order comment
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:23 am</td>
+        <td>
+          Confirming order
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:30:23 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="9"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifyContactUsScenarios</p>
+            <p class="text-sm">
+              <span>10:30:25 am</span> / <span>00:00:01:020</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">verifyContactUsScenarios</h5>
+<span class='badge badge-success'>12.19.2026 10:30:25 am</span>
+<span class='badge badge-danger'>12.19.2026 10:30:26 am</span>
+<span class='badge badge-default'>00:00:01:020</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=9</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:25 am</td>
+        <td>
+          Clicking footer link: Contact Us
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:26 am</td>
+        <td>
+          Submitting Contact Us enquiry
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:30:26 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="10"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifyContactUsScenarios</p>
+            <p class="text-sm">
+              <span>10:30:28 am</span> / <span>00:00:00:880</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">verifyContactUsScenarios</h5>
+<span class='badge badge-success'>12.19.2026 10:30:28 am</span>
+<span class='badge badge-danger'>12.19.2026 10:30:29 am</span>
+<span class='badge badge-default'>00:00:00:880</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=10</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:28 am</td>
+        <td>
+          Clicking footer link: Contact Us
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:29 am</td>
+        <td>
+          Submitting Contact Us enquiry
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:30:29 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="11"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifyContactUsScenarios</p>
+            <p class="text-sm">
+              <span>10:30:31 am</span> / <span>00:00:00:842</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">verifyContactUsScenarios</h5>
+<span class='badge badge-success'>12.19.2026 10:30:31 am</span>
+<span class='badge badge-danger'>12.19.2026 10:30:32 am</span>
+<span class='badge badge-default'>00:00:00:842</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=11</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:31 am</td>
+        <td>
+          Clicking footer link: Contact Us
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:31 am</td>
+        <td>
+          Submitting Contact Us enquiry
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:30:32 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="12"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifyNavigationAndBackButton</p>
+            <p class="text-sm">
+              <span>10:30:33 am</span> / <span>00:00:01:214</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">verifyNavigationAndBackButton</h5>
+<span class='badge badge-success'>12.19.2026 10:30:33 am</span>
+<span class='badge badge-danger'>12.19.2026 10:30:35 am</span>
+<span class='badge badge-default'>00:00:01:214</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=12</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:33 am</td>
+        <td>
+          Opening My Account dropdown
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:34 am</td>
+        <td>
+          Selecting My Account option: Login
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:34 am</td>
+        <td>
+          Clicking Forgotten Password link
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:34 am</td>
+        <td>
+          Clicking Back on Forgotten Password page
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:30:35 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="13"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifyCategoryMenuAndSubcategories</p>
+            <p class="text-sm">
+              <span>10:30:37 am</span> / <span>00:00:00:445</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">verifyCategoryMenuAndSubcategories</h5>
+<span class='badge badge-success'>12.19.2026 10:30:37 am</span>
+<span class='badge badge-danger'>12.19.2026 10:30:37 am</span>
+<span class='badge badge-default'>00:00:00:445</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=13</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:30:37 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="14"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifyFeaturedProductsDisplayed</p>
+            <p class="text-sm">
+              <span>10:30:39 am</span> / <span>00:00:00:072</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">verifyFeaturedProductsDisplayed</h5>
+<span class='badge badge-success'>12.19.2026 10:30:39 am</span>
+<span class='badge badge-danger'>12.19.2026 10:30:39 am</span>
+<span class='badge badge-default'>00:00:00:072</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=14</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:30:39 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="15"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifyHomePageLoadsWithTitleLogoAndHeader</p>
+            <p class="text-sm">
+              <span>10:30:41 am</span> / <span>00:00:00:071</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">verifyHomePageLoadsWithTitleLogoAndHeader</h5>
+<span class='badge badge-success'>12.19.2026 10:30:41 am</span>
+<span class='badge badge-danger'>12.19.2026 10:30:41 am</span>
+<span class='badge badge-default'>00:00:00:071</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=15</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:30:41 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="16"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifyValidLogin</p>
+            <p class="text-sm">
+              <span>10:30:43 am</span> / <span>00:00:01:207</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">verifyValidLogin</h5>
+<span class='badge badge-success'>12.19.2026 10:30:43 am</span>
+<span class='badge badge-danger'>12.19.2026 10:30:44 am</span>
+<span class='badge badge-default'>00:00:01:207</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=16</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:43 am</td>
+        <td>
+          Opening My Account dropdown
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:43 am</td>
+        <td>
+          Selecting My Account option: Login
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:43 am</td>
+        <td>
+          Entering login email: pwtest_1797391640970@example.com
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:43 am</td>
+        <td>
+          Entering login password
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:43 am</td>
+        <td>
+          Clicking Login button
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:44 am</td>
+        <td>
+          Opening My Account dropdown
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:30:44 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="17"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifySuccessfulLogoutAndContinueHome</p>
+            <p class="text-sm">
+              <span>10:30:46 am</span> / <span>00:00:01:753</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">verifySuccessfulLogoutAndContinueHome</h5>
+<span class='badge badge-success'>12.19.2026 10:30:46 am</span>
+<span class='badge badge-danger'>12.19.2026 10:30:47 am</span>
+<span class='badge badge-default'>00:00:01:753</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=17</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:46 am</td>
+        <td>
+          Opening My Account dropdown
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:46 am</td>
+        <td>
+          Selecting My Account option: Login
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:46 am</td>
+        <td>
+          Entering login email: pwtest_1797391640970@example.com
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:46 am</td>
+        <td>
+          Entering login password
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:46 am</td>
+        <td>
+          Clicking Login button
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:47 am</td>
+        <td>
+          Opening My Account dropdown
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:47 am</td>
+        <td>
+          Selecting My Account option: Logout
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:47 am</td>
+        <td>
+          Clicking Continue on Account Logout page
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:47 am</td>
+        <td>
+          Opening My Account dropdown
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:30:47 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="18"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifyAccountDashboardAndSubpageLinks</p>
+            <p class="text-sm">
+              <span>10:30:49 am</span> / <span>00:00:01:157</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">verifyAccountDashboardAndSubpageLinks</h5>
+<span class='badge badge-success'>12.19.2026 10:30:49 am</span>
+<span class='badge badge-danger'>12.19.2026 10:30:50 am</span>
+<span class='badge badge-default'>00:00:01:157</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=18</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:49 am</td>
+        <td>
+          Opening My Account dropdown
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:50 am</td>
+        <td>
+          Selecting My Account option: Login
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:50 am</td>
+        <td>
+          Entering login email: pwtest_1797391640970@example.com
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:50 am</td>
+        <td>
+          Entering login password
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:50 am</td>
+        <td>
+          Clicking Login button
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:30:50 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="19"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifyOrderHistoryAndOrderDetails</p>
+            <p class="text-sm">
+              <span>10:30:52 am</span> / <span>00:00:05:216</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">verifyOrderHistoryAndOrderDetails</h5>
+<span class='badge badge-success'>12.19.2026 10:30:52 am</span>
+<span class='badge badge-danger'>12.19.2026 10:30:57 am</span>
+<span class='badge badge-default'>00:00:05:216</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=19</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:52 am</td>
+        <td>
+          Opening My Account dropdown
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:53 am</td>
+        <td>
+          Selecting My Account option: Register
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:53 am</td>
+        <td>
+          Entering First Name: Darius
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:53 am</td>
+        <td>
+          Entering Last Name: Ryan
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:53 am</td>
+        <td>
+          Entering E-Mail: ordhist_36f1fdea@example.com
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:53 am</td>
+        <td>
+          Entering Password
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:53 am</td>
+        <td>
+          Setting Newsletter subscription to: false
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:53 am</td>
+        <td>
+          Setting Privacy Policy agreement to: true
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:53 am</td>
+        <td>
+          Submitting registration form
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:53 am</td>
+        <td>
+          Searching for product: iPhone
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:54 am</td>
+        <td>
+          Opening product from search results: iPhone
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:54 am</td>
+        <td>
+          Clicking Add to Cart on Product Details page
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:54 am</td>
+        <td>
+          Clicking top-bar Shopping Cart link
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:55 am</td>
+        <td>
+          Clicking Checkout button on Shopping Cart page
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:55 am</td>
+        <td>
+          Filling logged-in shipping address
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:56 am</td>
+        <td>
+          Selecting Flat Rate Shipping Method
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:56 am</td>
+        <td>
+          Selecting Cash On Delivery Payment Method
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:56 am</td>
+        <td>
+          Confirming order
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:57 am</td>
+        <td>
+          Opening My Account dropdown
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:57 am</td>
+        <td>
+          Selecting My Account option: My Account
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:57 am</td>
+        <td>
+          Navigating to Order History
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:57 am</td>
+        <td>
+          Clicking View button on latest order
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:30:57 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="20"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifyAllFooterInformationAndExtrasPages</p>
+            <p class="text-sm">
+              <span>10:30:59 am</span> / <span>00:00:00:564</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">verifyAllFooterInformationAndExtrasPages</h5>
+<span class='badge badge-success'>12.19.2026 10:30:59 am</span>
+<span class='badge badge-danger'>12.19.2026 10:31:00 am</span>
+<span class='badge badge-default'>00:00:00:564</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=20</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:30:59 am</td>
+        <td>
+          Clicking footer link: About Us
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:31:00 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="21"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifyAllFooterInformationAndExtrasPages</p>
+            <p class="text-sm">
+              <span>10:31:02 am</span> / <span>00:00:00:627</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">verifyAllFooterInformationAndExtrasPages</h5>
+<span class='badge badge-success'>12.19.2026 10:31:02 am</span>
+<span class='badge badge-danger'>12.19.2026 10:31:03 am</span>
+<span class='badge badge-default'>00:00:00:627</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=21</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:02 am</td>
+        <td>
+          Clicking footer link: Privacy Policy
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:31:03 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="22"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifyAllFooterInformationAndExtrasPages</p>
+            <p class="text-sm">
+              <span>10:31:05 am</span> / <span>00:00:00:618</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">verifyAllFooterInformationAndExtrasPages</h5>
+<span class='badge badge-success'>12.19.2026 10:31:05 am</span>
+<span class='badge badge-danger'>12.19.2026 10:31:05 am</span>
+<span class='badge badge-default'>00:00:00:618</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=22</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:05 am</td>
+        <td>
+          Clicking footer link: Terms & Conditions
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:31:05 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="23"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifyAllFooterInformationAndExtrasPages</p>
+            <p class="text-sm">
+              <span>10:31:07 am</span> / <span>00:00:00:612</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">verifyAllFooterInformationAndExtrasPages</h5>
+<span class='badge badge-success'>12.19.2026 10:31:07 am</span>
+<span class='badge badge-danger'>12.19.2026 10:31:08 am</span>
+<span class='badge badge-default'>00:00:00:612</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=23</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:07 am</td>
+        <td>
+          Clicking footer link: Delivery Information
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:31:08 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="24"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifyAllFooterInformationAndExtrasPages</p>
+            <p class="text-sm">
+              <span>10:31:09 am</span> / <span>00:00:00:625</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">verifyAllFooterInformationAndExtrasPages</h5>
+<span class='badge badge-success'>12.19.2026 10:31:09 am</span>
+<span class='badge badge-danger'>12.19.2026 10:31:10 am</span>
+<span class='badge badge-default'>00:00:00:625</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=24</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:09 am</td>
+        <td>
+          Clicking footer link: Site Map
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:31:10 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="25"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifyAllFooterInformationAndExtrasPages</p>
+            <p class="text-sm">
+              <span>10:31:12 am</span> / <span>00:00:00:588</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">verifyAllFooterInformationAndExtrasPages</h5>
+<span class='badge badge-success'>12.19.2026 10:31:12 am</span>
+<span class='badge badge-danger'>12.19.2026 10:31:12 am</span>
+<span class='badge badge-default'>00:00:00:588</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=25</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:12 am</td>
+        <td>
+          Clicking footer link: Brands
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:31:12 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="26"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifyAllFooterInformationAndExtrasPages</p>
+            <p class="text-sm">
+              <span>10:31:14 am</span> / <span>00:00:00:701</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">verifyAllFooterInformationAndExtrasPages</h5>
+<span class='badge badge-success'>12.19.2026 10:31:14 am</span>
+<span class='badge badge-danger'>12.19.2026 10:31:15 am</span>
+<span class='badge badge-default'>00:00:00:701</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=26</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:14 am</td>
+        <td>
+          Clicking footer link: Specials
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:31:15 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="27"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifyAllFooterInformationAndExtrasPages</p>
+            <p class="text-sm">
+              <span>10:31:17 am</span> / <span>00:00:00:584</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">verifyAllFooterInformationAndExtrasPages</h5>
+<span class='badge badge-success'>12.19.2026 10:31:17 am</span>
+<span class='badge badge-danger'>12.19.2026 10:31:17 am</span>
+<span class='badge badge-default'>00:00:00:584</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=27</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:17 am</td>
+        <td>
+          Clicking footer link: Gift Certificates
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:31:17 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="28"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifyCompareMultipleProductsAndDetails</p>
+            <p class="text-sm">
+              <span>10:31:20 am</span> / <span>00:00:02:441</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">verifyCompareMultipleProductsAndDetails</h5>
+<span class='badge badge-success'>12.19.2026 10:31:20 am</span>
+<span class='badge badge-danger'>12.19.2026 10:31:22 am</span>
+<span class='badge badge-default'>00:00:02:441</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=28</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:20 am</td>
+        <td>
+          Searching for product: MacBook
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:20 am</td>
+        <td>
+          Adding product to compare from search results: MacBook
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:20 am</td>
+        <td>
+          Searching for product: iPhone
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:22 am</td>
+        <td>
+          Adding product to compare from search results: iPhone
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:31:22 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="29"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifyMissingRequiredOptionError</p>
+            <p class="text-sm">
+              <span>10:31:24 am</span> / <span>00:00:00:810</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">verifyMissingRequiredOptionError</h5>
+<span class='badge badge-success'>12.19.2026 10:31:24 am</span>
+<span class='badge badge-danger'>12.19.2026 10:31:25 am</span>
+<span class='badge badge-default'>00:00:00:810</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=29</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:24 am</td>
+        <td>
+          Opening featured product: Canon EOS 5D
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:25 am</td>
+        <td>
+          Clicking Add to Cart on Product Details page
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:31:25 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="30"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifyProductMetadataAndTabs</p>
+            <p class="text-sm">
+              <span>10:31:27 am</span> / <span>00:00:01:193</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">verifyProductMetadataAndTabs</h5>
+<span class='badge badge-success'>12.19.2026 10:31:27 am</span>
+<span class='badge badge-danger'>12.19.2026 10:31:28 am</span>
+<span class='badge badge-default'>00:00:01:193</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=30</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:27 am</td>
+        <td>
+          Searching for product: MacBook
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:27 am</td>
+        <td>
+          Opening product from search results: MacBook
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:28 am</td>
+        <td>
+          Opening Specification tab
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:28 am</td>
+        <td>
+          Opening Reviews tab
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:28 am</td>
+        <td>
+          Opening Description tab
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:31:28 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="31"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifyProductMetadataAndTabs</p>
+            <p class="text-sm">
+              <span>10:31:30 am</span> / <span>00:00:01:240</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">verifyProductMetadataAndTabs</h5>
+<span class='badge badge-success'>12.19.2026 10:31:30 am</span>
+<span class='badge badge-danger'>12.19.2026 10:31:31 am</span>
+<span class='badge badge-default'>00:00:01:240</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=31</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:30 am</td>
+        <td>
+          Searching for product: iPhone
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:30 am</td>
+        <td>
+          Opening product from search results: iPhone
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:31 am</td>
+        <td>
+          Opening Reviews tab
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:31 am</td>
+        <td>
+          Opening Description tab
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:31:31 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="32"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifyRegistrationScenarios</p>
+            <p class="text-sm">
+              <span>10:31:33 am</span> / <span>00:00:01:749</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">verifyRegistrationScenarios</h5>
+<span class='badge badge-success'>12.19.2026 10:31:33 am</span>
+<span class='badge badge-danger'>12.19.2026 10:31:34 am</span>
+<span class='badge badge-default'>00:00:01:749</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=32</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:33 am</td>
+        <td>
+          Opening My Account dropdown
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:33 am</td>
+        <td>
+          Selecting My Account option: Register
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:33 am</td>
+        <td>
+          Entering First Name: Alice
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:33 am</td>
+        <td>
+          Entering Last Name: Walker
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:34 am</td>
+        <td>
+          Entering E-Mail: ocreg_294ef950@example.com
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:34 am</td>
+        <td>
+          Entering Password
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:34 am</td>
+        <td>
+          Setting Newsletter subscription to: true
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:34 am</td>
+        <td>
+          Setting Privacy Policy agreement to: true
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:34 am</td>
+        <td>
+          Submitting registration form
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:34 am</td>
+        <td>
+          Clicking Continue on registration success page
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:31:34 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="33"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifyRegistrationScenarios</p>
+            <p class="text-sm">
+              <span>10:31:36 am</span> / <span>00:00:01:635</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">verifyRegistrationScenarios</h5>
+<span class='badge badge-success'>12.19.2026 10:31:36 am</span>
+<span class='badge badge-danger'>12.19.2026 10:31:38 am</span>
+<span class='badge badge-default'>00:00:01:635</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=33</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:36 am</td>
+        <td>
+          Opening My Account dropdown
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:37 am</td>
+        <td>
+          Selecting My Account option: Register
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:37 am</td>
+        <td>
+          Entering First Name: Bob
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:37 am</td>
+        <td>
+          Entering Last Name: Miller
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:37 am</td>
+        <td>
+          Entering E-Mail: ocreg_e429ce42@example.com
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:37 am</td>
+        <td>
+          Entering Password
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:37 am</td>
+        <td>
+          Setting Newsletter subscription to: false
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:37 am</td>
+        <td>
+          Setting Privacy Policy agreement to: true
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:37 am</td>
+        <td>
+          Submitting registration form
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:38 am</td>
+        <td>
+          Clicking Continue on registration success page
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:31:38 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="34"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifyRegistrationScenarios</p>
+            <p class="text-sm">
+              <span>10:31:40 am</span> / <span>00:00:00:975</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">verifyRegistrationScenarios</h5>
+<span class='badge badge-success'>12.19.2026 10:31:40 am</span>
+<span class='badge badge-danger'>12.19.2026 10:31:41 am</span>
+<span class='badge badge-default'>00:00:00:975</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=34</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:40 am</td>
+        <td>
+          Opening My Account dropdown
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:40 am</td>
+        <td>
+          Selecting My Account option: Register
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:40 am</td>
+        <td>
+          Entering First Name: Alice
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:40 am</td>
+        <td>
+          Entering Last Name: Walker
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:41 am</td>
+        <td>
+          Entering E-Mail: pwtest_1797391640970@example.com
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:41 am</td>
+        <td>
+          Entering Password
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:41 am</td>
+        <td>
+          Setting Newsletter subscription to: false
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:41 am</td>
+        <td>
+          Setting Privacy Policy agreement to: true
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:41 am</td>
+        <td>
+          Submitting registration form
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:31:41 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="35"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifyRegistrationScenarios</p>
+            <p class="text-sm">
+              <span>10:31:43 am</span> / <span>00:00:00:998</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">verifyRegistrationScenarios</h5>
+<span class='badge badge-success'>12.19.2026 10:31:43 am</span>
+<span class='badge badge-danger'>12.19.2026 10:31:44 am</span>
+<span class='badge badge-default'>00:00:00:998</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=35</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:43 am</td>
+        <td>
+          Opening My Account dropdown
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:43 am</td>
+        <td>
+          Selecting My Account option: Register
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:43 am</td>
+        <td>
+          Entering First Name: Jane
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:43 am</td>
+        <td>
+          Entering Last Name: Doe
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:43 am</td>
+        <td>
+          Entering E-Mail: ocreg_df5b943b@example.com
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:43 am</td>
+        <td>
+          Entering Password
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:43 am</td>
+        <td>
+          Setting Newsletter subscription to: false
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:43 am</td>
+        <td>
+          Setting Privacy Policy agreement to: false
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:43 am</td>
+        <td>
+          Submitting registration form
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:31:44 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="36"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifyRegistrationScenarios</p>
+            <p class="text-sm">
+              <span>10:31:46 am</span> / <span>00:00:01:019</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">verifyRegistrationScenarios</h5>
+<span class='badge badge-success'>12.19.2026 10:31:46 am</span>
+<span class='badge badge-danger'>12.19.2026 10:31:47 am</span>
+<span class='badge badge-default'>00:00:01:019</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=36</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:46 am</td>
+        <td>
+          Opening My Account dropdown
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:46 am</td>
+        <td>
+          Selecting My Account option: Register
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:46 am</td>
+        <td>
+          Entering First Name: 
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:46 am</td>
+        <td>
+          Entering Last Name: 
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:46 am</td>
+        <td>
+          Entering E-Mail: 
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:46 am</td>
+        <td>
+          Entering Password
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:46 am</td>
+        <td>
+          Setting Newsletter subscription to: false
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:46 am</td>
+        <td>
+          Setting Privacy Policy agreement to: false
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:47 am</td>
+        <td>
+          Submitting registration form
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:31:47 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="37"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifyRegistrationScenarios</p>
+            <p class="text-sm">
+              <span>10:31:48 am</span> / <span>00:00:01:025</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">verifyRegistrationScenarios</h5>
+<span class='badge badge-success'>12.19.2026 10:31:48 am</span>
+<span class='badge badge-danger'>12.19.2026 10:31:49 am</span>
+<span class='badge badge-default'>00:00:01:025</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=37</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:48 am</td>
+        <td>
+          Opening My Account dropdown
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:49 am</td>
+        <td>
+          Selecting My Account option: Register
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:49 am</td>
+        <td>
+          Entering First Name: Mark
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:49 am</td>
+        <td>
+          Entering Last Name: Stone
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:49 am</td>
+        <td>
+          Entering E-Mail: ocreg_7d3c37dc@example.com
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:49 am</td>
+        <td>
+          Entering Password
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:49 am</td>
+        <td>
+          Setting Newsletter subscription to: false
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:49 am</td>
+        <td>
+          Setting Privacy Policy agreement to: true
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:49 am</td>
+        <td>
+          Submitting registration form
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:31:49 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="38"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifyProductNavigationFromSearchResults</p>
+            <p class="text-sm">
+              <span>10:31:51 am</span> / <span>00:00:00:946</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">verifyProductNavigationFromSearchResults</h5>
+<span class='badge badge-success'>12.19.2026 10:31:51 am</span>
+<span class='badge badge-danger'>12.19.2026 10:31:52 am</span>
+<span class='badge badge-default'>00:00:00:946</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=38</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:51 am</td>
+        <td>
+          Searching for product: MacBook
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:52 am</td>
+        <td>
+          Opening product from search results: MacBook
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:31:52 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="39"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifySearchScenarios</p>
+            <p class="text-sm">
+              <span>10:31:54 am</span> / <span>00:00:00:737</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">verifySearchScenarios</h5>
+<span class='badge badge-success'>12.19.2026 10:31:54 am</span>
+<span class='badge badge-danger'>12.19.2026 10:31:55 am</span>
+<span class='badge badge-default'>00:00:00:737</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=39</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:54 am</td>
+        <td>
+          Searching for product: MacBook
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:31:55 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="40"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifySearchScenarios</p>
+            <p class="text-sm">
+              <span>10:31:57 am</span> / <span>00:00:00:720</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">verifySearchScenarios</h5>
+<span class='badge badge-success'>12.19.2026 10:31:57 am</span>
+<span class='badge badge-danger'>12.19.2026 10:31:58 am</span>
+<span class='badge badge-default'>00:00:00:720</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=40</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:57 am</td>
+        <td>
+          Searching for product: Mac
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:31:58 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="41"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifySearchScenarios</p>
+            <p class="text-sm">
+              <span>10:31:59 am</span> / <span>00:00:00:714</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">verifySearchScenarios</h5>
+<span class='badge badge-success'>12.19.2026 10:31:59 am</span>
+<span class='badge badge-danger'>12.19.2026 10:32:00 am</span>
+<span class='badge badge-default'>00:00:00:714</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=41</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:31:59 am</td>
+        <td>
+          Searching for product: IPHONE
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:32:00 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="42"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifySearchScenarios</p>
+            <p class="text-sm">
+              <span>10:32:02 am</span> / <span>00:00:00:735</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">verifySearchScenarios</h5>
+<span class='badge badge-success'>12.19.2026 10:32:02 am</span>
+<span class='badge badge-danger'>12.19.2026 10:32:03 am</span>
+<span class='badge badge-default'>00:00:00:735</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=42</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:02 am</td>
+        <td>
+          Searching for product: MacBook
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:32:03 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="43"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifySearchScenarios</p>
+            <p class="text-sm">
+              <span>10:32:05 am</span> / <span>00:00:00:684</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">verifySearchScenarios</h5>
+<span class='badge badge-success'>12.19.2026 10:32:05 am</span>
+<span class='badge badge-danger'>12.19.2026 10:32:05 am</span>
+<span class='badge badge-default'>00:00:00:684</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=43</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:05 am</td>
+        <td>
+          Searching for product: xyznonexistent123
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:32:05 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="44"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifySearchScenarios</p>
+            <p class="text-sm">
+              <span>10:32:07 am</span> / <span>00:00:00:684</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">verifySearchScenarios</h5>
+<span class='badge badge-success'>12.19.2026 10:32:07 am</span>
+<span class='badge badge-danger'>12.19.2026 10:32:08 am</span>
+<span class='badge badge-default'>00:00:00:684</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=44</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:07 am</td>
+        <td>
+          Searching for product: @#$%^&*
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:32:08 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="45"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifySearchScenarios</p>
+            <p class="text-sm">
+              <span>10:32:10 am</span> / <span>00:00:00:660</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">verifySearchScenarios</h5>
+<span class='badge badge-success'>12.19.2026 10:32:10 am</span>
+<span class='badge badge-danger'>12.19.2026 10:32:11 am</span>
+<span class='badge badge-default'>00:00:00:660</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=45</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:10 am</td>
+        <td>
+          Searching for product: 
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:32:11 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="46"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifyMiniCartDropdownAndRemove</p>
+            <p class="text-sm">
+              <span>10:32:12 am</span> / <span>00:00:01:389</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">verifyMiniCartDropdownAndRemove</h5>
+<span class='badge badge-success'>12.19.2026 10:32:12 am</span>
+<span class='badge badge-danger'>12.19.2026 10:32:14 am</span>
+<span class='badge badge-default'>00:00:01:389</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=46</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:12 am</td>
+        <td>
+          Searching for product: MacBook
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:13 am</td>
+        <td>
+          Opening product from search results: MacBook
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:13 am</td>
+        <td>
+          Setting product quantity to: 1
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:13 am</td>
+        <td>
+          Clicking Add to Cart on Product Details page
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:13 am</td>
+        <td>
+          Opening header mini-cart dropdown
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:14 am</td>
+        <td>
+          Removing item from mini-cart: MacBook
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:32:14 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="47"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifyRemoveIndividualAndAllProducts</p>
+            <p class="text-sm">
+              <span>10:32:16 am</span> / <span>00:00:02:873</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">verifyRemoveIndividualAndAllProducts</h5>
+<span class='badge badge-success'>12.19.2026 10:32:16 am</span>
+<span class='badge badge-danger'>12.19.2026 10:32:19 am</span>
+<span class='badge badge-default'>00:00:02:873</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=47</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:16 am</td>
+        <td>
+          Searching for product: MacBook
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:16 am</td>
+        <td>
+          Opening product from search results: MacBook
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:17 am</td>
+        <td>
+          Setting product quantity to: 1
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:17 am</td>
+        <td>
+          Clicking Add to Cart on Product Details page
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:17 am</td>
+        <td>
+          Searching for product: iPhone
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:17 am</td>
+        <td>
+          Opening product from search results: iPhone
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:17 am</td>
+        <td>
+          Setting product quantity to: 1
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:17 am</td>
+        <td>
+          Clicking Add to Cart on Product Details page
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:18 am</td>
+        <td>
+          Clicking top-bar Shopping Cart link
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:18 am</td>
+        <td>
+          Removing product from cart: iPhone
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:18 am</td>
+        <td>
+          Removing product from cart: MacBook
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:32:19 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="48"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifySingleAndMultipleProductsWithMapParity</p>
+            <p class="text-sm">
+              <span>10:32:20 am</span> / <span>00:00:02:348</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">verifySingleAndMultipleProductsWithMapParity</h5>
+<span class='badge badge-success'>12.19.2026 10:32:20 am</span>
+<span class='badge badge-danger'>12.19.2026 10:32:23 am</span>
+<span class='badge badge-default'>00:00:02:348</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=48</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:20 am</td>
+        <td>
+          Searching for product: MacBook
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:21 am</td>
+        <td>
+          Opening product from search results: MacBook
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:21 am</td>
+        <td>
+          Setting product quantity to: 1
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:21 am</td>
+        <td>
+          Clicking Add to Cart on Product Details page
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:22 am</td>
+        <td>
+          Searching for product: iPhone
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:22 am</td>
+        <td>
+          Opening product from search results: iPhone
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:22 am</td>
+        <td>
+          Setting product quantity to: 2
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:22 am</td>
+        <td>
+          Clicking Add to Cart on Product Details page
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:22 am</td>
+        <td>
+          Clicking top-bar Shopping Cart link
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:32:23 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="49"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifyUpdateQuantityAndTotalsCalculation</p>
+            <p class="text-sm">
+              <span>10:32:25 am</span> / <span>00:00:01:854</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">verifyUpdateQuantityAndTotalsCalculation</h5>
+<span class='badge badge-success'>12.19.2026 10:32:25 am</span>
+<span class='badge badge-danger'>12.19.2026 10:32:27 am</span>
+<span class='badge badge-default'>00:00:01:854</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=49</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:25 am</td>
+        <td>
+          Searching for product: MacBook
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:25 am</td>
+        <td>
+          Opening product from search results: MacBook
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:26 am</td>
+        <td>
+          Setting product quantity to: 2
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:26 am</td>
+        <td>
+          Clicking Add to Cart on Product Details page
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:26 am</td>
+        <td>
+          Clicking top-bar Shopping Cart link
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:26 am</td>
+        <td>
+          Updating cart quantity for MacBook to 3
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:32:27 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="50"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifyUpdateQuantityAndTotalsCalculation</p>
+            <p class="text-sm">
+              <span>10:32:28 am</span> / <span>00:00:01:835</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">verifyUpdateQuantityAndTotalsCalculation</h5>
+<span class='badge badge-success'>12.19.2026 10:32:28 am</span>
+<span class='badge badge-danger'>12.19.2026 10:32:30 am</span>
+<span class='badge badge-default'>00:00:01:835</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=50</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:28 am</td>
+        <td>
+          Searching for product: iPhone
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:29 am</td>
+        <td>
+          Opening product from search results: iPhone
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:29 am</td>
+        <td>
+          Setting product quantity to: 1
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:29 am</td>
+        <td>
+          Clicking Add to Cart on Product Details page
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:30 am</td>
+        <td>
+          Clicking top-bar Shopping Cart link
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:30 am</td>
+        <td>
+          Updating cart quantity for iPhone to 2
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:32:30 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="51"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifyGuestWishlistPromptAndLoginRedirect</p>
+            <p class="text-sm">
+              <span>10:32:32 am</span> / <span>00:00:07:069</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">verifyGuestWishlistPromptAndLoginRedirect</h5>
+<span class='badge badge-success'>12.19.2026 10:32:32 am</span>
+<span class='badge badge-danger'>12.19.2026 10:32:39 am</span>
+<span class='badge badge-default'>00:00:07:069</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=51</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:32 am</td>
+        <td>
+          Clicking Add to Wish List on featured card: MacBook
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:33 am</td>
+        <td>
+          Clicking top-bar Wish List link
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:32:39 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+        <li class="test-item"  status="pass" test-id="52"
+          author=""
+          tag=""
+          device="">
+          <div class="test-detail">
+            <p class="name">verifyWishlistMultipleAndDuplicateHandling</p>
+            <p class="text-sm">
+              <span>10:32:41 am</span> / <span>00:00:04:759</span>
+              <span class="badge pass-bg log float-right">Pass</span>
+            </p>
+          </div>
+          <div class="test-contents d-none">
+<div class="detail-head">
+<div class="p-v-10">
+<div class="info">
+<h5 class="test-status text-pass">verifyWishlistMultipleAndDuplicateHandling</h5>
+<span class='badge badge-success'>12.19.2026 10:32:41 am</span>
+<span class='badge badge-danger'>12.19.2026 10:32:46 am</span>
+<span class='badge badge-default'>00:00:04:759</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=52</span>
+<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
+<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
+<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
+</div>
+</div>
+</div><div class="detail-body mt-4">
+<table class="table table-sm">
+  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
+  <tbody>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:41 am</td>
+        <td>
+          Opening My Account dropdown
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:42 am</td>
+        <td>
+          Selecting My Account option: Login
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:42 am</td>
+        <td>
+          Entering login email: pwtest_1797391640970@example.com
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:42 am</td>
+        <td>
+          Entering login password
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:42 am</td>
+        <td>
+          Clicking Login button
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:42 am</td>
+        <td>
+          Clicking top-bar Wish List link
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:42 am</td>
+        <td>
+          Clicking top-bar Shopping Cart link
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:43 am</td>
+        <td>
+          Searching for product: MacBook
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:43 am</td>
+        <td>
+          Opening product from search results: MacBook
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:43 am</td>
+        <td>
+          Clicking Add to Wish List on Product Details page
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:44 am</td>
+        <td>
+          Searching for product: MacBook
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:44 am</td>
+        <td>
+          Opening product from search results: MacBook
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:44 am</td>
+        <td>
+          Clicking Add to Wish List on Product Details page
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:44 am</td>
+        <td>
+          Searching for product: iPhone
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:45 am</td>
+        <td>
+          Opening product from search results: iPhone
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:45 am</td>
+        <td>
+          Clicking Add to Wish List on Product Details page
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:45 am</td>
+        <td>
+          Clicking top-bar Wish List link
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:46 am</td>
+        <td>
+          Removing product from Wishlist: MacBook
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>10:32:46 am</td>
+        <td>
+          Removing product from Wishlist: iPhone
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log pass-bg">Pass</span></td>
+        <td>10:32:46 am</td>
+        <td>
+          Test Passed
+        </td>
+      </tr>
+  </tbody>
+</table>
+</div>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </div>
+<div class="test-content scrollable">
+<div class="test-content-tools">
+<ul><li><a class="back-to-test" href="#"><i class="fa fa-arrow-left"></i></a></li></ul>
+</div>
+<div class="test-content-detail"><div class="detail-body"></div></div>
+</div></div>
+<div class="test-wrapper row view exception-view attributes-view">
+<div class="test-list">
+<div class="test-list-tools">
+<ul class="tools pull-left"><li><a href=""><span class="font-size-14">Exception</span></a></li></ul>
+<ul class="tools text-right"><li><a href="#"><span class="badge badge-primary">1</span></a></li></ul>
+</div>
+<div class="test-list-wrapper scrollable">
+<ul class="test-list-item">
+<li class="test-item">
+<div class="test-detail">
+<span class="meta">
+<span class='badge log badge-danger'>1</span>
+</span>
+<p class="name">org.opentest4j.AssertionFailedError</p>
+<p class="duration text-sm">1 tests</p>
+</div>
+<div class="test-contents d-none">
+<div class="info">
+<h4>org.opentest4j.AssertionFailedError</h4>
+<span status="fail" class='badge log badge-danger'>1 failed</span>
+</div>
+<table class='table table-sm mt-4'>
+<thead>
+<tr>
+<th class="status-col">Status</th>
+<th class="timestamp-col">Timestamp</th>
+<th>TestName</th>
+</tr>
+</thead>
+<tbody>
+<tr class="tag-test-status" status="fail">
+<td><span class="badge log fail-bg">Fail</span></td>
+<td>10:29:45 am</td>
+<td>
+<a href="#" class="linked" test-id='1' id='1'>verifyAddressBookCrudAndLastDeleteGuard</a>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+</li>
+</ul>
+</div>
+</div>
+<div class="test-content scrollable">
+<div class="test-content-detail">
+<div class="detail-body"></div>
+</div>
+</div>
+</div><div class="container-fluid p-4 view dashboard-view">
+<div class="row">
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0">Started</p>
+<h3>Dec 19, 2026 10:29:38 am</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0">Ended</p>
+<h3>Dec 19, 2026 10:32:46 am</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0 text-pass">Tests Passed</p>
+<h3>51</h3>
+</div></div>
+</div>
+<div class="col-md-3">
+<div class="card"><div class="card-body">
+<p class="m-b-0 text-fail">Tests Failed</p>
+<h3>1</h3>
+</div></div>
+</div>
+</div>
+<div class="row">
+<div class="col-md-6">
+<div class="card">
+<div class="card-header">
+<h6 class="card-title">Tests</h6>
+</div>
+<div class="card-body">
+<div class="">
+<canvas id='parent-analysis' width='115' height='90'></canvas>
+</div>
+</div>
+<div class="card-footer">
+<div><small data-tooltip='98%'>
+<b>51</b> tests passed
+</small>
+</div>
+<div>
+<small data-tooltip='1%'><b>1</b> tests failed,
+<b>0</b> skipped, <b data-tooltip='0%'>0</b> others
+</small>
+</div>
+</div>
+</div>
+</div>
+<div class="col-md-6">
+<div class="card">
+<div class="card-header">
+<h6 class="card-title">Log events</h6>
+</div>
+<div class="card-body">
+<div class="">
+<canvas id='events-analysis' width='115' height='90'></canvas>
+</div>
+</div>
+<div class="card-footer">
+<div><small data-tooltip='16%'><b>51</b> events passed</small></div>
+<div>
+<small data-tooltip='0%'><b>2</b> events failed,
+<b data-tooltip='%'>262</b> others
+</small>
+</div>
+</div>
+</div>
+</div>
+</div>
+<div class="row"><div class="col-md-12">
+<div class="card"><div class="card-header"><p>Timeline</p></div>
+<div class="card-body pt-0"><div>
+<canvas id="timeline" height="120"></canvas>
+</div></div>
+</div>
+</div></div>
+<script>
+var timeline = {
+"verifyAddressBookCrudAndLastDeleteGuard":9.728,"verifyCategoryNavigationScenarios":0.797,"verifyCategoryNavigationScenarios":0.957,"verifyCategoryNavigationScenarios":0.861,"verifyCategoryNavigationScenarios":0.66,"verifyCategoryNavigationScenarios":0.666,"verifyCheckoutFlowsWithCartMapParity":5.029,"verifyCheckoutFlowsWithCartMapParity":4.577,"verifyContactUsScenarios":1.02,"verifyContactUsScenarios":0.88,"verifyContactUsScenarios":0.842,"verifyNavigationAndBackButton":1.214,"verifyCategoryMenuAndSubcategories":0.445,"verifyFeaturedProductsDisplayed":0.072,"verifyHomePageLoadsWithTitleLogoAndHeader":0.071,"verifyValidLogin":1.207,"verifySuccessfulLogoutAndContinueHome":1.753,"verifyAccountDashboardAndSubpageLinks":1.157,"verifyOrderHistoryAndOrderDetails":5.216,"verifyAllFooterInformationAndExtrasPages":0.564,"verifyAllFooterInformationAndExtrasPages":0.627,"verifyAllFooterInformationAndExtrasPages":0.618,"verifyAllFooterInformationAndExtrasPages":0.612,"verifyAllFooterInformationAndExtrasPages":0.625,"verifyAllFooterInformationAndExtrasPages":0.588,"verifyAllFooterInformationAndExtrasPages":0.701,"verifyAllFooterInformationAndExtrasPages":0.584,"verifyCompareMultipleProductsAndDetails":2.441,"verifyMissingRequiredOptionError":0.81,"verifyProductMetadataAndTabs":1.193,"verifyProductMetadataAndTabs":1.24,"verifyRegistrationScenarios":1.749,"verifyRegistrationScenarios":1.635,"verifyRegistrationScenarios":0.975,"verifyRegistrationScenarios":0.998,"verifyRegistrationScenarios":1.019,"verifyRegistrationScenarios":1.025,"verifyProductNavigationFromSearchResults":0.946,"verifySearchScenarios":0.737,"verifySearchScenarios":0.72,"verifySearchScenarios":0.714,"verifySearchScenarios":0.735,"verifySearchScenarios":0.684,"verifySearchScenarios":0.684,"verifySearchScenarios":0.66,"verifyMiniCartDropdownAndRemove":1.389,"verifyRemoveIndividualAndAllProducts":2.873,"verifySingleAndMultipleProductsWithMapParity":2.348,"verifyUpdateQuantityAndTotalsCalculation":1.854,"verifyUpdateQuantityAndTotalsCalculation":1.835,"verifyGuestWishlistPromptAndLoginRedirect":7.069,"verifyWishlistMultipleAndDuplicateHandling":4.759
+};
+</script>
+<div class="row">
+<div class="col-lg-6 col-md-12 sysenv-container">
+<div class="card">
+<div class="card-header"><p>System/Environment</p></div>
+<div class="card-body pb-0 pt-0"><table class="table table-sm table-bordered">
+<thead><tr class="bg-gray"><th>Name</th><th>Value</th></tr></thead>
+<tbody>
+<tr>
+<td>Framework</td>
+<td>Playwright Automation</td>
+</tr>
+<tr>
+<td>Application</td>
+<td>OpenCart 4.x</td>
+</tr>
+<tr>
+<td>Language</td>
+<td>Java</td>
+</tr>
+<tr>
+<td>Test Runner</td>
+<td>TestNG</td>
+</tr>
+<tr>
+<td>Environment</td>
+<td>QA</td>
+</tr>
+<tr>
+<td>Base URL</td>
+<td>http://127.0.0.1:8081/</td>
+</tr>
+</tbody>
+</table></div>
+</div>
+</div>
+</div>
+</div>
+<script>
+var statusGroup = {
+parentCount: 5,
+passParent: 51,
+failParent: 1,
+warningParent: 0,
+skipParent: 0,
+childCount: 5,
+passChild: 0,
+failChild: 0,
+warningChild: 0,
+skipChild: 0,
+infoChild: 0,
+grandChildCount: 5,
+passGrandChild: 0,
+failGrandChild: 0,
+warningGrandChild: 0,
+skipGrandChild: 0,
+infoGrandChild: 0,
+eventsCount: 5,
+passEvents: 51,
+failEvents: 2,
+warningEvents: 0,
+skipEvents: 0,
+infoEvents: 262
+};
+</script>        </div>
+      </div>
+    </div>
+  </div>
+<script src="https://cdn.jsdelivr.net/gh/extent-framework/extent-github-cdn@c05cd28cde1617b9d0c05a831daff6cb97fd9fd5/spark/js/spark-script.js"></script>
+<script type="text/javascript"></script></body>
+</html>

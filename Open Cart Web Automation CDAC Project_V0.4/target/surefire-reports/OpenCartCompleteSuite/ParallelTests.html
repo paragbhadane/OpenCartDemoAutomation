@@ -1,0 +1,460 @@
+<html>
+<head>
+<title>TestNG:  ParallelTests</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>ParallelTests</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>76/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Sat Dec 26 15:55:40 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>187 seconds (187000 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.opencart.tests.CategoryTest.verifyCategoryNavigationScenarios()'><b>verifyCategoryNavigationScenarios</b><br>Test class: com.opencart.tests.CategoryTest<br>Parameters: {scenario=desktops_all, parentCategory=Desktops, subCategory=, expectedHeading=Desktops, hasProducts=true, expectedEmptyMessage=}</td>
+<td></td>
+<td>1</td>
+<td>com.opencart.tests.CategoryTest@648c94da</td></tr>
+<tr>
+<td title='com.opencart.tests.SearchTest.verifySearchScenarios()'><b>verifySearchScenarios</b><br>Test class: com.opencart.tests.SearchTest<br>Parameters: {scenario=padded_spaces, keyword=MacBook, expectedMatch=true, minResultCount=3, expectedMessage=}</td>
+<td></td>
+<td>0</td>
+<td>com.opencart.tests.SearchTest@5e4bd84a</td></tr>
+<tr>
+<td title='com.opencart.tests.SearchTest.verifySearchScenarios()'><b>verifySearchScenarios</b><br>Test class: com.opencart.tests.SearchTest<br>Parameters: {scenario=special_characters, keyword=@#$%^&*, expectedMatch=false, minResultCount=0, expectedMessage=There is no product that matches the search criteria.}</td>
+<td></td>
+<td>0</td>
+<td>com.opencart.tests.SearchTest@5e4bd84a</td></tr>
+<tr>
+<td title='com.opencart.tests.ProductComparisonTest.verifyCompareMultipleProductsAndDetails()'><b>verifyCompareMultipleProductsAndDetails</b><br>Test class: com.opencart.tests.ProductComparisonTest<br>Parameters: {scenario=compare_macbook_iphone, firstProduct=MacBook, secondProduct=iPhone}</td>
+<td></td>
+<td>3</td>
+<td>com.opencart.tests.ProductComparisonTest@53de625d</td></tr>
+<tr>
+<td title='com.opencart.tests.EndToEndTest.verifyE2ELoginUpdateAccountVerifyLogout()'><b>verifyE2ELoginUpdateAccountVerifyLogout</b><br>Test class: com.opencart.tests.EndToEndTest</td>
+<td></td>
+<td>3</td>
+<td>com.opencart.tests.EndToEndTest@24111ef1</td></tr>
+<tr>
+<td title='com.opencart.tests.EndToEndTest.verifyE2ELoginSearchPdpUpdateCartCheckout()'><b>verifyE2ELoginSearchPdpUpdateCartCheckout</b><br>Test class: com.opencart.tests.EndToEndTest</td>
+<td></td>
+<td>12</td>
+<td>com.opencart.tests.EndToEndTest@24111ef1</td></tr>
+<tr>
+<td title='com.opencart.tests.ProductDetailsTest.verifyProductMetadataAndTabs()'><b>verifyProductMetadataAndTabs</b><br>Test class: com.opencart.tests.ProductDetailsTest<br>Parameters: {scenario=iphone_cart_flow, productName=iPhone, initialQty=1, updatedQty=2, expectedBrand=, expectedCode=, expectedAvailability=In Stock, expectedPrice=$123.20}</td>
+<td></td>
+<td>1</td>
+<td>com.opencart.tests.ProductDetailsTest@2a62b5bc</td></tr>
+<tr>
+<td title='com.opencart.tests.EndToEndTest.verifyE2EGuestSearchCartCheckout()'><b>verifyE2EGuestSearchCartCheckout</b><br>Test class: com.opencart.tests.EndToEndTest</td>
+<td></td>
+<td>5</td>
+<td>com.opencart.tests.EndToEndTest@24111ef1</td></tr>
+<tr>
+<td title='com.opencart.tests.HomePageTest.verifyPromotionalBannersAndCarousels()'><b>verifyPromotionalBannersAndCarousels</b><br>Test class: com.opencart.tests.HomePageTest</td>
+<td></td>
+<td>1</td>
+<td>com.opencart.tests.HomePageTest@1b955cac</td></tr>
+<tr>
+<td title='com.opencart.tests.ProductDetailsTest.verifyReviewTabControlsPresent()'><b>verifyReviewTabControlsPresent</b><br>Test class: com.opencart.tests.ProductDetailsTest</td>
+<td></td>
+<td>1</td>
+<td>com.opencart.tests.ProductDetailsTest@2a62b5bc</td></tr>
+<tr>
+<td title='com.opencart.tests.ProductComparisonTest.verifyDuplicateAndComparisonLimit()'><b>verifyDuplicateAndComparisonLimit</b><br>Test class: com.opencart.tests.ProductComparisonTest</td>
+<td></td>
+<td>11</td>
+<td>com.opencart.tests.ProductComparisonTest@53de625d</td></tr>
+<tr>
+<td title='com.opencart.tests.CategoryTest.verifyBreadcrumbNavigation()'><b>verifyBreadcrumbNavigation</b><br>Test class: com.opencart.tests.CategoryTest</td>
+<td></td>
+<td>1</td>
+<td>com.opencart.tests.CategoryTest@648c94da</td></tr>
+<tr>
+<td title='com.opencart.tests.SearchTest.verifySearchScenarios()'><b>verifySearchScenarios</b><br>Test class: com.opencart.tests.SearchTest<br>Parameters: {scenario=uppercase_iphone, keyword=IPHONE, expectedMatch=true, minResultCount=1, expectedMessage=}</td>
+<td></td>
+<td>1</td>
+<td>com.opencart.tests.SearchTest@5e4bd84a</td></tr>
+<tr>
+<td title='com.opencart.tests.NavigationTest.verifyAllFooterInformationAndExtrasPages()'><b>verifyAllFooterInformationAndExtrasPages</b><br>Test class: com.opencart.tests.NavigationTest<br>Parameters: {linkText=Delivery Information, expectedRoute=route=information/information, expectedTitle=Delivery Information, headingTag=h1}</td>
+<td></td>
+<td>0</td>
+<td>com.opencart.tests.NavigationTest@4ce1d6d0</td></tr>
+<tr>
+<td title='com.opencart.tests.NavigationTest.verifyAllFooterInformationAndExtrasPages()'><b>verifyAllFooterInformationAndExtrasPages</b><br>Test class: com.opencart.tests.NavigationTest<br>Parameters: {linkText=Specials, expectedRoute=route=product/special, expectedTitle=Special Offers, headingTag=h2}</td>
+<td></td>
+<td>0</td>
+<td>com.opencart.tests.NavigationTest@4ce1d6d0</td></tr>
+<tr>
+<td title='com.opencart.tests.CategoryTest.verifyGridListLimitAndPagination()'><b>verifyGridListLimitAndPagination</b><br>Test class: com.opencart.tests.CategoryTest</td>
+<td></td>
+<td>2</td>
+<td>com.opencart.tests.CategoryTest@648c94da</td></tr>
+<tr>
+<td title='com.opencart.tests.EndToEndTest.verifyE2EMultiProductCartTotalsAndClear()'><b>verifyE2EMultiProductCartTotalsAndClear</b><br>Test class: com.opencart.tests.EndToEndTest</td>
+<td></td>
+<td>2</td>
+<td>com.opencart.tests.EndToEndTest@24111ef1</td></tr>
+<tr>
+<td title='com.opencart.tests.HomePageTest.verifyCategoryMenuAndSubcategories()'><b>verifyCategoryMenuAndSubcategories</b><br>Test class: com.opencart.tests.HomePageTest</td>
+<td></td>
+<td>0</td>
+<td>com.opencart.tests.HomePageTest@1b955cac</td></tr>
+<tr>
+<td title='com.opencart.tests.NavigationTest.verifyAllFooterInformationAndExtrasPages()'><b>verifyAllFooterInformationAndExtrasPages</b><br>Test class: com.opencart.tests.NavigationTest<br>Parameters: {linkText=Privacy Policy, expectedRoute=route=information/information, expectedTitle=Privacy Policy, headingTag=h1}</td>
+<td></td>
+<td>0</td>
+<td>com.opencart.tests.NavigationTest@4ce1d6d0</td></tr>
+<tr>
+<td title='com.opencart.tests.RegistrationTest.verifyRegistrationScenarios()'><b>verifyRegistrationScenarios</b><br>Test class: com.opencart.tests.RegistrationTest<br>Parameters: {scenario=empty_required_fields, firstName=, lastName=, emailPrefix=, exactEmail=, password=, newsletter=false, agreePrivacy=false, expectedResult=ERROR_VALIDATION}</td>
+<td></td>
+<td>1</td>
+<td>com.opencart.tests.RegistrationTest@344f4dea</td></tr>
+<tr>
+<td title='com.opencart.tests.ProductComparisonTest.verifyCompareAddToCartRemoveAndEmptyState()'><b>verifyCompareAddToCartRemoveAndEmptyState</b><br>Test class: com.opencart.tests.ProductComparisonTest<br>Parameters: {scenario=compare_macbook_iphone, firstProduct=MacBook, secondProduct=iPhone}</td>
+<td></td>
+<td>4</td>
+<td>com.opencart.tests.ProductComparisonTest@53de625d</td></tr>
+<tr>
+<td title='com.opencart.tests.RegistrationTest.verifyInvalidEmailFormats()'><b>verifyInvalidEmailFormats</b><br>Test class: com.opencart.tests.RegistrationTest</td>
+<td></td>
+<td>1</td>
+<td>com.opencart.tests.RegistrationTest@344f4dea</td></tr>
+<tr>
+<td title='com.opencart.tests.ForgotPasswordTest.verifyInvalidForgotPasswordInputs()'><b>verifyInvalidForgotPasswordInputs</b><br>Test class: com.opencart.tests.ForgotPasswordTest<br>Parameters: {scenario=empty_email, email=, expectedError=Warning: The E-Mail Address was not found in our records!}</td>
+<td></td>
+<td>1</td>
+<td>com.opencart.tests.ForgotPasswordTest@1b7c473a</td></tr>
+<tr>
+<td title='com.opencart.tests.CategoryTest.verifyCategoryNavigationScenarios()'><b>verifyCategoryNavigationScenarios</b><br>Test class: com.opencart.tests.CategoryTest<br>Parameters: {scenario=desktops_mac, parentCategory=Desktops, subCategory=Mac, expectedHeading=Mac, hasProducts=true, expectedEmptyMessage=}</td>
+<td></td>
+<td>0</td>
+<td>com.opencart.tests.CategoryTest@648c94da</td></tr>
+<tr>
+<td title='com.opencart.tests.CheckoutTest.verifyEmptyCartRedirectsFromCheckout()'><b>verifyEmptyCartRedirectsFromCheckout</b><br>Test class: com.opencart.tests.CheckoutTest</td>
+<td></td>
+<td>0</td>
+<td>com.opencart.tests.CheckoutTest@535779e4</td></tr>
+<tr>
+<td title='com.opencart.tests.RegistrationTest.verifyIndividualMandatoryFieldValidation()'><b>verifyIndividualMandatoryFieldValidation</b><br>Test class: com.opencart.tests.RegistrationTest</td>
+<td></td>
+<td>2</td>
+<td>com.opencart.tests.RegistrationTest@344f4dea</td></tr>
+<tr>
+<td title='com.opencart.tests.SearchTest.verifySearchScenarios()'><b>verifySearchScenarios</b><br>Test class: com.opencart.tests.SearchTest<br>Parameters: {scenario=empty_keyword, keyword=, expectedMatch=false, minResultCount=0, expectedMessage=There is no product that matches the search criteria.}</td>
+<td></td>
+<td>1</td>
+<td>com.opencart.tests.SearchTest@5e4bd84a</td></tr>
+<tr>
+<td title='com.opencart.tests.NavigationTest.verifyAllFooterInformationAndExtrasPages()'><b>verifyAllFooterInformationAndExtrasPages</b><br>Test class: com.opencart.tests.NavigationTest<br>Parameters: {linkText=Brands, expectedRoute=route=product/manufacturer, expectedTitle=Find Your Favorite Brand, headingTag=h1}</td>
+<td></td>
+<td>0</td>
+<td>com.opencart.tests.NavigationTest@4ce1d6d0</td></tr>
+<tr>
+<td title='com.opencart.tests.CheckoutTest.verifyCheckoutFlowsWithCartMapParity()'><b>verifyCheckoutFlowsWithCartMapParity</b><br>Test class: com.opencart.tests.CheckoutTest<br>Parameters: {scenario=guest_checkout, checkoutType=GUEST, product1=iPhone, qty1=1, product2=MacBook, qty2=1, firstName=John, lastName=Carter, emailPrefix=guestchk, company=OpenCart QA, address1=221B Baker Street, address2=Suite 4, city=London, postcode=NW1 6XE, countryId=222, zoneId=3553, comment=Guest checkout verification}</td>
+<td></td>
+<td>9</td>
+<td>com.opencart.tests.CheckoutTest@535779e4</td></tr>
+<tr>
+<td title='com.opencart.tests.SearchTest.verifyProductNavigationFromSearchResults()'><b>verifyProductNavigationFromSearchResults</b><br>Test class: com.opencart.tests.SearchTest</td>
+<td></td>
+<td>1</td>
+<td>com.opencart.tests.SearchTest@5e4bd84a</td></tr>
+<tr>
+<td title='com.opencart.tests.ProductComparisonTest.verifyEmptyComparePageDirectly()'><b>verifyEmptyComparePageDirectly</b><br>Test class: com.opencart.tests.ProductComparisonTest</td>
+<td></td>
+<td>0</td>
+<td>com.opencart.tests.ProductComparisonTest@53de625d</td></tr>
+<tr>
+<td title='com.opencart.tests.NavigationTest.verifyAllFooterInformationAndExtrasPages()'><b>verifyAllFooterInformationAndExtrasPages</b><br>Test class: com.opencart.tests.NavigationTest<br>Parameters: {linkText=About Us, expectedRoute=route=information/information, expectedTitle=About Us, headingTag=h1}</td>
+<td></td>
+<td>0</td>
+<td>com.opencart.tests.NavigationTest@4ce1d6d0</td></tr>
+<tr>
+<td title='com.opencart.tests.NavigationTest.verifyAllFooterInformationAndExtrasPages()'><b>verifyAllFooterInformationAndExtrasPages</b><br>Test class: com.opencart.tests.NavigationTest<br>Parameters: {linkText=Site Map, expectedRoute=route=information/sitemap, expectedTitle=Site Map, headingTag=h1}</td>
+<td></td>
+<td>0</td>
+<td>com.opencart.tests.NavigationTest@4ce1d6d0</td></tr>
+<tr>
+<td title='com.opencart.tests.EndToEndTest.verifyE2ERegisterBrowseCartCheckoutLogout()'><b>verifyE2ERegisterBrowseCartCheckoutLogout</b><br>Test class: com.opencart.tests.EndToEndTest</td>
+<td></td>
+<td>4</td>
+<td>com.opencart.tests.EndToEndTest@24111ef1</td></tr>
+<tr>
+<td title='com.opencart.tests.SearchTest.verifySearchWithCategoryFilterAndDescription()'><b>verifySearchWithCategoryFilterAndDescription</b><br>Test class: com.opencart.tests.SearchTest</td>
+<td></td>
+<td>1</td>
+<td>com.opencart.tests.SearchTest@5e4bd84a</td></tr>
+<tr>
+<td title='com.opencart.tests.RegistrationTest.verifyRegistrationScenarios()'><b>verifyRegistrationScenarios</b><br>Test class: com.opencart.tests.RegistrationTest<br>Parameters: {scenario=missing_privacy_policy, firstName=Jane, lastName=Doe, emailPrefix=ocreg, exactEmail=, password=SecurePass123!, newsletter=false, agreePrivacy=false, expectedResult=ERROR_PRIVACY}</td>
+<td></td>
+<td>1</td>
+<td>com.opencart.tests.RegistrationTest@344f4dea</td></tr>
+<tr>
+<td title='com.opencart.tests.ProductDetailsTest.verifyInvalidQuantityInputs()'><b>verifyInvalidQuantityInputs</b><br>Test class: com.opencart.tests.ProductDetailsTest</td>
+<td></td>
+<td>3</td>
+<td>com.opencart.tests.ProductDetailsTest@2a62b5bc</td></tr>
+<tr>
+<td title='com.opencart.tests.AddressBookTest.verifyEmptyStateAndFormValidation()'><b>verifyEmptyStateAndFormValidation</b><br>Test class: com.opencart.tests.AddressBookTest</td>
+<td></td>
+<td>4</td>
+<td>com.opencart.tests.AddressBookTest@53fd0d10</td></tr>
+<tr>
+<td title='com.opencart.tests.AddressBookTest.verifyAddressBookCrudAndLastDeleteGuard()'><b>verifyAddressBookCrudAndLastDeleteGuard</b><br>Test class: com.opencart.tests.AddressBookTest<br>Parameters: {scenario=uk_london_address, firstName=Oliver, lastName=Grant, company=Automation Ltd, address1=14 Fleet Street, address2=Floor 2, city=London, postcode=EC4Y 1AA, countryId=222, zoneId=3553, editCity=Manchester, editPostcode=M1 1AE}</td>
+<td></td>
+<td>10</td>
+<td>com.opencart.tests.AddressBookTest@53fd0d10</td></tr>
+<tr>
+<td title='com.opencart.tests.RegistrationTest.verifyRegistrationScenarios()'><b>verifyRegistrationScenarios</b><br>Test class: com.opencart.tests.RegistrationTest<br>Parameters: {scenario=short_password, firstName=Mark, lastName=Stone, emailPrefix=ocreg, exactEmail=, password=Ab1, newsletter=false, agreePrivacy=true, expectedResult=ERROR_PASSWORD}</td>
+<td></td>
+<td>1</td>
+<td>com.opencart.tests.RegistrationTest@344f4dea</td></tr>
+<tr>
+<td title='com.opencart.tests.RegistrationTest.verifyRegistrationBoundaryLengths()'><b>verifyRegistrationBoundaryLengths</b><br>Test class: com.opencart.tests.RegistrationTest</td>
+<td></td>
+<td>1</td>
+<td>com.opencart.tests.RegistrationTest@344f4dea</td></tr>
+<tr>
+<td title='com.opencart.tests.CategoryTest.verifyCategoryNavigationScenarios()'><b>verifyCategoryNavigationScenarios</b><br>Test class: com.opencart.tests.CategoryTest<br>Parameters: {scenario=tablets, parentCategory=Tablets, subCategory=, expectedHeading=Tablets, hasProducts=true, expectedEmptyMessage=}</td>
+<td></td>
+<td>0</td>
+<td>com.opencart.tests.CategoryTest@648c94da</td></tr>
+<tr>
+<td title='com.opencart.tests.ForgotPasswordTest.verifyInvalidForgotPasswordInputs()'><b>verifyInvalidForgotPasswordInputs</b><br>Test class: com.opencart.tests.ForgotPasswordTest<br>Parameters: {scenario=unregistered_email, email=nonexistent_99999@example.com, expectedError=Warning: The E-Mail Address was not found in our records!}</td>
+<td></td>
+<td>1</td>
+<td>com.opencart.tests.ForgotPasswordTest@1b7c473a</td></tr>
+<tr>
+<td title='com.opencart.tests.ForgotPasswordTest.verifyNavigationAndBackButton()'><b>verifyNavigationAndBackButton</b><br>Test class: com.opencart.tests.ForgotPasswordTest</td>
+<td></td>
+<td>1</td>
+<td>com.opencart.tests.ForgotPasswordTest@1b7c473a</td></tr>
+<tr>
+<td title='com.opencart.tests.CategoryTest.verifyCategoryNavigationScenarios()'><b>verifyCategoryNavigationScenarios</b><br>Test class: com.opencart.tests.CategoryTest<br>Parameters: {scenario=phones_and_pdas, parentCategory=Phones & PDAs, subCategory=, expectedHeading=Phones & PDAs, hasProducts=true, expectedEmptyMessage=}</td>
+<td></td>
+<td>1</td>
+<td>com.opencart.tests.CategoryTest@648c94da</td></tr>
+<tr>
+<td title='com.opencart.tests.ProductDetailsTest.verifyImageGalleryLightbox()'><b>verifyImageGalleryLightbox</b><br>Test class: com.opencart.tests.ProductDetailsTest</td>
+<td></td>
+<td>0</td>
+<td>com.opencart.tests.ProductDetailsTest@2a62b5bc</td></tr>
+<tr>
+<td title='com.opencart.tests.EndToEndTest.verifyE2ELoginWishlistToCartCheckout()'><b>verifyE2ELoginWishlistToCartCheckout</b><br>Test class: com.opencart.tests.EndToEndTest</td>
+<td></td>
+<td>4</td>
+<td>com.opencart.tests.EndToEndTest@24111ef1</td></tr>
+<tr>
+<td title='com.opencart.tests.RegistrationTest.verifyRegistrationScenarios()'><b>verifyRegistrationScenarios</b><br>Test class: com.opencart.tests.RegistrationTest<br>Parameters: {scenario=valid_register_mandatory_only, firstName=Bob, lastName=Miller, emailPrefix=ocreg, exactEmail=, password=SecurePass456!, newsletter=false, agreePrivacy=true, expectedResult=SUCCESS}</td>
+<td></td>
+<td>2</td>
+<td>com.opencart.tests.RegistrationTest@344f4dea</td></tr>
+<tr>
+<td title='com.opencart.tests.RegistrationTest.verifyRegistrationScenarios()'><b>verifyRegistrationScenarios</b><br>Test class: com.opencart.tests.RegistrationTest<br>Parameters: {scenario=duplicate_email, firstName=Alice, lastName=Walker, emailPrefix=, exactEmail=pwtest_1797391640970@example.com, password=SecurePass123!, newsletter=false, agreePrivacy=true, expectedResult=ERROR_DUPLICATE}</td>
+<td></td>
+<td>1</td>
+<td>com.opencart.tests.RegistrationTest@344f4dea</td></tr>
+<tr>
+<td title='com.opencart.tests.ContactUsTest.verifyContactUsScenarios()'><b>verifyContactUsScenarios</b><br>Test class: com.opencart.tests.ContactUsTest<br>Parameters: {scenario=invalid_email_short_enquiry, name=Al, email=invalid@, enquiry=Too short, isValid=false}</td>
+<td></td>
+<td>1</td>
+<td>com.opencart.tests.ContactUsTest@6c0d9d86</td></tr>
+<tr>
+<td title='com.opencart.tests.NavigationTest.verifyAllFooterInformationAndExtrasPages()'><b>verifyAllFooterInformationAndExtrasPages</b><br>Test class: com.opencart.tests.NavigationTest<br>Parameters: {linkText=Gift Certificates, expectedRoute=route=checkout/voucher, expectedTitle=Purchase a Gift Certificate, headingTag=h1}</td>
+<td></td>
+<td>0</td>
+<td>com.opencart.tests.NavigationTest@4ce1d6d0</td></tr>
+<tr>
+<td title='com.opencart.tests.SearchTest.verifySearchScenarios()'><b>verifySearchScenarios</b><br>Test class: com.opencart.tests.SearchTest<br>Parameters: {scenario=exact_macbook, keyword=MacBook, expectedMatch=true, minResultCount=3, expectedMessage=}</td>
+<td></td>
+<td>0</td>
+<td>com.opencart.tests.SearchTest@5e4bd84a</td></tr>
+<tr>
+<td title='com.opencart.tests.ProductDetailsTest.verifyMissingRequiredOptionError()'><b>verifyMissingRequiredOptionError</b><br>Test class: com.opencart.tests.ProductDetailsTest</td>
+<td></td>
+<td>1</td>
+<td>com.opencart.tests.ProductDetailsTest@2a62b5bc</td></tr>
+<tr>
+<td title='com.opencart.tests.HomePageTest.verifyFeaturedProductsDisplayed()'><b>verifyFeaturedProductsDisplayed</b><br>Test class: com.opencart.tests.HomePageTest</td>
+<td></td>
+<td>0</td>
+<td>com.opencart.tests.HomePageTest@1b955cac</td></tr>
+<tr>
+<td title='com.opencart.tests.EndToEndTest.verifyE2ECategoryCompareAddToCart()'><b>verifyE2ECategoryCompareAddToCart</b><br>Test class: com.opencart.tests.EndToEndTest</td>
+<td></td>
+<td>10</td>
+<td>com.opencart.tests.EndToEndTest@24111ef1</td></tr>
+<tr>
+<td title='com.opencart.tests.ProductDetailsTest.verifyRelatedProductsDisplayed()'><b>verifyRelatedProductsDisplayed</b><br>Test class: com.opencart.tests.ProductDetailsTest</td>
+<td></td>
+<td>1</td>
+<td>com.opencart.tests.ProductDetailsTest@2a62b5bc</td></tr>
+<tr>
+<td title='com.opencart.tests.CheckoutTest.verifyCheckoutPaymentTermsAvailability()'><b>verifyCheckoutPaymentTermsAvailability</b><br>Test class: com.opencart.tests.CheckoutTest</td>
+<td></td>
+<td>3</td>
+<td>com.opencart.tests.CheckoutTest@535779e4</td></tr>
+<tr>
+<td title='com.opencart.tests.ForgotPasswordTest.verifyInvalidForgotPasswordInputs()'><b>verifyInvalidForgotPasswordInputs</b><br>Test class: com.opencart.tests.ForgotPasswordTest<br>Parameters: {scenario=invalid_email_format, email=invalid@, expectedError=Warning: The E-Mail Address was not found in our records!}</td>
+<td></td>
+<td>1</td>
+<td>com.opencart.tests.ForgotPasswordTest@1b7c473a</td></tr>
+<tr>
+<td title='com.opencart.tests.ForgotPasswordTest.verifyValidRegisteredEmailReset()'><b>verifyValidRegisteredEmailReset</b><br>Test class: com.opencart.tests.ForgotPasswordTest</td>
+<td></td>
+<td>3</td>
+<td>com.opencart.tests.ForgotPasswordTest@1b7c473a</td></tr>
+<tr>
+<td title='com.opencart.tests.ProductDetailsTest.verifyConfigurableProductOptionsAndValidation()'><b>verifyConfigurableProductOptionsAndValidation</b><br>Test class: com.opencart.tests.ProductDetailsTest</td>
+<td></td>
+<td>1</td>
+<td>com.opencart.tests.ProductDetailsTest@2a62b5bc</td></tr>
+<tr>
+<td title='com.opencart.tests.HomePageTest.verifyHomePageLoadsWithTitleLogoAndHeader()'><b>verifyHomePageLoadsWithTitleLogoAndHeader</b><br>Test class: com.opencart.tests.HomePageTest</td>
+<td></td>
+<td>0</td>
+<td>com.opencart.tests.HomePageTest@1b955cac</td></tr>
+<tr>
+<td title='com.opencart.tests.CategoryTest.verifyCategorySortingOptions()'><b>verifyCategorySortingOptions</b><br>Test class: com.opencart.tests.CategoryTest</td>
+<td></td>
+<td>3</td>
+<td>com.opencart.tests.CategoryTest@648c94da</td></tr>
+<tr>
+<td title='com.opencart.tests.RegistrationTest.verifyRegistrationScenarios()'><b>verifyRegistrationScenarios</b><br>Test class: com.opencart.tests.RegistrationTest<br>Parameters: {scenario=valid_register_subscribed, firstName=Alice, lastName=Walker, emailPrefix=ocreg, exactEmail=, password=SecurePass123!, newsletter=true, agreePrivacy=true, expectedResult=SUCCESS}</td>
+<td></td>
+<td>2</td>
+<td>com.opencart.tests.RegistrationTest@344f4dea</td></tr>
+<tr>
+<td title='com.opencart.tests.CheckoutTest.verifyCheckoutFlowsWithCartMapParity()'><b>verifyCheckoutFlowsWithCartMapParity</b><br>Test class: com.opencart.tests.CheckoutTest<br>Parameters: {scenario=logged_in_checkout, checkoutType=LOGGED_IN, product1=iPhone, qty1=2, product2=, qty2=0, firstName=Emma, lastName=Watson, emailPrefix=userchk, company=QA Corp, address1=10 Downing Street, address2=, city=London, postcode=SW1A 2AA, countryId=222, zoneId=3553, comment=Logged-in checkout verification}</td>
+<td></td>
+<td>10</td>
+<td>com.opencart.tests.CheckoutTest@535779e4</td></tr>
+<tr>
+<td title='com.opencart.tests.ContactUsTest.verifyContactUsScenarios()'><b>verifyContactUsScenarios</b><br>Test class: com.opencart.tests.ContactUsTest<br>Parameters: {scenario=empty_fields, name=, email=, enquiry=, isValid=false}</td>
+<td></td>
+<td>1</td>
+<td>com.opencart.tests.ContactUsTest@6c0d9d86</td></tr>
+<tr>
+<td title='com.opencart.tests.HomePageTest.verifyCurrencySwitchingUpdatesPrices()'><b>verifyCurrencySwitchingUpdatesPrices</b><br>Test class: com.opencart.tests.HomePageTest</td>
+<td></td>
+<td>2</td>
+<td>com.opencart.tests.HomePageTest@1b955cac</td></tr>
+<tr>
+<td title='com.opencart.tests.CategoryTest.verifyCategoryNavigationScenarios()'><b>verifyCategoryNavigationScenarios</b><br>Test class: com.opencart.tests.CategoryTest<br>Parameters: {scenario=desktops_pc_empty, parentCategory=Desktops, subCategory=PC, expectedHeading=PC, hasProducts=false, expectedEmptyMessage=There are no products to list in this category.}</td>
+<td></td>
+<td>0</td>
+<td>com.opencart.tests.CategoryTest@648c94da</td></tr>
+<tr>
+<td title='com.opencart.tests.CheckoutTest.verifyAddressAndPostcodeValidation()'><b>verifyAddressAndPostcodeValidation</b><br>Test class: com.opencart.tests.CheckoutTest</td>
+<td></td>
+<td>6</td>
+<td>com.opencart.tests.CheckoutTest@535779e4</td></tr>
+<tr>
+<td title='com.opencart.tests.HomePageTest.verifyHeaderFooterNavigationAndReturnHome()'><b>verifyHeaderFooterNavigationAndReturnHome</b><br>Test class: com.opencart.tests.HomePageTest</td>
+<td></td>
+<td>1</td>
+<td>com.opencart.tests.HomePageTest@1b955cac</td></tr>
+<tr>
+<td title='com.opencart.tests.ProductDetailsTest.verifyProductMetadataAndTabs()'><b>verifyProductMetadataAndTabs</b><br>Test class: com.opencart.tests.ProductDetailsTest<br>Parameters: {scenario=macbook_cart_flow, productName=MacBook, initialQty=2, updatedQty=3, expectedBrand=Apple, expectedCode=Product 16, expectedAvailability=In Stock, expectedPrice=$602.00}</td>
+<td></td>
+<td>2</td>
+<td>com.opencart.tests.ProductDetailsTest@2a62b5bc</td></tr>
+<tr>
+<td title='com.opencart.tests.NavigationTest.verifyAllFooterInformationAndExtrasPages()'><b>verifyAllFooterInformationAndExtrasPages</b><br>Test class: com.opencart.tests.NavigationTest<br>Parameters: {linkText=Terms & Conditions, expectedRoute=route=information/information, expectedTitle=Terms & Conditions, headingTag=h1}</td>
+<td></td>
+<td>0</td>
+<td>com.opencart.tests.NavigationTest@4ce1d6d0</td></tr>
+<tr>
+<td title='com.opencart.tests.SearchTest.verifySearchSortingAndLimit()'><b>verifySearchSortingAndLimit</b><br>Test class: com.opencart.tests.SearchTest</td>
+<td></td>
+<td>2</td>
+<td>com.opencart.tests.SearchTest@5e4bd84a</td></tr>
+<tr>
+<td title='com.opencart.tests.RegistrationTest.verifyWhitespaceInRegistrationFields()'><b>verifyWhitespaceInRegistrationFields</b><br>Test class: com.opencart.tests.RegistrationTest</td>
+<td></td>
+<td>1</td>
+<td>com.opencart.tests.RegistrationTest@344f4dea</td></tr>
+<tr>
+<td title='com.opencart.tests.SearchTest.verifySearchScenarios()'><b>verifySearchScenarios</b><br>Test class: com.opencart.tests.SearchTest<br>Parameters: {scenario=partial_mac, keyword=Mac, expectedMatch=true, minResultCount=4, expectedMessage=}</td>
+<td></td>
+<td>1</td>
+<td>com.opencart.tests.SearchTest@5e4bd84a</td></tr>
+<tr>
+<td title='com.opencart.tests.SearchTest.verifySearchScenarios()'><b>verifySearchScenarios</b><br>Test class: com.opencart.tests.SearchTest<br>Parameters: {scenario=nonexistent_product, keyword=xyznonexistent123, expectedMatch=false, minResultCount=0, expectedMessage=There is no product that matches the search criteria.}</td>
+<td></td>
+<td>0</td>
+<td>com.opencart.tests.SearchTest@5e4bd84a</td></tr>
+<tr>
+<td title='com.opencart.tests.ContactUsTest.verifyContactUsScenarios()'><b>verifyContactUsScenarios</b><br>Test class: com.opencart.tests.ContactUsTest<br>Parameters: {scenario=valid_enquiry, name=Sarah Connor, email=sarah.connor@example.com, enquiry=Automated test enquiry verifying the OpenCart contact form., isValid=true}</td>
+<td></td>
+<td>1</td>
+<td>com.opencart.tests.ContactUsTest@6c0d9d86</td></tr>
+</table><p>
+</body>
+</html>

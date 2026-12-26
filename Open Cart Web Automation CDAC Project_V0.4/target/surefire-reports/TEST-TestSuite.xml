@@ -1,0 +1,1631 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report.xsd" version="3.0.2" name="TestSuite" time="329.033" tests="109" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="22"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="java.class.path" value="c:\CCST Project\Open Cart Web Automation CDAC Project_V0.3\target\test-classes;c:\CCST Project\Open Cart Web Automation CDAC Project_V0.3\target\classes;C:\Users\Zerief\.m2\repository\com\microsoft\playwright\playwright\1.65.2\playwright-1.65.2.jar;C:\Users\Zerief\.m2\repository\com\google\code\gson\gson\2.15.0\gson-2.15.0.jar;C:\Users\Zerief\.m2\repository\com\google\errorprone\error_prone_annotations\2.50.0\error_prone_annotations-2.50.0.jar;C:\Users\Zerief\.m2\repository\org\jspecify\jspecify\1.0.1\jspecify-1.0.1.jar;C:\Users\Zerief\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\Zerief\.m2\repository\com\microsoft\playwright\driver\1.65.2\driver-1.65.2.jar;C:\Users\Zerief\.m2\repository\com\microsoft\playwright\driver-bundle\1.65.2\driver-bundle-1.65.2.jar;C:\Users\Zerief\.m2\repository\org\testng\testng\7.10.2\testng-7.10.2.jar;C:\Users\Zerief\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\Zerief\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\Zerief\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\Zerief\.m2\repository\org\apache\logging\log4j\log4j-api\2.25.2\log4j-api-2.25.2.jar;C:\Users\Zerief\.m2\repository\org\apache\logging\log4j\log4j-core\2.25.2\log4j-core-2.25.2.jar;C:\Users\Zerief\.m2\repository\com\aventstack\extentreports\5.1.2\extentreports-5.1.2.jar;C:\Users\Zerief\.m2\repository\io\reactivex\rxjava3\rxjava\3.1.6\rxjava-3.1.6.jar;C:\Users\Zerief\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar;C:\Users\Zerief\.m2\repository\org\freemarker\freemarker\2.3.32\freemarker-2.3.32.jar;C:\Users\Zerief\.m2\repository\org\projectlombok\lombok\1.18.26\lombok-1.18.26.jar;C:\Users\Zerief\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.18.2\jackson-databind-2.18.2.jar;C:\Users\Zerief\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.18.2\jackson-annotations-2.18.2.jar;C:\Users\Zerief\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.18.2\jackson-core-2.18.2.jar;C:\Users\Zerief\.m2\repository\org\apache\poi\poi-ooxml\5.5.1\poi-ooxml-5.5.1.jar;C:\Users\Zerief\.m2\repository\org\apache\poi\poi\5.5.1\poi-5.5.1.jar;C:\Users\Zerief\.m2\repository\commons-codec\commons-codec\1.20.0\commons-codec-1.20.0.jar;C:\Users\Zerief\.m2\repository\org\apache\commons\commons-math3\3.6.1\commons-math3-3.6.1.jar;C:\Users\Zerief\.m2\repository\com\zaxxer\SparseBitSet\1.3\SparseBitSet-1.3.jar;C:\Users\Zerief\.m2\repository\org\apache\poi\poi-ooxml-lite\5.5.1\poi-ooxml-lite-5.5.1.jar;C:\Users\Zerief\.m2\repository\org\apache\xmlbeans\xmlbeans\5.3.0\xmlbeans-5.3.0.jar;C:\Users\Zerief\.m2\repository\org\apache\commons\commons-compress\1.28.0\commons-compress-1.28.0.jar;C:\Users\Zerief\.m2\repository\org\apache\commons\commons-lang3\3.18.0\commons-lang3-3.18.0.jar;C:\Users\Zerief\.m2\repository\commons-io\commons-io\2.21.0\commons-io-2.21.0.jar;C:\Users\Zerief\.m2\repository\com\github\virtuald\curvesapi\1.08\curvesapi-1.08.jar;C:\Users\Zerief\.m2\repository\org\apache\commons\commons-collections4\4.5.0\commons-collections4-4.5.0.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Asia/Calcutta"/>
+    <property name="suiteXmlFile" value="RunInParallenWithSharedValidUsers.xml"/>
+    <property name="os.name" value="Windows 10"/>
+    <property name="java.vm.specification.version" value="22"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="IN"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-22\bin"/>
+    <property name="sun.java.command" value="C:\Users\Zerief\AppData\Local\Temp\surefire16726790226107935511\surefirebooter-20261226155538584_3.jar C:\Users\Zerief\AppData\Local\Temp\surefire16726790226107935511 2026-12-26T15-55-38_357-jvmRun1 surefire-20261226155538584_1tmp surefire_0-20261226155538584_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="c:\CCST Project\Open Cart Web Automation CDAC Project_V0.3\target\test-classes;c:\CCST Project\Open Cart Web Automation CDAC Project_V0.3\target\classes;C:\Users\Zerief\.m2\repository\com\microsoft\playwright\playwright\1.65.2\playwright-1.65.2.jar;C:\Users\Zerief\.m2\repository\com\google\code\gson\gson\2.15.0\gson-2.15.0.jar;C:\Users\Zerief\.m2\repository\com\google\errorprone\error_prone_annotations\2.50.0\error_prone_annotations-2.50.0.jar;C:\Users\Zerief\.m2\repository\org\jspecify\jspecify\1.0.1\jspecify-1.0.1.jar;C:\Users\Zerief\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\Zerief\.m2\repository\com\microsoft\playwright\driver\1.65.2\driver-1.65.2.jar;C:\Users\Zerief\.m2\repository\com\microsoft\playwright\driver-bundle\1.65.2\driver-bundle-1.65.2.jar;C:\Users\Zerief\.m2\repository\org\testng\testng\7.10.2\testng-7.10.2.jar;C:\Users\Zerief\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar;C:\Users\Zerief\.m2\repository\com\beust\jcommander\1.82\jcommander-1.82.jar;C:\Users\Zerief\.m2\repository\org\webjars\jquery\3.7.1\jquery-3.7.1.jar;C:\Users\Zerief\.m2\repository\org\apache\logging\log4j\log4j-api\2.25.2\log4j-api-2.25.2.jar;C:\Users\Zerief\.m2\repository\org\apache\logging\log4j\log4j-core\2.25.2\log4j-core-2.25.2.jar;C:\Users\Zerief\.m2\repository\com\aventstack\extentreports\5.1.2\extentreports-5.1.2.jar;C:\Users\Zerief\.m2\repository\io\reactivex\rxjava3\rxjava\3.1.6\rxjava-3.1.6.jar;C:\Users\Zerief\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar;C:\Users\Zerief\.m2\repository\org\freemarker\freemarker\2.3.32\freemarker-2.3.32.jar;C:\Users\Zerief\.m2\repository\org\projectlombok\lombok\1.18.26\lombok-1.18.26.jar;C:\Users\Zerief\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.18.2\jackson-databind-2.18.2.jar;C:\Users\Zerief\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.18.2\jackson-annotations-2.18.2.jar;C:\Users\Zerief\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.18.2\jackson-core-2.18.2.jar;C:\Users\Zerief\.m2\repository\org\apache\poi\poi-ooxml\5.5.1\poi-ooxml-5.5.1.jar;C:\Users\Zerief\.m2\repository\org\apache\poi\poi\5.5.1\poi-5.5.1.jar;C:\Users\Zerief\.m2\repository\commons-codec\commons-codec\1.20.0\commons-codec-1.20.0.jar;C:\Users\Zerief\.m2\repository\org\apache\commons\commons-math3\3.6.1\commons-math3-3.6.1.jar;C:\Users\Zerief\.m2\repository\com\zaxxer\SparseBitSet\1.3\SparseBitSet-1.3.jar;C:\Users\Zerief\.m2\repository\org\apache\poi\poi-ooxml-lite\5.5.1\poi-ooxml-lite-5.5.1.jar;C:\Users\Zerief\.m2\repository\org\apache\xmlbeans\xmlbeans\5.3.0\xmlbeans-5.3.0.jar;C:\Users\Zerief\.m2\repository\org\apache\commons\commons-compress\1.28.0\commons-compress-1.28.0.jar;C:\Users\Zerief\.m2\repository\org\apache\commons\commons-lang3\3.18.0\commons-lang3-3.18.0.jar;C:\Users\Zerief\.m2\repository\commons-io\commons-io\2.21.0\commons-io-2.21.0.jar;C:\Users\Zerief\.m2\repository\com\github\virtuald\curvesapi\1.08\curvesapi-1.08.jar;C:\Users\Zerief\.m2\repository\org\apache\commons\commons-collections4\4.5.0\commons-collections4-4.5.0.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="C:\Users\Zerief"/>
+    <property name="user.language" value="en"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2024-07-16"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-22"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="c:\CCST Project\Open Cart Web Automation CDAC Project_V0.3"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\Zerief\AppData\Local\Temp\surefire16726790226107935511\surefirebooter-20261226155538584_3.jar"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="java.runtime.version" value="22.0.2+9-70"/>
+    <property name="user.name" value="Zerief"/>
+    <property name="stdout.encoding" value="Cp1252"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\Zerief\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\Zerief\AppData\Local\Temp\"/>
+    <property name="java.version" value="22.0.2"/>
+    <property name="user.dir" value="c:\CCST Project\Open Cart Web Automation CDAC Project_V0.3"/>
+    <property name="execution.log.dir" value="reports/Execution_20261226_155539"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-22\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Users\Zerief\AppData\Roaming\Antigravity\bin;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Intel\iCLS Client\;C:\Program Files\Intel\iCLS Client\;C:\Windows\system32;C:\Windows;C:\Windows\System32\Wbem;C:\Windows\System32\WindowsPowerShell\v1.0\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files (x86)\Intel\Intel(R) Management Engine Components\DAL;C:\Program Files\Intel\Intel(R) Management Engine Components\DAL;C:\Program Files (x86)\Intel\Intel(R) Management Engine Components\IPT;C:\Program Files\Intel\Intel(R) Management Engine Components\IPT;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\Program Files\Intel\WiFi\bin\;C:\Program Files\Common Files\Intel\WirelessCommon\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\NVIDIA Corporation\NVIDIA app\NvDLISR;C:\Users\Zerief\AppData\Local\Programs\Python\Python313\;C:\Program Files\nodejs\;C:\Program Files\Git\cmd;C:\Program Files\WSL\;C:\Users\Zerief\AppData\Local\Programs\Python\Python314\;C:\Users\Zerief\AppData\Local\Programs\Python\Python314\Scripts\;C:\Users\Zerief\AppData\Local\Programs\Python\Launcher\;C:\Users\Zerief\AppData\Local\Microsoft\WindowsApps;D:\Python Tutorial\Microsoft VS Code\bin;C:\Users\Zerief\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\Zerief\AppData\Roaming\npm;;C:\Users\Zerief\AppData\Local\Programs\Microsoft VS Code\bin\copilot-shim;C:\Users\Zerief\AppData\Local\Programs\DockerDesktop\resources\bin;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="stderr.encoding" value="Cp1252"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="java.vm.version" value="22.0.2+9-70"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="java.class.version" value="66.0"/>
+  </properties>
+  <testcase name="verifyInvalidForgotPasswordInputs[{scenario=unregistered_email, email=nonexistent_99999@example.com, expectedError=Warning: The E-Mail Address was not found in our records!}](1)" classname="com.opencart.tests.ForgotPasswordTest" time="1.025">
+    <system-out><![CDATA[2026-12-26 15:55:40 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:55:40 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:55:41 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:55:47 INFO  [TestNG-test-ParallelTests-3] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:55:47 INFO  [TestNG-test-ParallelTests-3] Log - Opening My Account dropdown
+2026-12-26 15:55:47 INFO  [TestNG-test-ParallelTests-3] Log - Selecting My Account option: Login
+2026-12-26 15:55:47 INFO  [TestNG-test-ParallelTests-3] Log - Clicking Forgotten Password link
+2026-12-26 15:55:47 INFO  [TestNG-test-ParallelTests-3] Log - Submitting email on Forgotten Password page: nonexistent_99999@example.com
+]]></system-out>
+    <system-err><![CDATA[SLF4J: Failed to load class "org.slf4j.impl.StaticLoggerBinder".
+SLF4J: Defaulting to no-operation (NOP) logger implementation
+SLF4J: See http://www.slf4j.org/codes.html#StaticLoggerBinder for further details.
+]]></system-err>
+  </testcase>
+  <testcase name="verifyInvalidForgotPasswordInputs[{scenario=invalid_email_format, email=invalid@, expectedError=Warning: The E-Mail Address was not found in our records!}](2)" classname="com.opencart.tests.ForgotPasswordTest" time="1.381">
+    <system-out><![CDATA[2026-12-26 15:55:50 INFO  [TestNG-test-ParallelTests-2] BaseTest - Closing browser
+2026-12-26 15:55:50 INFO  [TestNG-test-ParallelTests-3] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:55:50 INFO  [TestNG-test-ParallelTests-3] Log - Opening My Account dropdown
+2026-12-26 15:55:51 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:55:51 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:55:51 INFO  [TestNG-test-ParallelTests-3] Log - Selecting My Account option: Login
+2026-12-26 15:55:51 INFO  [TestNG-test-ParallelTests-3] Log - Clicking Forgotten Password link
+2026-12-26 15:55:52 INFO  [TestNG-test-ParallelTests-3] Log - Submitting email on Forgotten Password page: invalid@
+]]></system-out>
+  </testcase>
+  <testcase name="verifyInvalidForgotPasswordInputs[{scenario=empty_email, email=, expectedError=Warning: The E-Mail Address was not found in our records!}](3)" classname="com.opencart.tests.ForgotPasswordTest" time="1.651">
+    <system-out><![CDATA[2026-12-26 15:55:55 INFO  [TestNG-test-ParallelTests-2] BaseTest - Closing browser
+2026-12-26 15:55:56 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:55:56 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:55:56 INFO  [TestNG-test-ParallelTests-3] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:55:56 INFO  [TestNG-test-ParallelTests-3] Log - Opening My Account dropdown
+2026-12-26 15:55:56 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:55:56 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:55:56 INFO  [TestNG-test-ParallelTests-3] Log - Selecting My Account option: Login
+2026-12-26 15:55:57 INFO  [TestNG-test-ParallelTests-3] Log - Clicking Forgotten Password link
+2026-12-26 15:55:57 INFO  [TestNG-test-ParallelTests-3] Log - Submitting email on Forgotten Password page: 
+]]></system-out>
+  </testcase>
+  <testcase name="verifyNavigationAndBackButton" classname="com.opencart.tests.ForgotPasswordTest" time="1.562">
+    <system-out><![CDATA[2026-12-26 15:56:02 INFO  [TestNG-test-ParallelTests-1] BaseTest - Closing browser
+2026-12-26 15:56:03 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:56:03 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:56:03 INFO  [TestNG-test-ParallelTests-3] Log - Clicking Back on Forgotten Password page
+]]></system-out>
+  </testcase>
+  <testcase name="verifyValidRegisteredEmailReset" classname="com.opencart.tests.ForgotPasswordTest" time="0.988">
+    <system-out><![CDATA[2026-12-26 15:56:07 INFO  [TestNG-test-ParallelTests-2] BaseTest - Closing browser
+2026-12-26 15:56:07 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:56:07 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:56:07 INFO  [TestNG-test-ParallelTests-3] Log - Selecting My Account option: Register
+2026-12-26 15:56:08 INFO  [TestNG-test-ParallelTests-3] Log - Entering First Name: Pwd
+2026-12-26 15:56:08 INFO  [TestNG-test-ParallelTests-3] Log - Entering Last Name: Reset
+2026-12-26 15:56:08 INFO  [TestNG-test-ParallelTests-3] Log - Entering E-Mail: pwdreset_bd3822ab@example.com
+2026-12-26 15:56:08 INFO  [TestNG-test-ParallelTests-3] Log - Entering Password
+2026-12-26 15:56:08 INFO  [TestNG-test-ParallelTests-3] Log - Setting Newsletter subscription to: false
+2026-12-26 15:56:08 INFO  [TestNG-test-ParallelTests-3] Log - Setting Privacy Policy agreement to: true
+2026-12-26 15:56:08 INFO  [TestNG-test-ParallelTests-3] Log - Submitting registration form
+2026-12-26 15:56:09 INFO  [TestNG-test-ParallelTests-3] Log - Opening My Account dropdown
+2026-12-26 15:56:09 INFO  [TestNG-test-ParallelTests-3] Log - Selecting My Account option: Logout
+2026-12-26 15:56:10 INFO  [TestNG-test-ParallelTests-3] Log - Opening My Account dropdown
+2026-12-26 15:56:10 INFO  [TestNG-test-ParallelTests-1] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:56:10 INFO  [TestNG-test-ParallelTests-3] Log - Selecting My Account option: Login
+2026-12-26 15:56:10 INFO  [TestNG-test-ParallelTests-1] Log - Clicking hero carousel indicator index: 1
+2026-12-26 15:56:10 INFO  [TestNG-test-ParallelTests-3] Log - Clicking Forgotten Password link
+2026-12-26 15:56:10 INFO  [TestNG-test-ParallelTests-3] Log - Submitting email on Forgotten Password page: pwdreset_bd3822ab@example.com
+]]></system-out>
+  </testcase>
+  <testcase name="verifyCategoryMenuAndSubcategories" classname="com.opencart.tests.HomePageTest" time="0.646">
+    <system-out><![CDATA[2026-12-26 15:55:48 INFO  [TestNG-test-ParallelTests-3] BaseTest - Closing browser
+2026-12-26 15:55:48 INFO  [TestNG-test-ParallelTests-2] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:55:48 INFO  [TestNG-test-ParallelTests-2] Log - Opening My Account dropdown
+2026-12-26 15:55:48 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:55:48 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:55:48 INFO  [TestNG-test-ParallelTests-1] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:55:48 INFO  [TestNG-test-ParallelTests-2] Log - Selecting My Account option: Register
+2026-12-26 15:55:49 INFO  [TestNG-test-ParallelTests-2] Log - Entering First Name: 
+2026-12-26 15:55:49 INFO  [TestNG-test-ParallelTests-2] Log - Entering Last Name: Doe
+2026-12-26 15:55:49 INFO  [TestNG-test-ParallelTests-2] Log - Entering E-Mail: indreg_ea33bc0c@example.com
+2026-12-26 15:55:49 INFO  [TestNG-test-ParallelTests-2] Log - Entering Password
+]]></system-out>
+  </testcase>
+  <testcase name="verifyCurrencySwitchingUpdatesPrices" classname="com.opencart.tests.HomePageTest" time="1.475">
+    <system-out><![CDATA[2026-12-26 15:55:52 INFO  [TestNG-test-ParallelTests-3] BaseTest - Closing browser
+2026-12-26 15:55:52 INFO  [TestNG-test-ParallelTests-1] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:55:52 INFO  [TestNG-test-ParallelTests-1] Log - Switching currency to: EUR
+2026-12-26 15:55:52 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:55:52 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:55:54 INFO  [TestNG-test-ParallelTests-2] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:55:54 INFO  [TestNG-test-ParallelTests-2] Log - Opening My Account dropdown
+2026-12-26 15:55:54 INFO  [TestNG-test-ParallelTests-1] Log - Switching currency to: GBP
+2026-12-26 15:55:54 INFO  [TestNG-test-ParallelTests-2] Log - Selecting My Account option: Register
+2026-12-26 15:55:54 INFO  [TestNG-test-ParallelTests-1] Log - Switching currency to: USD
+2026-12-26 15:55:54 INFO  [TestNG-test-ParallelTests-2] Log - Entering First Name: Jane
+2026-12-26 15:55:55 INFO  [TestNG-test-ParallelTests-2] Log - Entering Last Name: Doe
+2026-12-26 15:55:55 INFO  [TestNG-test-ParallelTests-2] Log - Entering E-Mail: invalid@
+2026-12-26 15:55:55 INFO  [TestNG-test-ParallelTests-2] Log - Entering Password
+2026-12-26 15:55:55 INFO  [TestNG-test-ParallelTests-2] Log - Setting Newsletter subscription to: false
+2026-12-26 15:55:55 INFO  [TestNG-test-ParallelTests-2] Log - Setting Privacy Policy agreement to: true
+2026-12-26 15:55:55 INFO  [TestNG-test-ParallelTests-2] Log - Submitting registration form
+]]></system-out>
+  </testcase>
+  <testcase name="verifyFeaturedProductsDisplayed" classname="com.opencart.tests.HomePageTest" time="0.161">
+    <system-out><![CDATA[2026-12-26 15:55:58 INFO  [TestNG-test-ParallelTests-3] BaseTest - Closing browser
+2026-12-26 15:55:58 INFO  [TestNG-test-ParallelTests-1] BaseTest - Browser initialized successfully: chrome
+]]></system-out>
+  </testcase>
+  <testcase name="verifyHeaderFooterNavigationAndReturnHome" classname="com.opencart.tests.HomePageTest" time="0.669">
+    <system-out><![CDATA[2026-12-26 15:56:00 INFO  [TestNG-test-ParallelTests-2] BaseTest - Closing browser
+2026-12-26 15:56:01 INFO  [TestNG-test-ParallelTests-1] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:56:01 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:56:01 INFO  [TestNG-test-ParallelTests-1] Log - Opening My Account dropdown
+2026-12-26 15:56:02 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:56:02 INFO  [TestNG-test-ParallelTests-3] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:56:02 INFO  [TestNG-test-ParallelTests-3] Log - Opening My Account dropdown
+2026-12-26 15:56:02 INFO  [TestNG-test-ParallelTests-1] Log - Selecting My Account option: Login
+2026-12-26 15:56:02 INFO  [TestNG-test-ParallelTests-1] Log - Clicking store logo to navigate to Home page
+2026-12-26 15:56:02 INFO  [TestNG-test-ParallelTests-3] Log - Selecting My Account option: Login
+2026-12-26 15:56:02 INFO  [TestNG-test-ParallelTests-3] Log - Clicking Forgotten Password link
+]]></system-out>
+  </testcase>
+  <testcase name="verifyHomePageLoadsWithTitleLogoAndHeader" classname="com.opencart.tests.HomePageTest" time="0.126">
+    <system-out><![CDATA[2026-12-26 15:56:03 INFO  [TestNG-test-ParallelTests-3] BaseTest - Closing browser
+2026-12-26 15:56:04 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:56:04 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:56:04 INFO  [TestNG-test-ParallelTests-2] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:56:04 INFO  [TestNG-test-ParallelTests-2] Log - Opening My Account dropdown
+2026-12-26 15:56:05 INFO  [TestNG-test-ParallelTests-2] Log - Selecting My Account option: Register
+2026-12-26 15:56:05 INFO  [TestNG-test-ParallelTests-2] Log - Entering First Name: Alice
+2026-12-26 15:56:05 INFO  [TestNG-test-ParallelTests-2] Log - Entering Last Name: Walker
+2026-12-26 15:56:05 INFO  [TestNG-test-ParallelTests-2] Log - Entering E-Mail: ocreg_cc37f725@example.com
+2026-12-26 15:56:05 INFO  [TestNG-test-ParallelTests-2] Log - Entering Password
+2026-12-26 15:56:05 INFO  [TestNG-test-ParallelTests-2] Log - Setting Newsletter subscription to: true
+2026-12-26 15:56:05 INFO  [TestNG-test-ParallelTests-2] Log - Setting Privacy Policy agreement to: true
+2026-12-26 15:56:05 INFO  [TestNG-test-ParallelTests-1] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:56:05 INFO  [TestNG-test-ParallelTests-2] Log - Submitting registration form
+]]></system-out>
+  </testcase>
+  <testcase name="verifyPromotionalBannersAndCarousels" classname="com.opencart.tests.HomePageTest" time="0.067">
+    <system-out><![CDATA[2026-12-26 15:56:11 INFO  [TestNG-test-ParallelTests-3] BaseTest - Closing browser
+2026-12-26 15:56:11 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:56:11 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:56:11 INFO  [TestNG-test-ParallelTests-2] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:56:11 INFO  [TestNG-test-ParallelTests-2] Log - Opening My Account dropdown
+2026-12-26 15:56:11 INFO  [TestNG-test-ParallelTests-1] Log - Clicking next arrow on manufacturer carousel
+]]></system-out>
+  </testcase>
+  <testcase name="verifyIndividualMandatoryFieldValidation" classname="com.opencart.tests.RegistrationTest" time="1.903">
+    <system-out><![CDATA[2026-12-26 15:55:49 INFO  [TestNG-test-ParallelTests-1] BaseTest - Closing browser
+2026-12-26 15:55:49 INFO  [TestNG-test-ParallelTests-2] Log - Setting Newsletter subscription to: false
+2026-12-26 15:55:49 INFO  [TestNG-test-ParallelTests-2] Log - Setting Privacy Policy agreement to: true
+2026-12-26 15:55:49 INFO  [TestNG-test-ParallelTests-2] Log - Submitting registration form
+2026-12-26 15:55:49 INFO  [TestNG-test-ParallelTests-2] Log - Entering First Name: Jane
+2026-12-26 15:55:49 INFO  [TestNG-test-ParallelTests-2] Log - Entering Last Name: 
+2026-12-26 15:55:49 INFO  [TestNG-test-ParallelTests-2] Log - Entering E-Mail: indreg_ea33bc0c@example.com
+2026-12-26 15:55:49 INFO  [TestNG-test-ParallelTests-2] Log - Entering Password
+2026-12-26 15:55:49 INFO  [TestNG-test-ParallelTests-2] Log - Setting Newsletter subscription to: false
+2026-12-26 15:55:49 INFO  [TestNG-test-ParallelTests-2] Log - Setting Privacy Policy agreement to: true
+2026-12-26 15:55:50 INFO  [TestNG-test-ParallelTests-2] Log - Submitting registration form
+2026-12-26 15:55:50 INFO  [TestNG-test-ParallelTests-2] Log - Entering First Name: Jane
+2026-12-26 15:55:50 INFO  [TestNG-test-ParallelTests-2] Log - Entering Last Name: Doe
+2026-12-26 15:55:50 INFO  [TestNG-test-ParallelTests-2] Log - Entering E-Mail: indreg_ea33bc0c@example.com
+2026-12-26 15:55:50 INFO  [TestNG-test-ParallelTests-2] Log - Entering Password
+2026-12-26 15:55:50 INFO  [TestNG-test-ParallelTests-2] Log - Setting Newsletter subscription to: false
+2026-12-26 15:55:50 INFO  [TestNG-test-ParallelTests-2] Log - Setting Privacy Policy agreement to: true
+2026-12-26 15:55:50 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:55:50 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:55:50 INFO  [TestNG-test-ParallelTests-2] Log - Submitting registration form
+]]></system-out>
+  </testcase>
+  <testcase name="verifyInvalidEmailFormats" classname="com.opencart.tests.RegistrationTest" time="1.99">
+    <system-out><![CDATA[2026-12-26 15:55:55 INFO  [TestNG-test-ParallelTests-1] BaseTest - Closing browser
+2026-12-26 15:55:55 INFO  [TestNG-test-ParallelTests-2] Log - Entering First Name: Jane
+2026-12-26 15:55:55 INFO  [TestNG-test-ParallelTests-2] Log - Entering Last Name: Doe
+2026-12-26 15:55:55 INFO  [TestNG-test-ParallelTests-2] Log - Entering E-Mail: a@b
+2026-12-26 15:55:55 INFO  [TestNG-test-ParallelTests-2] Log - Entering Password
+2026-12-26 15:55:55 INFO  [TestNG-test-ParallelTests-2] Log - Setting Newsletter subscription to: false
+2026-12-26 15:55:55 INFO  [TestNG-test-ParallelTests-2] Log - Setting Privacy Policy agreement to: true
+2026-12-26 15:55:55 INFO  [TestNG-test-ParallelTests-2] Log - Submitting registration form
+]]></system-out>
+  </testcase>
+  <testcase name="verifyRegistrationBoundaryLengths" classname="com.opencart.tests.RegistrationTest" time="1.09">
+    <system-out><![CDATA[2026-12-26 15:55:58 INFO  [TestNG-test-ParallelTests-1] BaseTest - Closing browser
+2026-12-26 15:55:59 INFO  [TestNG-test-ParallelTests-2] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:55:59 INFO  [TestNG-test-ParallelTests-2] Log - Opening My Account dropdown
+2026-12-26 15:55:59 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:55:59 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:55:59 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:55:59 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:55:59 INFO  [TestNG-test-ParallelTests-2] Log - Selecting My Account option: Register
+2026-12-26 15:55:59 INFO  [TestNG-test-ParallelTests-2] Log - Entering First Name: kBSxcTYajnSRDwgVycbePmMIwSheSyXHn
+2026-12-26 15:55:59 INFO  [TestNG-test-ParallelTests-2] Log - Entering Last Name: kBSxcTYajnSRDwgVycbePmMIwSheSyXHn
+2026-12-26 15:55:59 INFO  [TestNG-test-ParallelTests-2] Log - Entering E-Mail: bnd_90fb93cd@example.com
+2026-12-26 15:55:59 INFO  [TestNG-test-ParallelTests-2] Log - Entering Password
+2026-12-26 15:55:59 INFO  [TestNG-test-ParallelTests-2] Log - Setting Newsletter subscription to: false
+2026-12-26 15:55:59 INFO  [TestNG-test-ParallelTests-2] Log - Setting Privacy Policy agreement to: true
+2026-12-26 15:55:59 INFO  [TestNG-test-ParallelTests-2] Log - Submitting registration form
+]]></system-out>
+  </testcase>
+  <testcase name="verifyRegistrationScenarios[{scenario=valid_register_subscribed, firstName=Alice, lastName=Walker, emailPrefix=ocreg, exactEmail=, password=SecurePass123!, newsletter=true, agreePrivacy=true, expectedResult=SUCCESS}](1)" classname="com.opencart.tests.RegistrationTest" time="0.037">
+    <system-out><![CDATA[2026-12-26 15:56:06 INFO  [TestNG-test-ParallelTests-1] BaseTest - Closing browser
+2026-12-26 15:56:07 INFO  [TestNG-test-ParallelTests-2] Log - Clicking Continue on registration success page
+2026-12-26 15:56:07 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:56:07 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:56:07 INFO  [TestNG-test-ParallelTests-3] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:56:07 INFO  [TestNG-test-ParallelTests-3] Log - Opening My Account dropdown
+]]></system-out>
+  </testcase>
+  <testcase name="verifyRegistrationScenarios[{scenario=valid_register_mandatory_only, firstName=Bob, lastName=Miller, emailPrefix=ocreg, exactEmail=, password=SecurePass456!, newsletter=false, agreePrivacy=true, expectedResult=SUCCESS}](2)" classname="com.opencart.tests.RegistrationTest" time="2.967">
+    <system-out><![CDATA[2026-12-26 15:56:11 INFO  [TestNG-test-ParallelTests-1] BaseTest - Closing browser
+2026-12-26 15:56:11 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:56:11 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:56:11 INFO  [TestNG-test-ParallelTests-2] Log - Selecting My Account option: Register
+2026-12-26 15:56:12 INFO  [TestNG-test-ParallelTests-2] Log - Entering First Name: Bob
+2026-12-26 15:56:12 INFO  [TestNG-test-ParallelTests-2] Log - Entering Last Name: Miller
+2026-12-26 15:56:12 INFO  [TestNG-test-ParallelTests-2] Log - Entering E-Mail: ocreg_d6897245@example.com
+2026-12-26 15:56:12 INFO  [TestNG-test-ParallelTests-2] Log - Entering Password
+2026-12-26 15:56:12 INFO  [TestNG-test-ParallelTests-2] Log - Setting Newsletter subscription to: false
+2026-12-26 15:56:12 INFO  [TestNG-test-ParallelTests-2] Log - Setting Privacy Policy agreement to: true
+2026-12-26 15:56:12 INFO  [TestNG-test-ParallelTests-2] Log - Submitting registration form
+2026-12-26 15:56:14 INFO  [TestNG-test-ParallelTests-2] Log - Clicking Continue on registration success page
+]]></system-out>
+  </testcase>
+  <testcase name="verifyRegistrationScenarios[{scenario=duplicate_email, firstName=Alice, lastName=Walker, emailPrefix=, exactEmail=pwtest_1797391640970@example.com, password=SecurePass123!, newsletter=false, agreePrivacy=true, expectedResult=ERROR_DUPLICATE}](3)" classname="com.opencart.tests.RegistrationTest" time="1.426">
+    <system-out><![CDATA[2026-12-26 15:56:16 INFO  [TestNG-test-ParallelTests-1] BaseTest - Closing browser
+2026-12-26 15:56:17 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:56:17 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:56:17 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:56:17 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:56:17 INFO  [TestNG-test-ParallelTests-2] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:56:17 INFO  [TestNG-test-ParallelTests-2] Log - Opening My Account dropdown
+2026-12-26 15:56:17 INFO  [TestNG-test-ParallelTests-2] Log - Selecting My Account option: Register
+2026-12-26 15:56:18 INFO  [TestNG-test-ParallelTests-2] Log - Entering First Name: Alice
+2026-12-26 15:56:18 INFO  [TestNG-test-ParallelTests-2] Log - Entering Last Name: Walker
+2026-12-26 15:56:18 INFO  [TestNG-test-ParallelTests-2] Log - Entering E-Mail: pwtest_1797391640970@example.com
+2026-12-26 15:56:18 INFO  [TestNG-test-ParallelTests-2] Log - Entering Password
+2026-12-26 15:56:18 INFO  [TestNG-test-ParallelTests-2] Log - Setting Newsletter subscription to: false
+2026-12-26 15:56:18 INFO  [TestNG-test-ParallelTests-2] Log - Setting Privacy Policy agreement to: true
+2026-12-26 15:56:18 INFO  [TestNG-test-ParallelTests-2] Log - Submitting registration form
+]]></system-out>
+  </testcase>
+  <testcase name="verifyRegistrationScenarios[{scenario=missing_privacy_policy, firstName=Jane, lastName=Doe, emailPrefix=ocreg, exactEmail=, password=SecurePass123!, newsletter=false, agreePrivacy=false, expectedResult=ERROR_PRIVACY}](4)" classname="com.opencart.tests.RegistrationTest" time="1.65">
+    <system-out><![CDATA[2026-12-26 15:56:21 INFO  [TestNG-test-ParallelTests-1] BaseTest - Closing browser
+2026-12-26 15:56:21 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:56:21 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:56:22 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:56:22 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:56:22 INFO  [TestNG-test-ParallelTests-2] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:56:22 INFO  [TestNG-test-ParallelTests-2] Log - Opening My Account dropdown
+2026-12-26 15:56:23 INFO  [TestNG-test-ParallelTests-2] Log - Selecting My Account option: Register
+2026-12-26 15:56:23 INFO  [TestNG-test-ParallelTests-2] Log - Entering First Name: Jane
+2026-12-26 15:56:23 INFO  [TestNG-test-ParallelTests-2] Log - Entering Last Name: Doe
+2026-12-26 15:56:23 INFO  [TestNG-test-ParallelTests-2] Log - Entering E-Mail: ocreg_03949dd0@example.com
+2026-12-26 15:56:23 INFO  [TestNG-test-ParallelTests-2] Log - Entering Password
+2026-12-26 15:56:23 INFO  [TestNG-test-ParallelTests-2] Log - Setting Newsletter subscription to: false
+2026-12-26 15:56:24 INFO  [TestNG-test-ParallelTests-2] Log - Setting Privacy Policy agreement to: false
+2026-12-26 15:56:24 INFO  [TestNG-test-ParallelTests-2] Log - Submitting registration form
+]]></system-out>
+  </testcase>
+  <testcase name="verifyRegistrationScenarios[{scenario=empty_required_fields, firstName=, lastName=, emailPrefix=, exactEmail=, password=, newsletter=false, agreePrivacy=false, expectedResult=ERROR_VALIDATION}](5)" classname="com.opencart.tests.RegistrationTest" time="1.393">
+    <system-out><![CDATA[2026-12-26 15:56:26 INFO  [TestNG-test-ParallelTests-1] BaseTest - Closing browser
+2026-12-26 15:56:26 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:56:26 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:56:28 INFO  [TestNG-test-ParallelTests-2] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:56:28 INFO  [TestNG-test-ParallelTests-2] Log - Opening My Account dropdown
+2026-12-26 15:56:28 INFO  [TestNG-test-ParallelTests-2] Log - Selecting My Account option: Register
+2026-12-26 15:56:28 INFO  [TestNG-test-ParallelTests-3] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:56:28 INFO  [TestNG-test-ParallelTests-3] Log - Searching for product: IPHONE
+2026-12-26 15:56:29 INFO  [TestNG-test-ParallelTests-2] Log - Entering First Name: 
+2026-12-26 15:56:29 INFO  [TestNG-test-ParallelTests-2] Log - Entering Last Name: 
+2026-12-26 15:56:29 INFO  [TestNG-test-ParallelTests-2] Log - Entering E-Mail: 
+2026-12-26 15:56:29 INFO  [TestNG-test-ParallelTests-2] Log - Entering Password
+2026-12-26 15:56:29 INFO  [TestNG-test-ParallelTests-2] Log - Setting Newsletter subscription to: false
+2026-12-26 15:56:29 INFO  [TestNG-test-ParallelTests-2] Log - Setting Privacy Policy agreement to: false
+2026-12-26 15:56:29 INFO  [TestNG-test-ParallelTests-2] Log - Submitting registration form
+]]></system-out>
+  </testcase>
+  <testcase name="verifyRegistrationScenarios[{scenario=short_password, firstName=Mark, lastName=Stone, emailPrefix=ocreg, exactEmail=, password=Ab1, newsletter=false, agreePrivacy=true, expectedResult=ERROR_PASSWORD}](6)" classname="com.opencart.tests.RegistrationTest" time="1.281">
+    <system-out><![CDATA[2026-12-26 15:56:34 INFO  [TestNG-test-ParallelTests-3] BaseTest - Closing browser
+2026-12-26 15:56:34 INFO  [TestNG-test-ParallelTests-2] Log - Entering E-Mail: ocreg_8df35932@example.com
+2026-12-26 15:56:34 INFO  [TestNG-test-ParallelTests-2] Log - Entering Password
+2026-12-26 15:56:34 INFO  [TestNG-test-ParallelTests-2] Log - Setting Newsletter subscription to: false
+2026-12-26 15:56:34 INFO  [TestNG-test-ParallelTests-2] Log - Setting Privacy Policy agreement to: true
+2026-12-26 15:56:34 INFO  [TestNG-test-ParallelTests-2] Log - Submitting registration form
+]]></system-out>
+  </testcase>
+  <testcase name="verifyWhitespaceInRegistrationFields" classname="com.opencart.tests.RegistrationTest" time="1.261">
+    <system-out><![CDATA[2026-12-26 15:56:39 INFO  [TestNG-test-ParallelTests-3] BaseTest - Closing browser
+2026-12-26 15:56:39 INFO  [TestNG-test-ParallelTests-2] Log - Entering E-Mail: ws_a40f42a1@example.com
+2026-12-26 15:56:39 INFO  [TestNG-test-ParallelTests-2] Log - Entering Password
+2026-12-26 15:56:39 INFO  [TestNG-test-ParallelTests-2] Log - Setting Newsletter subscription to: false
+2026-12-26 15:56:39 INFO  [TestNG-test-ParallelTests-2] Log - Setting Privacy Policy agreement to: true
+2026-12-26 15:56:39 INFO  [TestNG-test-ParallelTests-2] Log - Submitting registration form
+2026-12-26 15:56:39 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:56:39 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Started ==========
+]]></system-out>
+  </testcase>
+  <testcase name="verifyProductNavigationFromSearchResults" classname="com.opencart.tests.SearchTest" time="1.323">
+    <system-out><![CDATA[2026-12-26 15:56:14 INFO  [TestNG-test-ParallelTests-2] BaseTest - Closing browser
+2026-12-26 15:56:14 INFO  [TestNG-test-ParallelTests-1] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:56:14 INFO  [TestNG-test-ParallelTests-1] Log - Opening category dropdown: Desktops
+2026-12-26 15:56:14 INFO  [TestNG-test-ParallelTests-3] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:56:14 INFO  [TestNG-test-ParallelTests-3] Log - Searching for product: MacBook
+2026-12-26 15:56:15 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:56:15 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:56:15 INFO  [TestNG-test-ParallelTests-1] Log - Clicking Show All for category: Desktops
+2026-12-26 15:56:15 INFO  [TestNG-test-ParallelTests-3] Log - Opening product from search results: MacBook
+2026-12-26 15:56:15 INFO  [TestNG-test-ParallelTests-1] Log - Clicking Home icon in breadcrumb
+]]></system-out>
+  </testcase>
+  <testcase name="verifySearchScenarios[{scenario=exact_macbook, keyword=MacBook, expectedMatch=true, minResultCount=3, expectedMessage=}](1)" classname="com.opencart.tests.SearchTest" time="0.873">
+    <system-out><![CDATA[2026-12-26 15:56:19 INFO  [TestNG-test-ParallelTests-2] BaseTest - Closing browser
+2026-12-26 15:56:20 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:56:20 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:56:20 INFO  [TestNG-test-ParallelTests-3] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:56:20 INFO  [TestNG-test-ParallelTests-3] Log - Searching for product: MacBook
+2026-12-26 15:56:20 INFO  [TestNG-test-ParallelTests-1] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:56:20 INFO  [TestNG-test-ParallelTests-1] Log - Opening category dropdown: Desktops
+2026-12-26 15:56:20 INFO  [TestNG-test-ParallelTests-1] Log - Clicking Show All for category: Desktops
+]]></system-out>
+  </testcase>
+  <testcase name="verifySearchScenarios[{scenario=partial_mac, keyword=Mac, expectedMatch=true, minResultCount=4, expectedMessage=}](2)" classname="com.opencart.tests.SearchTest" time="0.119">
+    <system-out><![CDATA[2026-12-26 15:56:24 INFO  [TestNG-test-ParallelTests-2] BaseTest - Closing browser
+2026-12-26 15:56:24 INFO  [TestNG-test-ParallelTests-3] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:56:24 INFO  [TestNG-test-ParallelTests-3] Log - Searching for product: Mac
+2026-12-26 15:56:25 INFO  [TestNG-test-ParallelTests-1] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:56:25 INFO  [TestNG-test-ParallelTests-1] Log - Opening category dropdown: Desktops
+]]></system-out>
+  </testcase>
+  <testcase name="verifySearchScenarios[{scenario=uppercase_iphone, keyword=IPHONE, expectedMatch=true, minResultCount=1, expectedMessage=}](3)" classname="com.opencart.tests.SearchTest" time="1.527">
+    <system-out><![CDATA[2026-12-26 15:56:30 INFO  [TestNG-test-ParallelTests-2] BaseTest - Closing browser
+]]></system-out>
+  </testcase>
+  <testcase name="verifySearchScenarios[{scenario=padded_spaces, keyword=MacBook, expectedMatch=true, minResultCount=3, expectedMessage=}](4)" classname="com.opencart.tests.SearchTest" time="0.839">
+    <system-out><![CDATA[2026-12-26 15:56:31 INFO  [TestNG-test-ParallelTests-1] BaseTest - Closing browser
+2026-12-26 15:56:33 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:56:33 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:56:33 INFO  [TestNG-test-ParallelTests-3] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:56:33 INFO  [TestNG-test-ParallelTests-3] Log - Searching for product: MacBook
+2026-12-26 15:56:33 INFO  [TestNG-test-ParallelTests-2] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:56:33 INFO  [TestNG-test-ParallelTests-2] Log - Opening My Account dropdown
+2026-12-26 15:56:33 INFO  [TestNG-test-ParallelTests-2] Log - Selecting My Account option: Register
+2026-12-26 15:56:34 INFO  [TestNG-test-ParallelTests-2] Log - Entering First Name: Mark
+2026-12-26 15:56:34 INFO  [TestNG-test-ParallelTests-2] Log - Entering Last Name: Stone
+]]></system-out>
+  </testcase>
+  <testcase name="verifySearchScenarios[{scenario=nonexistent_product, keyword=xyznonexistent123, expectedMatch=false, minResultCount=0, expectedMessage=There is no product that matches the search criteria.}](5)" classname="com.opencart.tests.SearchTest" time="0.798">
+    <system-out><![CDATA[2026-12-26 15:56:36 INFO  [TestNG-test-ParallelTests-1] BaseTest - Closing browser
+2026-12-26 15:56:38 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:56:38 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:56:38 INFO  [TestNG-test-ParallelTests-2] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:56:38 INFO  [TestNG-test-ParallelTests-2] Log - Opening My Account dropdown
+2026-12-26 15:56:38 INFO  [TestNG-test-ParallelTests-3] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:56:38 INFO  [TestNG-test-ParallelTests-3] Log - Searching for product: xyznonexistent123
+2026-12-26 15:56:38 INFO  [TestNG-test-ParallelTests-2] Log - Selecting My Account option: Register
+2026-12-26 15:56:39 INFO  [TestNG-test-ParallelTests-2] Log - Entering First Name:    
+2026-12-26 15:56:39 INFO  [TestNG-test-ParallelTests-2] Log - Entering Last Name:    
+]]></system-out>
+  </testcase>
+  <testcase name="verifySearchScenarios[{scenario=special_characters, keyword=@#$%^&amp;*, expectedMatch=false, minResultCount=0, expectedMessage=There is no product that matches the search criteria.}](6)" classname="com.opencart.tests.SearchTest" time="0.235">
+    <system-out><![CDATA[2026-12-26 15:56:41 INFO  [TestNG-test-ParallelTests-1] BaseTest - Closing browser
+2026-12-26 15:56:42 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:56:42 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:56:43 INFO  [TestNG-test-ParallelTests-3] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:56:43 INFO  [TestNG-test-ParallelTests-3] Log - Searching for product: @#$%^&*
+2026-12-26 15:56:43 INFO  [TestNG-test-ParallelTests-2] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:56:43 INFO  [TestNG-test-ParallelTests-2] Log - Opening featured product: Apple Cinema 30"
+]]></system-out>
+  </testcase>
+  <testcase name="verifySearchScenarios[{scenario=empty_keyword, keyword=, expectedMatch=false, minResultCount=0, expectedMessage=There is no product that matches the search criteria.}](7)" classname="com.opencart.tests.SearchTest" time="1.104">
+    <system-out><![CDATA[2026-12-26 15:56:45 INFO  [TestNG-test-ParallelTests-2] BaseTest - Closing browser
+2026-12-26 15:56:45 INFO  [TestNG-test-ParallelTests-1] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:56:45 INFO  [TestNG-test-ParallelTests-1] Log - Opening category dropdown: Desktops
+2026-12-26 15:56:45 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:56:45 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:56:46 INFO  [TestNG-test-ParallelTests-1] Log - Clicking Show All for category: Desktops
+2026-12-26 15:56:46 INFO  [TestNG-test-ParallelTests-1] Log - Sorting category listing by: Name (A - Z)
+2026-12-26 15:56:47 INFO  [TestNG-test-ParallelTests-1] Log - Sorting category listing by: Price (Low > High)
+2026-12-26 15:56:47 INFO  [TestNG-test-ParallelTests-3] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:56:47 INFO  [TestNG-test-ParallelTests-3] Log - Searching for product: 
+2026-12-26 15:56:48 INFO  [TestNG-test-ParallelTests-1] Log - Sorting category listing by: Rating (Highest)
+]]></system-out>
+  </testcase>
+  <testcase name="verifySearchSortingAndLimit" classname="com.opencart.tests.SearchTest" time="0.702">
+    <system-out><![CDATA[2026-12-26 15:56:49 INFO  [TestNG-test-ParallelTests-2] BaseTest - Closing browser
+2026-12-26 15:56:50 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:56:50 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:56:51 INFO  [TestNG-test-ParallelTests-3] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:56:51 INFO  [TestNG-test-ParallelTests-3] Log - Searching for product: MacBook
+2026-12-26 15:56:52 INFO  [TestNG-test-ParallelTests-1] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:56:52 INFO  [TestNG-test-ParallelTests-1] Log - Opening category dropdown: Desktops
+2026-12-26 15:56:52 INFO  [TestNG-test-ParallelTests-3] Log - Switching search results to List view
+2026-12-26 15:56:53 INFO  [TestNG-test-ParallelTests-1] Log - Clicking Show All for category: Desktops
+2026-12-26 15:56:53 INFO  [TestNG-test-ParallelTests-3] Log - Switching search results to Grid view
+2026-12-26 15:56:53 INFO  [TestNG-test-ParallelTests-3] Log - Sorting search results by: Price (Low > High)
+2026-12-26 15:56:53 INFO  [TestNG-test-ParallelTests-1] Log - Switching category listing to List view
+2026-12-26 15:56:54 INFO  [TestNG-test-ParallelTests-1] Log - Switching category listing to Grid view
+2026-12-26 15:56:54 INFO  [TestNG-test-ParallelTests-2] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:56:54 INFO  [TestNG-test-ParallelTests-2] Log - Clicking store logo to navigate to Home page
+2026-12-26 15:56:54 INFO  [TestNG-test-ParallelTests-3] Log - Setting search results limit to: 25
+2026-12-26 15:56:54 INFO  [TestNG-test-ParallelTests-1] Log - Clicking pagination link: 2
+]]></system-out>
+  </testcase>
+  <testcase name="verifySearchWithCategoryFilterAndDescription" classname="com.opencart.tests.SearchTest" time="1.206">
+    <system-out><![CDATA[2026-12-26 15:56:57 INFO  [TestNG-test-ParallelTests-2] BaseTest - Closing browser
+2026-12-26 15:56:58 INFO  [TestNG-test-ParallelTests-3] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:56:58 INFO  [TestNG-test-ParallelTests-3] Log - Searching for product: Intel
+2026-12-26 15:56:58 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:56:58 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:56:58 INFO  [TestNG-test-ParallelTests-1] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:56:58 INFO  [TestNG-test-ParallelTests-1] Log - Searching for product: MacBook
+2026-12-26 15:56:59 INFO  [TestNG-test-ParallelTests-3] Log - Refining search criteria: keyword=Intel, category=20
+2026-12-26 15:56:59 INFO  [TestNG-test-ParallelTests-1] Log - Adding product to compare from search results: MacBook
+2026-12-26 15:56:59 INFO  [TestNG-test-ParallelTests-1] Log - Searching for product: iPhone
+]]></system-out>
+  </testcase>
+  <testcase name="verifyBreadcrumbNavigation" classname="com.opencart.tests.CategoryTest" time="1.336">
+    <system-out><![CDATA[2026-12-26 15:56:16 INFO  [TestNG-test-ParallelTests-3] BaseTest - Closing browser
+]]></system-out>
+  </testcase>
+  <testcase name="verifyCategoryNavigationScenarios[{scenario=desktops_all, parentCategory=Desktops, subCategory=, expectedHeading=Desktops, hasProducts=true, expectedEmptyMessage=}](1)" classname="com.opencart.tests.CategoryTest" time="1.258">
+    <system-out><![CDATA[2026-12-26 15:56:21 INFO  [TestNG-test-ParallelTests-3] BaseTest - Closing browser
+]]></system-out>
+  </testcase>
+  <testcase name="verifyCategoryNavigationScenarios[{scenario=desktops_mac, parentCategory=Desktops, subCategory=Mac, expectedHeading=Mac, hasProducts=true, expectedEmptyMessage=}](2)" classname="com.opencart.tests.CategoryTest" time="0.97">
+    <system-out><![CDATA[2026-12-26 15:56:25 INFO  [TestNG-test-ParallelTests-3] BaseTest - Closing browser
+2026-12-26 15:56:25 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:56:25 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:56:25 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:56:26 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:56:26 INFO  [TestNG-test-ParallelTests-1] Log - Selecting subcategory: Mac
+]]></system-out>
+  </testcase>
+  <testcase name="verifyCategoryNavigationScenarios[{scenario=desktops_pc_empty, parentCategory=Desktops, subCategory=PC, expectedHeading=PC, hasProducts=false, expectedEmptyMessage=There are no products to list in this category.}](3)" classname="com.opencart.tests.CategoryTest" time="0.882">
+    <system-out><![CDATA[2026-12-26 15:56:30 INFO  [TestNG-test-ParallelTests-3] BaseTest - Closing browser
+2026-12-26 15:56:30 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:56:30 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:56:30 INFO  [TestNG-test-ParallelTests-1] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:56:30 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:56:30 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:56:30 INFO  [TestNG-test-ParallelTests-1] Log - Opening category dropdown: Desktops
+2026-12-26 15:56:31 INFO  [TestNG-test-ParallelTests-1] Log - Selecting subcategory: PC
+]]></system-out>
+  </testcase>
+  <testcase name="verifyCategoryNavigationScenarios[{scenario=tablets, parentCategory=Tablets, subCategory=, expectedHeading=Tablets, hasProducts=true, expectedEmptyMessage=}](4)" classname="com.opencart.tests.CategoryTest" time="0.659">
+    <system-out><![CDATA[2026-12-26 15:56:34 INFO  [TestNG-test-ParallelTests-2] BaseTest - Closing browser
+2026-12-26 15:56:35 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:56:35 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:56:35 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:56:35 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:56:35 INFO  [TestNG-test-ParallelTests-1] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:56:35 INFO  [TestNG-test-ParallelTests-1] Log - Navigating to direct category: Tablets
+]]></system-out>
+  </testcase>
+  <testcase name="verifyCategoryNavigationScenarios[{scenario=phones_and_pdas, parentCategory=Phones &amp; PDAs, subCategory=, expectedHeading=Phones &amp; PDAs, hasProducts=true, expectedEmptyMessage=}](5)" classname="com.opencart.tests.CategoryTest" time="1.104">
+    <system-out><![CDATA[2026-12-26 15:56:39 INFO  [TestNG-test-ParallelTests-2] BaseTest - Closing browser
+2026-12-26 15:56:40 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:56:40 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:56:40 INFO  [TestNG-test-ParallelTests-1] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:56:40 INFO  [TestNG-test-ParallelTests-1] Log - Navigating to direct category: Phones & PDAs
+]]></system-out>
+  </testcase>
+  <testcase name="verifyCategorySortingOptions" classname="com.opencart.tests.CategoryTest" time="0.229">
+    <system-out><![CDATA[2026-12-26 15:56:48 INFO  [TestNG-test-ParallelTests-3] BaseTest - Closing browser
+2026-12-26 15:56:48 INFO  [TestNG-test-ParallelTests-1] Log - Sorting category listing by: Model (A - Z)
+2026-12-26 15:56:49 INFO  [TestNG-test-ParallelTests-2] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:56:49 INFO  [TestNG-test-ParallelTests-2] Log - Opening featured product: MacBook
+2026-12-26 15:56:49 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:56:49 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Started ==========
+]]></system-out>
+  </testcase>
+  <testcase name="verifyGridListLimitAndPagination" classname="com.opencart.tests.CategoryTest" time="1.402">
+    <system-out><![CDATA[2026-12-26 15:56:54 INFO  [TestNG-test-ParallelTests-3] BaseTest - Closing browser
+2026-12-26 15:56:54 INFO  [TestNG-test-ParallelTests-1] Log - Selecting category display limit: 25
+2026-12-26 15:56:55 INFO  [TestNG-test-ParallelTests-2] Log - Opening featured product: MacBook
+2026-12-26 15:56:55 INFO  [TestNG-test-ParallelTests-2] Log - Entering raw quantity: 0
+]]></system-out>
+  </testcase>
+  <testcase name="verifyConfigurableProductOptionsAndValidation" classname="com.opencart.tests.ProductDetailsTest" time="1.699">
+    <system-out><![CDATA[2026-12-26 15:56:43 INFO  [TestNG-test-ParallelTests-3] BaseTest - Closing browser
+2026-12-26 15:56:44 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:56:44 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:56:45 INFO  [TestNG-test-ParallelTests-2] Log - Clicking Add to Cart on Product Details page
+]]></system-out>
+  </testcase>
+  <testcase name="verifyImageGalleryLightbox" classname="com.opencart.tests.ProductDetailsTest" time="0.881">
+    <system-out><![CDATA[2026-12-26 15:56:49 INFO  [TestNG-test-ParallelTests-1] BaseTest - Closing browser
+2026-12-26 15:56:49 INFO  [TestNG-test-ParallelTests-2] Log - Opening product image gallery lightbox
+2026-12-26 15:56:49 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:56:49 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:56:49 INFO  [TestNG-test-ParallelTests-2] Log - Advancing to next gallery image
+2026-12-26 15:56:49 INFO  [TestNG-test-ParallelTests-2] Log - Closing image gallery lightbox
+]]></system-out>
+  </testcase>
+  <testcase name="verifyInvalidQuantityInputs" classname="com.opencart.tests.ProductDetailsTest" time="3.67">
+    <system-out><![CDATA[2026-12-26 15:56:55 INFO  [TestNG-test-ParallelTests-1] BaseTest - Closing browser
+2026-12-26 15:56:55 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:56:55 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:56:55 INFO  [TestNG-test-ParallelTests-2] Log - Clicking Add to Cart on Product Details page
+2026-12-26 15:56:55 INFO  [TestNG-test-ParallelTests-2] Log - Clicking store logo to navigate to Home page
+2026-12-26 15:56:55 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:56:55 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:56:56 INFO  [TestNG-test-ParallelTests-2] Log - Opening featured product: MacBook
+2026-12-26 15:56:56 INFO  [TestNG-test-ParallelTests-2] Log - Entering raw quantity: -2
+2026-12-26 15:56:56 INFO  [TestNG-test-ParallelTests-2] Log - Clicking Add to Cart on Product Details page
+2026-12-26 15:56:56 INFO  [TestNG-test-ParallelTests-2] Log - Clicking store logo to navigate to Home page
+2026-12-26 15:56:56 INFO  [TestNG-test-ParallelTests-2] Log - Opening featured product: MacBook
+2026-12-26 15:56:57 INFO  [TestNG-test-ParallelTests-2] Log - Entering raw quantity: abc
+2026-12-26 15:56:57 INFO  [TestNG-test-ParallelTests-2] Log - Clicking Add to Cart on Product Details page
+]]></system-out>
+  </testcase>
+  <testcase name="verifyMissingRequiredOptionError" classname="com.opencart.tests.ProductDetailsTest" time="1.23">
+    <system-out><![CDATA[2026-12-26 15:57:00 INFO  [TestNG-test-ParallelTests-3] BaseTest - Closing browser
+2026-12-26 15:57:00 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:57:00 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:57:01 INFO  [TestNG-test-ParallelTests-1] Log - Adding product to compare from search results: iPhone
+2026-12-26 15:57:01 INFO  [TestNG-test-ParallelTests-2] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:57:01 INFO  [TestNG-test-ParallelTests-2] Log - Opening featured product: Canon EOS 5D
+2026-12-26 15:57:01 INFO  [TestNG-test-ParallelTests-1] Log - Adding compared product to cart: MacBook
+2026-12-26 15:57:02 INFO  [TestNG-test-ParallelTests-1] Log - Removing product from comparison: MacBook
+2026-12-26 15:57:02 INFO  [TestNG-test-ParallelTests-2] Log - Clicking Add to Cart on Product Details page
+]]></system-out>
+  </testcase>
+  <testcase name="verifyProductMetadataAndTabs[{scenario=macbook_cart_flow, productName=MacBook, initialQty=2, updatedQty=3, expectedBrand=Apple, expectedCode=Product 16, expectedAvailability=In Stock, expectedPrice=$602.00}](1)" classname="com.opencart.tests.ProductDetailsTest" time="0.367">
+    <system-out><![CDATA[2026-12-26 15:57:03 INFO  [TestNG-test-ParallelTests-1] BaseTest - Closing browser
+2026-12-26 15:57:03 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:57:03 INFO  [TestNG-test-ParallelTests-3] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:57:03 INFO  [TestNG-test-ParallelTests-3] Log - Opening My Account dropdown
+2026-12-26 15:57:03 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:57:04 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:57:04 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:57:04 INFO  [TestNG-test-ParallelTests-3] Log - Selecting My Account option: Register
+2026-12-26 15:57:04 INFO  [TestNG-test-ParallelTests-3] Log - Entering First Name: Raphael
+2026-12-26 15:57:04 INFO  [TestNG-test-ParallelTests-3] Log - Entering Last Name: Moss
+2026-12-26 15:57:04 INFO  [TestNG-test-ParallelTests-3] Log - Entering E-Mail: chkval_65212706@example.com
+2026-12-26 15:57:04 INFO  [TestNG-test-ParallelTests-3] Log - Entering Password
+2026-12-26 15:57:04 INFO  [TestNG-test-ParallelTests-3] Log - Setting Newsletter subscription to: false
+2026-12-26 15:57:04 INFO  [TestNG-test-ParallelTests-3] Log - Setting Privacy Policy agreement to: true
+2026-12-26 15:57:04 INFO  [TestNG-test-ParallelTests-3] Log - Submitting registration form
+2026-12-26 15:57:06 INFO  [TestNG-test-ParallelTests-3] Log - Searching for product: iPhone
+2026-12-26 15:57:06 INFO  [TestNG-test-ParallelTests-2] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:57:06 INFO  [TestNG-test-ParallelTests-2] Log - Searching for product: MacBook
+2026-12-26 15:57:06 INFO  [TestNG-test-ParallelTests-3] Log - Opening product from search results: iPhone
+2026-12-26 15:57:07 INFO  [TestNG-test-ParallelTests-2] Log - Opening product from search results: MacBook
+2026-12-26 15:57:07 INFO  [TestNG-test-ParallelTests-3] Log - Setting product quantity to: 1
+2026-12-26 15:57:07 INFO  [TestNG-test-ParallelTests-3] Log - Clicking Add to Cart on Product Details page
+2026-12-26 15:57:08 INFO  [TestNG-test-ParallelTests-2] Log - Opening Specification tab
+2026-12-26 15:57:08 INFO  [TestNG-test-ParallelTests-1] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:57:08 INFO  [TestNG-test-ParallelTests-1] Log - Searching for product: MacBook
+2026-12-26 15:57:08 INFO  [TestNG-test-ParallelTests-2] Log - Opening Reviews tab
+2026-12-26 15:57:08 INFO  [TestNG-test-ParallelTests-3] Log - Clicking top-bar Shopping Cart link
+2026-12-26 15:57:08 INFO  [TestNG-test-ParallelTests-2] Log - Opening Description tab
+]]></system-out>
+  </testcase>
+  <testcase name="verifyProductMetadataAndTabs[{scenario=iphone_cart_flow, productName=iPhone, initialQty=1, updatedQty=2, expectedBrand=, expectedCode=, expectedAvailability=In Stock, expectedPrice=$123.20}](2)" classname="com.opencart.tests.ProductDetailsTest" time="1.476">
+    <system-out><![CDATA[2026-12-26 15:57:11 INFO  [TestNG-test-ParallelTests-1] BaseTest - Closing browser
+2026-12-26 15:57:11 INFO  [TestNG-test-ParallelTests-2] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:57:11 INFO  [TestNG-test-ParallelTests-2] Log - Searching for product: iPhone
+2026-12-26 15:57:12 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:57:12 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:57:12 INFO  [TestNG-test-ParallelTests-2] Log - Opening product from search results: iPhone
+2026-12-26 15:57:12 INFO  [TestNG-test-ParallelTests-2] Log - Opening Reviews tab
+2026-12-26 15:57:13 INFO  [TestNG-test-ParallelTests-2] Log - Opening Description tab
+]]></system-out>
+  </testcase>
+  <testcase name="verifyRelatedProductsDisplayed" classname="com.opencart.tests.ProductDetailsTest" time="1.105">
+    <system-out><![CDATA[2026-12-26 15:57:13 INFO  [TestNG-test-ParallelTests-2] BaseTest - Closing browser
+2026-12-26 15:57:13 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:57:13 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:57:14 INFO  [TestNG-test-ParallelTests-3] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:57:14 INFO  [TestNG-test-ParallelTests-3] Log - Searching for product: iPhone
+2026-12-26 15:57:15 INFO  [TestNG-test-ParallelTests-1] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:57:15 INFO  [TestNG-test-ParallelTests-1] Log - Searching for product: MacBook
+2026-12-26 15:57:15 INFO  [TestNG-test-ParallelTests-3] Log - Opening product from search results: iPhone
+2026-12-26 15:57:15 INFO  [TestNG-test-ParallelTests-3] Log - Setting product quantity to: 1
+2026-12-26 15:57:15 INFO  [TestNG-test-ParallelTests-3] Log - Clicking Add to Cart on Product Details page
+2026-12-26 15:57:15 INFO  [TestNG-test-ParallelTests-1] Log - Adding product to compare from search results: MacBook
+2026-12-26 15:57:16 INFO  [TestNG-test-ParallelTests-3] Log - Searching for product: MacBook
+2026-12-26 15:57:16 INFO  [TestNG-test-ParallelTests-1] Log - Searching for product: MacBook
+2026-12-26 15:57:16 INFO  [TestNG-test-ParallelTests-3] Log - Opening product from search results: MacBook
+2026-12-26 15:57:17 INFO  [TestNG-test-ParallelTests-3] Log - Setting product quantity to: 1
+2026-12-26 15:57:17 INFO  [TestNG-test-ParallelTests-3] Log - Clicking Add to Cart on Product Details page
+2026-12-26 15:57:17 INFO  [TestNG-test-ParallelTests-2] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:57:17 INFO  [TestNG-test-ParallelTests-2] Log - Opening featured product: Apple Cinema 30"
+2026-12-26 15:57:17 INFO  [TestNG-test-ParallelTests-3] Log - Clicking top-bar Shopping Cart link
+2026-12-26 15:57:18 INFO  [TestNG-test-ParallelTests-1] Log - Adding product to compare from search results: MacBook
+2026-12-26 15:57:18 INFO  [TestNG-test-ParallelTests-3] Log - Clicking Checkout button on Shopping Cart page
+]]></system-out>
+  </testcase>
+  <testcase name="verifyReviewTabControlsPresent" classname="com.opencart.tests.ProductDetailsTest" time="1.213">
+    <system-out><![CDATA[2026-12-26 15:57:23 INFO  [TestNG-test-ParallelTests-3] BaseTest - Closing browser
+]]></system-out>
+  </testcase>
+  <testcase name="verifyCompareAddToCartRemoveAndEmptyState[{scenario=compare_macbook_iphone, firstProduct=MacBook, secondProduct=iPhone}](1)" classname="com.opencart.tests.ProductComparisonTest" time="2.15">
+    <system-out><![CDATA[2026-12-26 15:57:02 INFO  [TestNG-test-ParallelTests-2] BaseTest - Closing browser
+2026-12-26 15:57:03 INFO  [TestNG-test-ParallelTests-1] Log - Removing product from comparison: iPhone
+]]></system-out>
+  </testcase>
+  <testcase name="verifyCompareMultipleProductsAndDetails[{scenario=compare_macbook_iphone, firstProduct=MacBook, secondProduct=iPhone}](1)" classname="com.opencart.tests.ProductComparisonTest" time="3.7">
+    <system-out><![CDATA[2026-12-26 15:57:10 INFO  [TestNG-test-ParallelTests-3] BaseTest - Closing browser
+2026-12-26 15:57:10 INFO  [TestNG-test-ParallelTests-1] Log - Adding product to compare from search results: iPhone
+2026-12-26 15:57:11 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:57:11 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Started ==========
+]]></system-out>
+  </testcase>
+  <testcase name="verifyDuplicateAndComparisonLimit" classname="com.opencart.tests.ProductComparisonTest" time="4.148">
+    <system-out><![CDATA[2026-12-26 15:57:23 INFO  [TestNG-test-ParallelTests-2] BaseTest - Closing browser
+2026-12-26 15:57:23 INFO  [TestNG-test-ParallelTests-1] Log - Searching for product: iMac
+2026-12-26 15:57:23 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:57:24 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:57:24 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:57:24 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:57:24 INFO  [TestNG-test-ParallelTests-1] Log - Adding product to compare from search results: iMac
+]]></system-out>
+  </testcase>
+  <testcase name="verifyEmptyComparePageDirectly" classname="com.opencart.tests.ProductComparisonTest" time="0.525">
+    <system-out><![CDATA[2026-12-26 15:57:26 INFO  [TestNG-test-ParallelTests-1] BaseTest - Closing browser
+2026-12-26 15:57:26 INFO  [TestNG-test-ParallelTests-2] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:57:26 INFO  [TestNG-test-ParallelTests-2] Log - Opening My Account dropdown
+2026-12-26 15:57:26 INFO  [TestNG-test-ParallelTests-3] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:57:26 INFO  [TestNG-test-ParallelTests-3] Log - Opening My Account dropdown
+2026-12-26 15:57:27 INFO  [TestNG-test-ParallelTests-2] Log - Selecting My Account option: Register
+2026-12-26 15:57:27 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:57:27 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:57:27 INFO  [TestNG-test-ParallelTests-3] Log - Selecting My Account option: Register
+2026-12-26 15:57:27 INFO  [TestNG-test-ParallelTests-2] Log - Entering First Name: Porter
+2026-12-26 15:57:27 INFO  [TestNG-test-ParallelTests-2] Log - Entering Last Name: Graves
+2026-12-26 15:57:27 INFO  [TestNG-test-ParallelTests-3] Log - Entering First Name: Emma
+2026-12-26 15:57:27 INFO  [TestNG-test-ParallelTests-2] Log - Entering E-Mail: addrcrud_427ed02e@example.com
+2026-12-26 15:57:27 INFO  [TestNG-test-ParallelTests-2] Log - Entering Password
+2026-12-26 15:57:27 INFO  [TestNG-test-ParallelTests-3] Log - Entering Last Name: Watson
+2026-12-26 15:57:27 INFO  [TestNG-test-ParallelTests-2] Log - Setting Newsletter subscription to: false
+2026-12-26 15:57:27 INFO  [TestNG-test-ParallelTests-3] Log - Entering E-Mail: userchk_442a5eba@example.com
+2026-12-26 15:57:27 INFO  [TestNG-test-ParallelTests-2] Log - Setting Privacy Policy agreement to: true
+2026-12-26 15:57:27 INFO  [TestNG-test-ParallelTests-3] Log - Entering Password
+2026-12-26 15:57:28 INFO  [TestNG-test-ParallelTests-3] Log - Setting Newsletter subscription to: false
+2026-12-26 15:57:28 INFO  [TestNG-test-ParallelTests-2] Log - Submitting registration form
+2026-12-26 15:57:28 INFO  [TestNG-test-ParallelTests-3] Log - Setting Privacy Policy agreement to: true
+2026-12-26 15:57:28 INFO  [TestNG-test-ParallelTests-3] Log - Submitting registration form
+2026-12-26 15:57:28 INFO  [TestNG-test-ParallelTests-2] Log - Clicking Continue on registration success page
+2026-12-26 15:57:28 INFO  [TestNG-test-ParallelTests-3] Log - Searching for product: iPhone
+2026-12-26 15:57:29 INFO  [TestNG-test-ParallelTests-2] Log - Navigating to Address Book
+2026-12-26 15:57:29 INFO  [TestNG-test-ParallelTests-3] Log - Opening product from search results: iPhone
+2026-12-26 15:57:30 INFO  [TestNG-test-ParallelTests-2] Log - Clicking New Address button
+2026-12-26 15:57:30 INFO  [TestNG-test-ParallelTests-1] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:57:30 INFO  [TestNG-test-ParallelTests-2] Log - Saving address for city: London
+2026-12-26 15:57:30 INFO  [TestNG-test-ParallelTests-3] Log - Setting product quantity to: 2
+2026-12-26 15:57:30 INFO  [TestNG-test-ParallelTests-3] Log - Clicking Add to Cart on Product Details page
+]]></system-out>
+  </testcase>
+  <testcase name="verifyAddressAndPostcodeValidation" classname="com.opencart.tests.CheckoutTest" time="2.111">
+    <system-out><![CDATA[2026-12-26 15:57:08 INFO  [TestNG-test-ParallelTests-2] BaseTest - Closing browser
+2026-12-26 15:57:08 INFO  [TestNG-test-ParallelTests-3] Log - Clicking Checkout button on Shopping Cart page
+2026-12-26 15:57:09 INFO  [TestNG-test-ParallelTests-1] Log - Adding product to compare from search results: MacBook
+2026-12-26 15:57:09 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:57:09 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:57:09 INFO  [TestNG-test-ParallelTests-3] Log - Submitting empty logged-in shipping address to verify validation
+2026-12-26 15:57:09 INFO  [TestNG-test-ParallelTests-1] Log - Searching for product: iPhone
+2026-12-26 15:57:09 INFO  [TestNG-test-ParallelTests-3] Log - Filling logged-in shipping address
+]]></system-out>
+  </testcase>
+  <testcase name="verifyCheckoutFlowsWithCartMapParity[{scenario=guest_checkout, checkoutType=GUEST, product1=iPhone, qty1=1, product2=MacBook, qty2=1, firstName=John, lastName=Carter, emailPrefix=guestchk, company=OpenCart QA, address1=221B Baker Street, address2=Suite 4, city=London, postcode=NW1 6XE, countryId=222, zoneId=3553, comment=Guest checkout verification}](1)" classname="com.opencart.tests.CheckoutTest" time="1.183">
+    <system-out><![CDATA[2026-12-26 15:57:18 INFO  [TestNG-test-ParallelTests-2] BaseTest - Closing browser
+2026-12-26 15:57:18 INFO  [TestNG-test-ParallelTests-1] Log - Searching for product: iPhone
+2026-12-26 15:57:19 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:57:19 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:57:19 INFO  [TestNG-test-ParallelTests-3] Log - Selecting Guest Checkout option
+2026-12-26 15:57:19 INFO  [TestNG-test-ParallelTests-1] Log - Adding product to compare from search results: iPhone
+2026-12-26 15:57:19 INFO  [TestNG-test-ParallelTests-3] Log - Filling guest checkout personal and shipping details
+2026-12-26 15:57:19 INFO  [TestNG-test-ParallelTests-1] Log - Searching for product: MacBook Air
+2026-12-26 15:57:20 INFO  [TestNG-test-ParallelTests-3] Log - Selecting Flat Rate Shipping Method
+2026-12-26 15:57:21 INFO  [TestNG-test-ParallelTests-1] Log - Adding product to compare from search results: MacBook Air
+2026-12-26 15:57:21 INFO  [TestNG-test-ParallelTests-1] Log - Searching for product: MacBook Pro
+2026-12-26 15:57:21 INFO  [TestNG-test-ParallelTests-3] Log - Selecting Cash On Delivery Payment Method
+2026-12-26 15:57:22 INFO  [TestNG-test-ParallelTests-2] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:57:22 INFO  [TestNG-test-ParallelTests-2] Log - Opening featured product: MacBook
+2026-12-26 15:57:22 INFO  [TestNG-test-ParallelTests-3] Log - Entering order comment
+2026-12-26 15:57:22 INFO  [TestNG-test-ParallelTests-3] Log - Confirming order
+2026-12-26 15:57:23 INFO  [TestNG-test-ParallelTests-2] Log - Opening Reviews tab
+2026-12-26 15:57:23 INFO  [TestNG-test-ParallelTests-1] Log - Adding product to compare from search results: MacBook Pro
+]]></system-out>
+  </testcase>
+  <testcase name="verifyCheckoutFlowsWithCartMapParity[{scenario=logged_in_checkout, checkoutType=LOGGED_IN, product1=iPhone, qty1=2, product2=, qty2=0, firstName=Emma, lastName=Watson, emailPrefix=userchk, company=QA Corp, address1=10 Downing Street, address2=, city=London, postcode=SW1A 2AA, countryId=222, zoneId=3553, comment=Logged-in checkout verification}](2)" classname="com.opencart.tests.CheckoutTest" time="2.293">
+    <system-out><![CDATA[2026-12-26 15:57:37 INFO  [TestNG-test-ParallelTests-2] BaseTest - Closing browser
+]]></system-out>
+  </testcase>
+  <testcase name="verifyCheckoutPaymentTermsAvailability" classname="com.opencart.tests.CheckoutTest" time="1.341">
+    <system-out><![CDATA[2026-12-26 15:57:42 INFO  [TestNG-test-ParallelTests-1] BaseTest - Closing browser
+2026-12-26 15:57:42 INFO  [TestNG-test-ParallelTests-3] Log - Setting product quantity to: 1
+2026-12-26 15:57:42 INFO  [TestNG-test-ParallelTests-3] Log - Clicking Add to Cart on Product Details page
+2026-12-26 15:57:42 INFO  [TestNG-test-ParallelTests-2] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:57:42 INFO  [TestNG-test-ParallelTests-2] Log - Opening My Account dropdown
+2026-12-26 15:57:42 INFO  [TestNG-test-ParallelTests-3] Log - Clicking top-bar Shopping Cart link
+2026-12-26 15:57:42 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:57:42 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:57:42 INFO  [TestNG-test-ParallelTests-2] Log - Selecting My Account option: Register
+2026-12-26 15:57:43 INFO  [TestNG-test-ParallelTests-3] Log - Clicking Checkout button on Shopping Cart page
+2026-12-26 15:57:43 INFO  [TestNG-test-ParallelTests-2] Log - Entering First Name: Gary
+2026-12-26 15:57:43 INFO  [TestNG-test-ParallelTests-2] Log - Entering Last Name: Garrett
+2026-12-26 15:57:43 INFO  [TestNG-test-ParallelTests-2] Log - Entering E-Mail: addrempty_b69ffc04@example.com
+2026-12-26 15:57:43 INFO  [TestNG-test-ParallelTests-2] Log - Entering Password
+2026-12-26 15:57:43 INFO  [TestNG-test-ParallelTests-2] Log - Setting Newsletter subscription to: false
+2026-12-26 15:57:43 INFO  [TestNG-test-ParallelTests-2] Log - Setting Privacy Policy agreement to: true
+2026-12-26 15:57:43 INFO  [TestNG-test-ParallelTests-2] Log - Submitting registration form
+]]></system-out>
+  </testcase>
+  <testcase name="verifyEmptyCartRedirectsFromCheckout" classname="com.opencart.tests.CheckoutTest" time="0.378">
+    <system-out><![CDATA[2026-12-26 15:57:47 INFO  [TestNG-test-ParallelTests-1] BaseTest - Closing browser
+2026-12-26 15:57:47 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:57:47 INFO  [TestNG-test-ParallelTests-3] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:57:47 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:57:47 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Started ==========
+]]></system-out>
+  </testcase>
+  <testcase name="verifyContactUsScenarios[{scenario=valid_enquiry, name=Sarah Connor, email=sarah.connor@example.com, enquiry=Automated test enquiry verifying the OpenCart contact form., isValid=true}](1)" classname="com.opencart.tests.ContactUsTest" time="1.628">
+    <system-out><![CDATA[2026-12-26 15:57:30 INFO  [TestNG-test-ParallelTests-1] BaseTest - Closing browser
+2026-12-26 15:57:31 INFO  [TestNG-test-ParallelTests-3] Log - Clicking top-bar Shopping Cart link
+2026-12-26 15:57:31 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:57:31 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:57:31 INFO  [TestNG-test-ParallelTests-3] Log - Clicking Checkout button on Shopping Cart page
+2026-12-26 15:57:32 INFO  [TestNG-test-ParallelTests-2] Log - Clicking New Address button
+2026-12-26 15:57:32 INFO  [TestNG-test-ParallelTests-2] Log - Saving address for city: Bristol
+2026-12-26 15:57:32 INFO  [TestNG-test-ParallelTests-3] Log - Filling logged-in shipping address
+2026-12-26 15:57:34 INFO  [TestNG-test-ParallelTests-2] Log - Clicking Edit on address matching: London
+2026-12-26 15:57:34 INFO  [TestNG-test-ParallelTests-2] Log - Saving address for city: Manchester
+2026-12-26 15:57:34 INFO  [TestNG-test-ParallelTests-3] Log - Selecting Flat Rate Shipping Method
+2026-12-26 15:57:35 INFO  [TestNG-test-ParallelTests-1] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:57:35 INFO  [TestNG-test-ParallelTests-1] Log - Clicking footer link: Contact Us
+2026-12-26 15:57:35 INFO  [TestNG-test-ParallelTests-3] Log - Selecting Cash On Delivery Payment Method
+2026-12-26 15:57:35 INFO  [TestNG-test-ParallelTests-2] Log - Clicking Delete on address matching: Bristol
+2026-12-26 15:57:35 INFO  [TestNG-test-ParallelTests-1] Log - Submitting Contact Us enquiry
+2026-12-26 15:57:36 INFO  [TestNG-test-ParallelTests-3] Log - Entering order comment
+2026-12-26 15:57:36 INFO  [TestNG-test-ParallelTests-2] Log - Clicking Delete on address matching: Manchester
+2026-12-26 15:57:36 INFO  [TestNG-test-ParallelTests-3] Log - Confirming order
+]]></system-out>
+  </testcase>
+  <testcase name="verifyContactUsScenarios[{scenario=empty_fields, name=, email=, enquiry=, isValid=false}](2)" classname="com.opencart.tests.ContactUsTest" time="1.27">
+    <system-out><![CDATA[2026-12-26 15:57:37 INFO  [TestNG-test-ParallelTests-3] BaseTest - Closing browser
+2026-12-26 15:57:37 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:57:37 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:57:37 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:57:37 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:57:37 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:57:37 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:57:40 INFO  [TestNG-test-ParallelTests-3] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:57:40 INFO  [TestNG-test-ParallelTests-3] Log - Searching for product: iPhone
+2026-12-26 15:57:40 INFO  [TestNG-test-ParallelTests-1] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:57:40 INFO  [TestNG-test-ParallelTests-1] Log - Clicking footer link: Contact Us
+2026-12-26 15:57:41 INFO  [TestNG-test-ParallelTests-3] Log - Opening product from search results: iPhone
+2026-12-26 15:57:41 INFO  [TestNG-test-ParallelTests-1] Log - Submitting Contact Us enquiry
+]]></system-out>
+  </testcase>
+  <testcase name="verifyContactUsScenarios[{scenario=invalid_email_short_enquiry, name=Al, email=invalid@, enquiry=Too short, isValid=false}](3)" classname="com.opencart.tests.ContactUsTest" time="1.299">
+    <system-out><![CDATA[2026-12-26 15:57:46 INFO  [TestNG-test-ParallelTests-2] BaseTest - Closing browser
+2026-12-26 15:57:47 INFO  [TestNG-test-ParallelTests-1] Log - Submitting Contact Us enquiry
+2026-12-26 15:57:47 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Completed ==========
+]]></system-out>
+  </testcase>
+  <testcase name="verifyAddressBookCrudAndLastDeleteGuard[{scenario=uk_london_address, firstName=Oliver, lastName=Grant, company=Automation Ltd, address1=14 Fleet Street, address2=Floor 2, city=London, postcode=EC4Y 1AA, countryId=222, zoneId=3553, editCity=Manchester, editPostcode=M1 1AE}](1)" classname="com.opencart.tests.AddressBookTest" time="2.097">
+    <system-out><![CDATA[2026-12-26 15:57:36 INFO  [TestNG-test-ParallelTests-1] BaseTest - Closing browser
+2026-12-26 15:57:36 INFO  [TestNG-test-ParallelTests-2] Log - Clicking Delete on address matching: Bristol
+]]></system-out>
+  </testcase>
+  <testcase name="verifyEmptyStateAndFormValidation" classname="com.opencart.tests.AddressBookTest" time="0.618">
+    <system-out><![CDATA[2026-12-26 15:57:43 INFO  [TestNG-test-ParallelTests-3] BaseTest - Closing browser
+2026-12-26 15:57:44 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:57:44 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:57:44 INFO  [TestNG-test-ParallelTests-2] Log - Clicking Continue on registration success page
+2026-12-26 15:57:44 INFO  [TestNG-test-ParallelTests-2] Log - Navigating to Address Book
+2026-12-26 15:57:45 INFO  [TestNG-test-ParallelTests-2] Log - Clicking New Address button
+2026-12-26 15:57:45 INFO  [TestNG-test-ParallelTests-2] Log - Submitting empty address form
+2026-12-26 15:57:46 INFO  [TestNG-test-ParallelTests-1] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:57:46 INFO  [TestNG-test-ParallelTests-1] Log - Clicking footer link: Contact Us
+]]></system-out>
+  </testcase>
+  <testcase name="verifyAllFooterInformationAndExtrasPages[{linkText=About Us, expectedRoute=route=information/information, expectedTitle=About Us, headingTag=h1}](1)" classname="com.opencart.tests.NavigationTest" time="0.165">
+    <system-out><![CDATA[2026-12-26 15:57:48 INFO  [TestNG-test-ParallelTests-3] BaseTest - Closing browser
+2026-12-26 15:57:48 INFO  [TestNG-test-ParallelTests-3] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:57:50 INFO  [TestNG-test-ParallelTests-2] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:57:50 INFO  [TestNG-test-ParallelTests-2] Log - Clicking footer link: About Us
+2026-12-26 15:57:50 INFO  [TestNG-test-ParallelTests-1] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:57:50 INFO  [TestNG-test-ParallelTests-1] Log - Opening category dropdown: Desktops
+]]></system-out>
+  </testcase>
+  <testcase name="verifyAllFooterInformationAndExtrasPages[{linkText=Privacy Policy, expectedRoute=route=information/information, expectedTitle=Privacy Policy, headingTag=h1}](2)" classname="com.opencart.tests.NavigationTest" time="0.881">
+    <system-out><![CDATA[2026-12-26 15:57:50 INFO  [TestNG-test-ParallelTests-2] BaseTest - Closing browser
+2026-12-26 15:57:51 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:57:51 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:57:51 INFO  [TestNG-test-ParallelTests-1] Log - Clicking Show All for category: Desktops
+2026-12-26 15:57:51 INFO  [TestNG-test-ParallelTests-1] Log - Opening product from category listing: MacBook
+2026-12-26 15:57:51 INFO  [TestNG-test-ParallelTests-1] Log - Clicking Compare this Product on Product Details page
+2026-12-26 15:57:52 INFO  [TestNG-test-ParallelTests-1] Log - Navigating to direct category: Phones & PDAs
+2026-12-26 15:57:52 INFO  [TestNG-test-ParallelTests-1] Log - Opening product from category listing: iPhone
+2026-12-26 15:57:53 INFO  [TestNG-test-ParallelTests-1] Log - Clicking Compare this Product on Product Details page
+2026-12-26 15:57:53 INFO  [TestNG-test-ParallelTests-2] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:57:53 INFO  [TestNG-test-ParallelTests-2] Log - Clicking footer link: Privacy Policy
+2026-12-26 15:57:53 INFO  [TestNG-test-ParallelTests-1] Log - Adding compared product to cart: MacBook
+2026-12-26 15:57:54 INFO  [TestNG-test-ParallelTests-1] Log - Clicking top-bar Shopping Cart link
+]]></system-out>
+  </testcase>
+  <testcase name="verifyAllFooterInformationAndExtrasPages[{linkText=Terms &amp; Conditions, expectedRoute=route=information/information, expectedTitle=Terms &amp; Conditions, headingTag=h1}](3)" classname="com.opencart.tests.NavigationTest" time="0.513">
+    <system-out><![CDATA[2026-12-26 15:57:54 INFO  [TestNG-test-ParallelTests-2] BaseTest - Closing browser
+2026-12-26 15:57:54 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:57:54 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:57:56 INFO  [TestNG-test-ParallelTests-2] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:57:56 INFO  [TestNG-test-ParallelTests-2] Log - Clicking footer link: Terms & Conditions
+]]></system-out>
+  </testcase>
+  <testcase name="verifyAllFooterInformationAndExtrasPages[{linkText=Delivery Information, expectedRoute=route=information/information, expectedTitle=Delivery Information, headingTag=h1}](4)" classname="com.opencart.tests.NavigationTest" time="0.607">
+    <system-out><![CDATA[2026-12-26 15:57:56 INFO  [TestNG-test-ParallelTests-2] BaseTest - Closing browser
+2026-12-26 15:57:56 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:57:56 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:57:58 INFO  [TestNG-test-ParallelTests-2] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:57:58 INFO  [TestNG-test-ParallelTests-2] Log - Clicking footer link: Delivery Information
+]]></system-out>
+  </testcase>
+  <testcase name="verifyAllFooterInformationAndExtrasPages[{linkText=Site Map, expectedRoute=route=information/sitemap, expectedTitle=Site Map, headingTag=h1}](5)" classname="com.opencart.tests.NavigationTest" time="0.606">
+    <system-out><![CDATA[2026-12-26 15:58:01 INFO  [TestNG-test-ParallelTests-1] BaseTest - Closing browser
+2026-12-26 15:58:01 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:58:01 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:58:01 INFO  [TestNG-test-ParallelTests-2] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:58:01 INFO  [TestNG-test-ParallelTests-2] Log - Clicking footer link: Site Map
+]]></system-out>
+  </testcase>
+  <testcase name="verifyAllFooterInformationAndExtrasPages[{linkText=Brands, expectedRoute=route=product/manufacturer, expectedTitle=Find Your Favorite Brand, headingTag=h1}](6)" classname="com.opencart.tests.NavigationTest" time="0.694">
+    <system-out><![CDATA[2026-12-26 15:58:02 INFO  [TestNG-test-ParallelTests-2] BaseTest - Closing browser
+2026-12-26 15:58:02 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:58:02 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:58:03 INFO  [TestNG-test-ParallelTests-1] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:58:03 INFO  [TestNG-test-ParallelTests-1] Log - Searching for product: iPhone
+2026-12-26 15:58:04 INFO  [TestNG-test-ParallelTests-1] Log - Opening product from search results: iPhone
+2026-12-26 15:58:04 INFO  [TestNG-test-ParallelTests-1] Log - Setting product quantity to: 1
+2026-12-26 15:58:04 INFO  [TestNG-test-ParallelTests-1] Log - Clicking Add to Cart on Product Details page
+2026-12-26 15:58:05 INFO  [TestNG-test-ParallelTests-2] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:58:05 INFO  [TestNG-test-ParallelTests-2] Log - Clicking footer link: Brands
+2026-12-26 15:58:05 INFO  [TestNG-test-ParallelTests-1] Log - Clicking top-bar Shopping Cart link
+2026-12-26 15:58:05 INFO  [TestNG-test-ParallelTests-1] Log - Clicking Checkout button on Shopping Cart page
+]]></system-out>
+  </testcase>
+  <testcase name="verifyAllFooterInformationAndExtrasPages[{linkText=Specials, expectedRoute=route=product/special, expectedTitle=Special Offers, headingTag=h2}](7)" classname="com.opencart.tests.NavigationTest" time="0.676">
+    <system-out><![CDATA[2026-12-26 15:58:05 INFO  [TestNG-test-ParallelTests-2] BaseTest - Closing browser
+2026-12-26 15:58:06 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:58:06 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:58:06 INFO  [TestNG-test-ParallelTests-1] Log - Selecting Guest Checkout option
+2026-12-26 15:58:06 INFO  [TestNG-test-ParallelTests-1] Log - Filling guest checkout personal and shipping details
+2026-12-26 15:58:07 INFO  [TestNG-test-ParallelTests-1] Log - Selecting Flat Rate Shipping Method
+2026-12-26 15:58:08 INFO  [TestNG-test-ParallelTests-1] Log - Selecting Cash On Delivery Payment Method
+2026-12-26 15:58:08 INFO  [TestNG-test-ParallelTests-2] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:58:08 INFO  [TestNG-test-ParallelTests-2] Log - Clicking footer link: Specials
+2026-12-26 15:58:08 INFO  [TestNG-test-ParallelTests-1] Log - Confirming order
+]]></system-out>
+  </testcase>
+  <testcase name="verifyAllFooterInformationAndExtrasPages[{linkText=Gift Certificates, expectedRoute=route=checkout/voucher, expectedTitle=Purchase a Gift Certificate, headingTag=h1}](8)" classname="com.opencart.tests.NavigationTest" time="0.556">
+    <system-out><![CDATA[2026-12-26 15:58:08 INFO  [TestNG-test-ParallelTests-1] BaseTest - Closing browser
+2026-12-26 15:58:09 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:58:09 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:58:09 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:58:09 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:58:11 INFO  [TestNG-test-ParallelTests-1] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:58:11 INFO  [TestNG-test-ParallelTests-1] Log - Opening My Account dropdown
+2026-12-26 15:58:11 INFO  [TestNG-test-ParallelTests-2] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:58:11 INFO  [TestNG-test-ParallelTests-2] Log - Clicking footer link: Gift Certificates
+2026-12-26 15:58:11 INFO  [TestNG-test-ParallelTests-1] Log - Selecting My Account option: Register
+2026-12-26 15:58:12 INFO  [TestNG-test-ParallelTests-1] Log - Entering First Name: Arlo
+]]></system-out>
+  </testcase>
+  <testcase name="verifyE2ECategoryCompareAddToCart" classname="com.opencart.tests.EndToEndTest" time="2.313">
+    <system-out><![CDATA[2026-12-26 15:57:59 INFO  [TestNG-test-ParallelTests-2] BaseTest - Closing browser
+2026-12-26 15:57:59 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:57:59 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Started ==========
+]]></system-out>
+  </testcase>
+  <testcase name="verifyE2EGuestSearchCartCheckout" classname="com.opencart.tests.EndToEndTest" time="0.681">
+    <system-out><![CDATA[2026-12-26 15:58:08 INFO  [TestNG-test-ParallelTests-2] BaseTest - Closing browser
+]]></system-out>
+  </testcase>
+  <testcase name="verifyE2ELoginSearchPdpUpdateCartCheckout" classname="com.opencart.tests.EndToEndTest" time="12.584">
+    <system-out><![CDATA[2026-12-26 15:58:12 INFO  [TestNG-test-ParallelTests-2] BaseTest - Closing browser
+2026-12-26 15:58:12 INFO  [TestNG-test-ParallelTests-1] Log - Entering Last Name: Jacobs
+2026-12-26 15:58:12 INFO  [TestNG-test-ParallelTests-1] Log - Entering E-Mail: e2e2_136cf969@example.com
+2026-12-26 15:58:12 INFO  [TestNG-test-ParallelTests-1] Log - Entering Password
+2026-12-26 15:58:12 INFO  [TestNG-test-ParallelTests-1] Log - Setting Newsletter subscription to: false
+2026-12-26 15:58:12 INFO  [TestNG-test-ParallelTests-1] Log - Setting Privacy Policy agreement to: true
+2026-12-26 15:58:12 INFO  [TestNG-test-ParallelTests-1] Log - Submitting registration form
+2026-12-26 15:58:12 INFO  [TestNG-test-ParallelTests-2] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:58:12 INFO  [TestNG-test-ParallelTests-1] Log - Opening My Account dropdown
+2026-12-26 15:58:12 INFO  [TestNG-test-ParallelTests-1] Log - Selecting My Account option: Logout
+2026-12-26 15:58:13 INFO  [TestNG-test-ParallelTests-1] Log - Opening My Account dropdown
+2026-12-26 15:58:13 INFO  [TestNG-test-ParallelTests-1] Log - Selecting My Account option: Login
+2026-12-26 15:58:13 INFO  [TestNG-test-ParallelTests-1] Log - Entering login email: e2e2_136cf969@example.com
+2026-12-26 15:58:13 INFO  [TestNG-test-ParallelTests-1] Log - Entering login password
+2026-12-26 15:58:13 INFO  [TestNG-test-ParallelTests-1] Log - Clicking Login button
+2026-12-26 15:58:13 INFO  [TestNG-test-ParallelTests-1] Log - Searching for product: iPhone
+2026-12-26 15:58:14 INFO  [TestNG-test-ParallelTests-1] Log - Opening product from search results: iPhone
+2026-12-26 15:58:14 INFO  [TestNG-test-ParallelTests-1] Log - Setting product quantity to: 1
+2026-12-26 15:58:14 INFO  [TestNG-test-ParallelTests-1] Log - Clicking Add to Cart on Product Details page
+2026-12-26 15:58:14 INFO  [TestNG-test-ParallelTests-1] Log - Clicking top-bar Shopping Cart link
+2026-12-26 15:58:15 INFO  [TestNG-test-ParallelTests-1] Log - Updating cart quantity for iPhone to 2
+2026-12-26 15:58:15 INFO  [TestNG-test-ParallelTests-1] Log - Clicking top-bar Shopping Cart link
+2026-12-26 15:58:22 INFO  [TestNG-test-ParallelTests-1] Log - Clicking Checkout button on Shopping Cart page
+2026-12-26 15:58:22 INFO  [TestNG-test-ParallelTests-1] Log - Filling logged-in shipping address
+2026-12-26 15:58:22 INFO  [TestNG-test-ParallelTests-1] Log - Selecting Flat Rate Shipping Method
+2026-12-26 15:58:23 INFO  [TestNG-test-ParallelTests-1] Log - Selecting Cash On Delivery Payment Method
+2026-12-26 15:58:23 INFO  [TestNG-test-ParallelTests-1] Log - Confirming order
+]]></system-out>
+  </testcase>
+  <testcase name="verifyE2ELoginUpdateAccountVerifyLogout" classname="com.opencart.tests.EndToEndTest" time="3.313">
+    <system-out><![CDATA[2026-12-26 15:58:24 INFO  [TestNG-test-ParallelTests-1] BaseTest - Closing browser
+2026-12-26 15:58:24 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:58:24 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:58:26 INFO  [TestNG-test-ParallelTests-1] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:58:26 INFO  [TestNG-test-ParallelTests-1] Log - Opening My Account dropdown
+2026-12-26 15:58:26 INFO  [TestNG-test-ParallelTests-1] Log - Selecting My Account option: Register
+2026-12-26 15:58:26 INFO  [TestNG-test-ParallelTests-1] Log - Entering First Name: Lawrence
+2026-12-26 15:58:26 INFO  [TestNG-test-ParallelTests-1] Log - Entering Last Name: Ortiz
+2026-12-26 15:58:26 INFO  [TestNG-test-ParallelTests-1] Log - Entering E-Mail: e2e6_89598702@example.com
+2026-12-26 15:58:26 INFO  [TestNG-test-ParallelTests-1] Log - Entering Password
+2026-12-26 15:58:26 INFO  [TestNG-test-ParallelTests-1] Log - Setting Newsletter subscription to: false
+2026-12-26 15:58:26 INFO  [TestNG-test-ParallelTests-1] Log - Setting Privacy Policy agreement to: true
+2026-12-26 15:58:26 INFO  [TestNG-test-ParallelTests-1] Log - Submitting registration form
+2026-12-26 15:58:27 INFO  [TestNG-test-ParallelTests-1] Log - Clicking Continue on registration success page
+2026-12-26 15:58:27 INFO  [TestNG-test-ParallelTests-1] Log - Navigating to Edit Account Information
+2026-12-26 15:58:27 INFO  [TestNG-test-ParallelTests-1] Log - Updating account info: VerifiedFirst VerifiedLast
+2026-12-26 15:58:27 INFO  [TestNG-test-ParallelTests-1] Log - Opening My Account dropdown
+2026-12-26 15:58:27 INFO  [TestNG-test-ParallelTests-1] Log - Selecting My Account option: Logout
+2026-12-26 15:58:28 INFO  [TestNG-test-ParallelTests-1] Log - Opening My Account dropdown
+2026-12-26 15:58:28 INFO  [TestNG-test-ParallelTests-1] Log - Selecting My Account option: Login
+2026-12-26 15:58:28 INFO  [TestNG-test-ParallelTests-1] Log - Entering login email: e2e6_89598702@example.com
+2026-12-26 15:58:28 INFO  [TestNG-test-ParallelTests-1] Log - Entering login password
+2026-12-26 15:58:28 INFO  [TestNG-test-ParallelTests-1] Log - Clicking Login button
+2026-12-26 15:58:28 INFO  [TestNG-test-ParallelTests-1] Log - Navigating to Edit Account Information
+2026-12-26 15:58:29 INFO  [TestNG-test-ParallelTests-1] Log - Opening My Account dropdown
+2026-12-26 15:58:29 INFO  [TestNG-test-ParallelTests-1] Log - Selecting My Account option: Logout
+]]></system-out>
+  </testcase>
+  <testcase name="verifyE2ELoginWishlistToCartCheckout" classname="com.opencart.tests.EndToEndTest" time="4.778">
+    <system-out><![CDATA[2026-12-26 15:58:29 INFO  [TestNG-test-ParallelTests-1] BaseTest - Closing browser
+2026-12-26 15:58:29 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:58:29 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:58:31 INFO  [TestNG-test-ParallelTests-1] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:58:31 INFO  [TestNG-test-ParallelTests-1] Log - Opening My Account dropdown
+2026-12-26 15:58:31 INFO  [TestNG-test-ParallelTests-1] Log - Selecting My Account option: Register
+2026-12-26 15:58:31 INFO  [TestNG-test-ParallelTests-1] Log - Entering First Name: Eileen
+2026-12-26 15:58:31 INFO  [TestNG-test-ParallelTests-1] Log - Entering Last Name: Ortiz
+2026-12-26 15:58:31 INFO  [TestNG-test-ParallelTests-1] Log - Entering E-Mail: e2e3_de897c21@example.com
+2026-12-26 15:58:31 INFO  [TestNG-test-ParallelTests-1] Log - Entering Password
+2026-12-26 15:58:31 INFO  [TestNG-test-ParallelTests-1] Log - Setting Newsletter subscription to: false
+2026-12-26 15:58:31 INFO  [TestNG-test-ParallelTests-1] Log - Setting Privacy Policy agreement to: true
+2026-12-26 15:58:31 INFO  [TestNG-test-ParallelTests-1] Log - Submitting registration form
+2026-12-26 15:58:32 INFO  [TestNG-test-ParallelTests-1] Log - Searching for product: iPhone
+2026-12-26 15:58:32 INFO  [TestNG-test-ParallelTests-1] Log - Opening product from search results: iPhone
+2026-12-26 15:58:32 INFO  [TestNG-test-ParallelTests-1] Log - Clicking Add to Wish List on Product Details page
+2026-12-26 15:58:33 INFO  [TestNG-test-ParallelTests-1] Log - Clicking top-bar Wish List link
+2026-12-26 15:58:33 INFO  [TestNG-test-ParallelTests-1] Log - Moving product from Wishlist to Cart: iPhone
+2026-12-26 15:58:33 INFO  [TestNG-test-ParallelTests-1] Log - Clicking top-bar Shopping Cart link
+2026-12-26 15:58:33 INFO  [TestNG-test-ParallelTests-1] Log - Clicking Checkout button on Shopping Cart page
+2026-12-26 15:58:34 INFO  [TestNG-test-ParallelTests-1] Log - Filling logged-in shipping address
+2026-12-26 15:58:34 INFO  [TestNG-test-ParallelTests-1] Log - Selecting Flat Rate Shipping Method
+2026-12-26 15:58:35 INFO  [TestNG-test-ParallelTests-1] Log - Selecting Cash On Delivery Payment Method
+2026-12-26 15:58:35 INFO  [TestNG-test-ParallelTests-1] Log - Confirming order
+]]></system-out>
+  </testcase>
+  <testcase name="verifyE2EMultiProductCartTotalsAndClear" classname="com.opencart.tests.EndToEndTest" time="2.678">
+    <system-out><![CDATA[2026-12-26 15:58:35 INFO  [TestNG-test-ParallelTests-1] BaseTest - Closing browser
+2026-12-26 15:58:36 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:58:36 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:58:37 INFO  [TestNG-test-ParallelTests-1] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:58:37 INFO  [TestNG-test-ParallelTests-1] Log - Searching for product: MacBook
+2026-12-26 15:58:38 INFO  [TestNG-test-ParallelTests-1] Log - Opening product from search results: MacBook
+2026-12-26 15:58:38 INFO  [TestNG-test-ParallelTests-1] Log - Setting product quantity to: 1
+2026-12-26 15:58:38 INFO  [TestNG-test-ParallelTests-1] Log - Clicking Add to Cart on Product Details page
+2026-12-26 15:58:38 INFO  [TestNG-test-ParallelTests-1] Log - Searching for product: iPhone
+2026-12-26 15:58:38 INFO  [TestNG-test-ParallelTests-1] Log - Opening product from search results: iPhone
+2026-12-26 15:58:39 INFO  [TestNG-test-ParallelTests-1] Log - Setting product quantity to: 1
+2026-12-26 15:58:39 INFO  [TestNG-test-ParallelTests-1] Log - Clicking Add to Cart on Product Details page
+2026-12-26 15:58:39 INFO  [TestNG-test-ParallelTests-1] Log - Clicking top-bar Shopping Cart link
+2026-12-26 15:58:39 INFO  [TestNG-test-ParallelTests-1] Log - Removing product from cart: MacBook
+2026-12-26 15:58:39 INFO  [TestNG-test-ParallelTests-1] Log - Removing product from cart: iPhone
+]]></system-out>
+  </testcase>
+  <testcase name="verifyE2ERegisterBrowseCartCheckoutLogout" classname="com.opencart.tests.EndToEndTest" time="4.859">
+    <system-out><![CDATA[2026-12-26 15:58:40 INFO  [TestNG-test-ParallelTests-1] BaseTest - Closing browser
+2026-12-26 15:58:40 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:58:40 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:58:42 INFO  [TestNG-test-ParallelTests-1] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:58:42 INFO  [TestNG-test-ParallelTests-1] Log - Opening My Account dropdown
+2026-12-26 15:58:42 INFO  [TestNG-test-ParallelTests-1] Log - Selecting My Account option: Register
+2026-12-26 15:58:42 INFO  [TestNG-test-ParallelTests-1] Log - Entering First Name: Lawrence
+2026-12-26 15:58:42 INFO  [TestNG-test-ParallelTests-1] Log - Entering Last Name: Ross
+2026-12-26 15:58:42 INFO  [TestNG-test-ParallelTests-1] Log - Entering E-Mail: e2e1_9ff8c616@example.com
+2026-12-26 15:58:42 INFO  [TestNG-test-ParallelTests-1] Log - Entering Password
+2026-12-26 15:58:42 INFO  [TestNG-test-ParallelTests-1] Log - Setting Newsletter subscription to: false
+2026-12-26 15:58:42 INFO  [TestNG-test-ParallelTests-1] Log - Setting Privacy Policy agreement to: true
+2026-12-26 15:58:42 INFO  [TestNG-test-ParallelTests-1] Log - Submitting registration form
+2026-12-26 15:58:43 INFO  [TestNG-test-ParallelTests-1] Log - Navigating to direct category: Phones & PDAs
+2026-12-26 15:58:43 INFO  [TestNG-test-ParallelTests-1] Log - Opening product from category listing: iPhone
+2026-12-26 15:58:44 INFO  [TestNG-test-ParallelTests-1] Log - Clicking Add to Cart on Product Details page
+2026-12-26 15:58:44 INFO  [TestNG-test-ParallelTests-1] Log - Clicking top-bar Shopping Cart link
+2026-12-26 15:58:44 INFO  [TestNG-test-ParallelTests-1] Log - Clicking Checkout button on Shopping Cart page
+2026-12-26 15:58:45 INFO  [TestNG-test-ParallelTests-1] Log - Filling logged-in shipping address
+2026-12-26 15:58:45 INFO  [TestNG-test-ParallelTests-1] Log - Selecting Flat Rate Shipping Method
+2026-12-26 15:58:45 INFO  [TestNG-test-ParallelTests-1] Log - Selecting Cash On Delivery Payment Method
+2026-12-26 15:58:46 INFO  [TestNG-test-ParallelTests-1] Log - Confirming order
+2026-12-26 15:58:46 INFO  [TestNG-test-ParallelTests-1] Log - Opening My Account dropdown
+2026-12-26 15:58:46 INFO  [TestNG-test-ParallelTests-1] Log - Selecting My Account option: Logout
+2026-12-26 15:58:46 INFO  [TestNG-test-ParallelTests-1] Log - Opening My Account dropdown
+]]></system-out>
+  </testcase>
+  <testcase name="verifyInvalidLoginScenarios[{scenario=wrong_password, email=pwtest_1797391640970@example.com, password=WrongPassword99!, expectedError=Warning: No match for E-Mail Address and/or Password.}](1)" classname="com.opencart.tests.LoginTest" time="0.786">
+    <system-out><![CDATA[2026-12-26 15:58:47 INFO  [TestNG-test-ParallelTests-1] BaseTest - Closing browser
+2026-12-26 15:58:47 INFO  [TestNG-test-ParallelTests-1] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:58:47 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:58:49 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:58:49 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 15:58:49 INFO  [main] Log - Selecting My Account option: Login
+2026-12-26 15:58:49 INFO  [main] Log - Entering login email: pwtest_1797391640970@example.com
+2026-12-26 15:58:49 INFO  [main] Log - Entering login password
+2026-12-26 15:58:49 INFO  [main] Log - Clicking Login button
+]]></system-out>
+  </testcase>
+  <testcase name="verifyInvalidLoginScenarios[{scenario=invalid_email_valid_pass, email=invalid_email_only, password=TestPassword123!, expectedError=Warning: No match for E-Mail Address and/or Password.}](2)" classname="com.opencart.tests.LoginTest" time="0.732">
+    <system-out><![CDATA[2026-12-26 15:58:50 INFO  [main] BaseTest - Closing browser
+2026-12-26 15:58:50 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:58:50 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:58:51 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:58:51 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 15:58:52 INFO  [main] Log - Selecting My Account option: Login
+2026-12-26 15:58:52 INFO  [main] Log - Entering login email: invalid_email_only
+2026-12-26 15:58:52 INFO  [main] Log - Entering login password
+2026-12-26 15:58:52 INFO  [main] Log - Clicking Login button
+]]></system-out>
+  </testcase>
+  <testcase name="verifyInvalidLoginScenarios[{scenario=both_invalid, email=bad_user_abc, password=BadPass!99, expectedError=Warning: No match for E-Mail Address and/or Password.}](3)" classname="com.opencart.tests.LoginTest" time="0.801">
+    <system-out><![CDATA[2026-12-26 15:58:52 INFO  [main] BaseTest - Closing browser
+2026-12-26 15:58:52 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:58:52 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:58:54 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:58:54 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 15:58:54 INFO  [main] Log - Selecting My Account option: Login
+2026-12-26 15:58:54 INFO  [main] Log - Entering login email: bad_user_abc
+2026-12-26 15:58:54 INFO  [main] Log - Entering login password
+2026-12-26 15:58:54 INFO  [main] Log - Clicking Login button
+]]></system-out>
+  </testcase>
+  <testcase name="verifyInvalidLoginScenarios[{scenario=unregistered_email, email=nobody_998877@example.com, password=TestPassword123!, expectedError=Warning: No match for E-Mail Address and/or Password.}](4)" classname="com.opencart.tests.LoginTest" time="0.739">
+    <system-out><![CDATA[2026-12-26 15:58:55 INFO  [main] BaseTest - Closing browser
+2026-12-26 15:58:55 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:58:55 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:58:56 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:58:56 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 15:58:57 INFO  [main] Log - Selecting My Account option: Login
+2026-12-26 15:58:57 INFO  [main] Log - Entering login email: nobody_998877@example.com
+2026-12-26 15:58:57 INFO  [main] Log - Entering login password
+2026-12-26 15:58:57 INFO  [main] Log - Clicking Login button
+]]></system-out>
+  </testcase>
+  <testcase name="verifyInvalidLoginScenarios[{scenario=empty_credentials, email=, password=, expectedError=Warning: No match for E-Mail Address and/or Password.}](5)" classname="com.opencart.tests.LoginTest" time="0.744">
+    <system-out><![CDATA[2026-12-26 15:58:57 INFO  [main] BaseTest - Closing browser
+2026-12-26 15:58:57 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:58:57 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:58:59 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:58:59 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 15:58:59 INFO  [main] Log - Selecting My Account option: Login
+2026-12-26 15:58:59 INFO  [main] Log - Entering login email: 
+2026-12-26 15:58:59 INFO  [main] Log - Entering login password
+2026-12-26 15:58:59 INFO  [main] Log - Clicking Login button
+]]></system-out>
+  </testcase>
+  <testcase name="verifyPasswordFieldIsMasked" classname="com.opencart.tests.LoginTest" time="0.533">
+    <system-out><![CDATA[2026-12-26 15:59:00 INFO  [main] BaseTest - Closing browser
+2026-12-26 15:59:00 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:59:00 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:59:01 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:59:01 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 15:59:02 INFO  [main] Log - Selecting My Account option: Login
+]]></system-out>
+  </testcase>
+  <testcase name="verifyRepeatedInvalidLoginSafetyCheck" classname="com.opencart.tests.LoginTest" time="3.592">
+    <system-out><![CDATA[2026-12-26 15:59:02 INFO  [main] BaseTest - Closing browser
+2026-12-26 15:59:02 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:59:02 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:59:04 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:59:04 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 15:59:04 INFO  [main] Log - Selecting My Account option: Register
+2026-12-26 15:59:04 INFO  [main] Log - Entering First Name: Lock
+2026-12-26 15:59:04 INFO  [main] Log - Entering Last Name: Test
+2026-12-26 15:59:04 INFO  [main] Log - Entering E-Mail: lockchk_ea975619@example.com
+2026-12-26 15:59:04 INFO  [main] Log - Entering Password
+2026-12-26 15:59:04 INFO  [main] Log - Setting Newsletter subscription to: false
+2026-12-26 15:59:04 INFO  [main] Log - Setting Privacy Policy agreement to: true
+2026-12-26 15:59:04 INFO  [main] Log - Submitting registration form
+2026-12-26 15:59:05 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 15:59:05 INFO  [main] Log - Selecting My Account option: Logout
+2026-12-26 15:59:05 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 15:59:05 INFO  [main] Log - Selecting My Account option: Login
+2026-12-26 15:59:05 INFO  [main] Log - Entering login email: lockchk_ea975619@example.com
+2026-12-26 15:59:05 INFO  [main] Log - Entering login password
+2026-12-26 15:59:05 INFO  [main] Log - Clicking Login button
+2026-12-26 15:59:06 INFO  [main] Log - Entering login email: lockchk_ea975619@example.com
+2026-12-26 15:59:06 INFO  [main] Log - Entering login password
+2026-12-26 15:59:06 INFO  [main] Log - Clicking Login button
+2026-12-26 15:59:06 INFO  [main] Log - Entering login email: lockchk_ea975619@example.com
+2026-12-26 15:59:06 INFO  [main] Log - Entering login password
+2026-12-26 15:59:06 INFO  [main] Log - Clicking Login button
+2026-12-26 15:59:06 INFO  [main] Log - Entering login email: lockchk_ea975619@example.com
+2026-12-26 15:59:06 INFO  [main] Log - Entering login password
+2026-12-26 15:59:06 INFO  [main] Log - Clicking Login button
+2026-12-26 15:59:07 INFO  [main] Log - Entering login email: lockchk_ea975619@example.com
+2026-12-26 15:59:07 INFO  [main] Log - Entering login password
+2026-12-26 15:59:07 INFO  [main] Log - Clicking Login button
+2026-12-26 15:59:07 INFO  [main] Log - Entering login email: lockchk_ea975619@example.com
+2026-12-26 15:59:07 INFO  [main] Log - Entering login password
+2026-12-26 15:59:07 INFO  [main] Log - Clicking Login button
+]]></system-out>
+  </testcase>
+  <testcase name="verifyValidLogin[pwtest_1797391640970@example.com, TestPassword123!](1)" classname="com.opencart.tests.LoginTest" time="1.099">
+    <system-out><![CDATA[2026-12-26 15:59:07 INFO  [main] BaseTest - Closing browser
+2026-12-26 15:59:08 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:59:08 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:59:09 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:59:09 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 15:59:09 INFO  [main] Log - Selecting My Account option: Login
+2026-12-26 15:59:10 INFO  [main] Log - Entering login email: pwtest_1797391640970@example.com
+2026-12-26 15:59:10 INFO  [main] Log - Entering login password
+2026-12-26 15:59:10 INFO  [main] Log - Clicking Login button
+2026-12-26 15:59:10 INFO  [main] Log - Opening My Account dropdown
+]]></system-out>
+  </testcase>
+  <testcase name="verifyProtectedPagesRedirectAfterLogout[pwtest_1797391640970@example.com, TestPassword123!](1)" classname="com.opencart.tests.LogoutTest" time="2.398">
+    <system-out><![CDATA[2026-12-26 15:59:10 INFO  [main] BaseTest - Closing browser
+2026-12-26 15:59:10 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:59:10 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:59:12 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:59:12 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 15:59:12 INFO  [main] Log - Selecting My Account option: Login
+2026-12-26 15:59:13 INFO  [main] Log - Entering login email: pwtest_1797391640970@example.com
+2026-12-26 15:59:13 INFO  [main] Log - Entering login password
+2026-12-26 15:59:13 INFO  [main] Log - Clicking Login button
+2026-12-26 15:59:13 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 15:59:13 INFO  [main] Log - Selecting My Account option: Logout
+]]></system-out>
+  </testcase>
+  <testcase name="verifySessionRequiresCustomerToken[pwtest_1797391640970@example.com, TestPassword123!](1)" classname="com.opencart.tests.LogoutTest" time="1.1">
+    <system-out><![CDATA[2026-12-26 15:59:14 INFO  [main] BaseTest - Closing browser
+2026-12-26 15:59:15 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:59:15 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:59:16 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:59:16 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 15:59:16 INFO  [main] Log - Selecting My Account option: Login
+2026-12-26 15:59:17 INFO  [main] Log - Entering login email: pwtest_1797391640970@example.com
+2026-12-26 15:59:17 INFO  [main] Log - Entering login password
+2026-12-26 15:59:17 INFO  [main] Log - Clicking Login button
+]]></system-out>
+  </testcase>
+  <testcase name="verifySuccessfulLogoutAndContinueHome[pwtest_1797391640970@example.com, TestPassword123!](1)" classname="com.opencart.tests.LogoutTest" time="1.603">
+    <system-out><![CDATA[2026-12-26 15:59:17 INFO  [main] BaseTest - Closing browser
+2026-12-26 15:59:18 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:59:18 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:59:19 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:59:19 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 15:59:19 INFO  [main] Log - Selecting My Account option: Login
+2026-12-26 15:59:20 INFO  [main] Log - Entering login email: pwtest_1797391640970@example.com
+2026-12-26 15:59:20 INFO  [main] Log - Entering login password
+2026-12-26 15:59:20 INFO  [main] Log - Clicking Login button
+2026-12-26 15:59:20 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 15:59:20 INFO  [main] Log - Selecting My Account option: Logout
+2026-12-26 15:59:20 INFO  [main] Log - Clicking Continue on Account Logout page
+2026-12-26 15:59:21 INFO  [main] Log - Opening My Account dropdown
+]]></system-out>
+  </testcase>
+  <testcase name="verifyAddingSameProductIncrementsQuantity" classname="com.opencart.tests.ShoppingCartTest" time="2.281">
+    <system-out><![CDATA[2026-12-26 15:59:21 INFO  [main] BaseTest - Closing browser
+2026-12-26 15:59:21 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:59:21 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:59:22 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:59:22 INFO  [main] Log - Searching for product: MacBook
+2026-12-26 15:59:23 INFO  [main] Log - Opening product from search results: MacBook
+2026-12-26 15:59:23 INFO  [main] Log - Setting product quantity to: 1
+2026-12-26 15:59:23 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-26 15:59:24 INFO  [main] Log - Searching for product: MacBook
+2026-12-26 15:59:24 INFO  [main] Log - Opening product from search results: MacBook
+2026-12-26 15:59:24 INFO  [main] Log - Setting product quantity to: 1
+2026-12-26 15:59:24 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-26 15:59:24 INFO  [main] Log - Clicking top-bar Shopping Cart link
+]]></system-out>
+  </testcase>
+  <testcase name="verifyCartNavigationAndPersistence[pwtest_1797391640970@example.com, TestPassword123!](1)" classname="com.opencart.tests.ShoppingCartTest" time="4.178">
+    <system-out><![CDATA[2026-12-26 15:59:25 INFO  [main] BaseTest - Closing browser
+2026-12-26 15:59:25 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:59:25 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:59:26 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:59:26 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 15:59:27 INFO  [main] Log - Selecting My Account option: Login
+2026-12-26 15:59:27 INFO  [main] Log - Entering login email: pwtest_1797391640970@example.com
+2026-12-26 15:59:27 INFO  [main] Log - Entering login password
+2026-12-26 15:59:27 INFO  [main] Log - Clicking Login button
+2026-12-26 15:59:27 INFO  [main] Log - Clicking top-bar Shopping Cart link
+2026-12-26 15:59:28 INFO  [main] Log - Searching for product: MacBook
+2026-12-26 15:59:28 INFO  [main] Log - Opening product from search results: MacBook
+2026-12-26 15:59:28 INFO  [main] Log - Setting product quantity to: 1
+2026-12-26 15:59:28 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-26 15:59:29 INFO  [main] Log - Clicking top-bar Shopping Cart link
+2026-12-26 15:59:29 INFO  [main] Log - Clicking top-bar Shopping Cart link
+2026-12-26 15:59:30 INFO  [main] Log - Clicking Checkout button on Shopping Cart page
+2026-12-26 15:59:30 INFO  [main] Log - Clicking top-bar Shopping Cart link
+2026-12-26 15:59:30 INFO  [main] Log - Removing product from cart: MacBook
+]]></system-out>
+  </testcase>
+  <testcase name="verifyInvalidCouponAndVoucherCodes[{scenario=invalid_coupon, type=COUPON, code=INVALID99, expectedResult=DANGER, expectedMessage=Warning: Coupon is either invalid, expired or reached its usage limit!}](1)" classname="com.opencart.tests.ShoppingCartTest" time="1.525">
+    <system-out><![CDATA[2026-12-26 15:59:31 INFO  [main] BaseTest - Closing browser
+2026-12-26 15:59:31 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:59:31 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:59:32 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:59:32 INFO  [main] Log - Searching for product: MacBook
+2026-12-26 15:59:33 INFO  [main] Log - Opening product from search results: MacBook
+2026-12-26 15:59:33 INFO  [main] Log - Setting product quantity to: 1
+2026-12-26 15:59:33 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-26 15:59:33 INFO  [main] Log - Clicking top-bar Shopping Cart link
+2026-12-26 15:59:34 INFO  [main] Log - Applying coupon code: INVALID99
+]]></system-out>
+  </testcase>
+  <testcase name="verifyInvalidCouponAndVoucherCodes[{scenario=empty_coupon, type=COUPON, code=, expectedResult=SUCCESS, expectedMessage=Success: Your coupon discount has been removed!}](2)" classname="com.opencart.tests.ShoppingCartTest" time="1.519">
+    <system-out><![CDATA[2026-12-26 15:59:34 INFO  [main] BaseTest - Closing browser
+2026-12-26 15:59:34 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:59:34 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:59:36 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:59:36 INFO  [main] Log - Searching for product: MacBook
+2026-12-26 15:59:36 INFO  [main] Log - Opening product from search results: MacBook
+2026-12-26 15:59:36 INFO  [main] Log - Setting product quantity to: 1
+2026-12-26 15:59:36 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-26 15:59:37 INFO  [main] Log - Clicking top-bar Shopping Cart link
+2026-12-26 15:59:37 INFO  [main] Log - Applying coupon code: 
+]]></system-out>
+  </testcase>
+  <testcase name="verifyInvalidCouponAndVoucherCodes[{scenario=invalid_voucher, type=VOUCHER, code=VOUCH99, expectedResult=DANGER, expectedMessage=Warning: Gift Certificate is either invalid or the balance has been used up!}](3)" classname="com.opencart.tests.ShoppingCartTest" time="1.943">
+    <system-out><![CDATA[2026-12-26 15:59:37 INFO  [main] BaseTest - Closing browser
+2026-12-26 15:59:37 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:59:37 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:59:39 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:59:39 INFO  [main] Log - Searching for product: MacBook
+2026-12-26 15:59:39 INFO  [main] Log - Opening product from search results: MacBook
+2026-12-26 15:59:40 INFO  [main] Log - Setting product quantity to: 1
+2026-12-26 15:59:40 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-26 15:59:40 INFO  [main] Log - Clicking top-bar Shopping Cart link
+2026-12-26 15:59:41 INFO  [main] Log - Applying gift certificate code: VOUCH99
+]]></system-out>
+  </testcase>
+  <testcase name="verifyInvalidCouponAndVoucherCodes[{scenario=empty_voucher, type=VOUCHER, code=, expectedResult=SUCCESS, expectedMessage=Success: Your gift certificate discount has been removed!}](4)" classname="com.opencart.tests.ShoppingCartTest" time="1.543">
+    <system-out><![CDATA[2026-12-26 15:59:41 INFO  [main] BaseTest - Closing browser
+2026-12-26 15:59:41 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:59:41 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:59:43 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:59:43 INFO  [main] Log - Searching for product: MacBook
+2026-12-26 15:59:43 INFO  [main] Log - Opening product from search results: MacBook
+2026-12-26 15:59:43 INFO  [main] Log - Setting product quantity to: 1
+2026-12-26 15:59:43 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-26 15:59:44 INFO  [main] Log - Clicking top-bar Shopping Cart link
+2026-12-26 15:59:44 INFO  [main] Log - Applying gift certificate code: 
+]]></system-out>
+  </testcase>
+  <testcase name="verifyInvalidQuantityUpdateRemovesItem" classname="com.opencart.tests.ShoppingCartTest" time="5.634">
+    <system-out><![CDATA[2026-12-26 15:59:44 INFO  [main] BaseTest - Closing browser
+2026-12-26 15:59:44 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:59:44 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:59:46 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:59:46 INFO  [main] Log - Clicking store logo to navigate to Home page
+2026-12-26 15:59:46 INFO  [main] Log - Searching for product: MacBook
+2026-12-26 15:59:47 INFO  [main] Log - Opening product from search results: MacBook
+2026-12-26 15:59:47 INFO  [main] Log - Setting product quantity to: 1
+2026-12-26 15:59:47 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-26 15:59:47 INFO  [main] Log - Clicking top-bar Shopping Cart link
+2026-12-26 15:59:48 INFO  [main] Log - Submitting raw cart quantity '0' for MacBook
+2026-12-26 15:59:48 INFO  [main] Log - Clicking store logo to navigate to Home page
+2026-12-26 15:59:48 INFO  [main] Log - Searching for product: MacBook
+2026-12-26 15:59:49 INFO  [main] Log - Opening product from search results: MacBook
+2026-12-26 15:59:49 INFO  [main] Log - Setting product quantity to: 1
+2026-12-26 15:59:49 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-26 15:59:49 INFO  [main] Log - Clicking top-bar Shopping Cart link
+2026-12-26 15:59:49 INFO  [main] Log - Submitting raw cart quantity '-1' for MacBook
+2026-12-26 15:59:50 INFO  [main] Log - Clicking store logo to navigate to Home page
+2026-12-26 15:59:50 INFO  [main] Log - Searching for product: MacBook
+2026-12-26 15:59:50 INFO  [main] Log - Opening product from search results: MacBook
+2026-12-26 15:59:51 INFO  [main] Log - Setting product quantity to: 1
+2026-12-26 15:59:51 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-26 15:59:51 INFO  [main] Log - Clicking top-bar Shopping Cart link
+2026-12-26 15:59:51 INFO  [main] Log - Submitting raw cart quantity 'abc' for MacBook
+]]></system-out>
+  </testcase>
+  <testcase name="verifyMiniCartDropdownAndRemove" classname="com.opencart.tests.ShoppingCartTest" time="1.323">
+    <system-out><![CDATA[2026-12-26 15:59:52 INFO  [main] BaseTest - Closing browser
+2026-12-26 15:59:52 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:59:52 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:59:53 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:59:53 INFO  [main] Log - Searching for product: MacBook
+2026-12-26 15:59:54 INFO  [main] Log - Opening product from search results: MacBook
+2026-12-26 15:59:54 INFO  [main] Log - Setting product quantity to: 1
+2026-12-26 15:59:54 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-26 15:59:54 INFO  [main] Log - Opening header mini-cart dropdown
+2026-12-26 15:59:54 INFO  [main] Log - Removing item from mini-cart: MacBook
+]]></system-out>
+  </testcase>
+  <testcase name="verifyOutOfStockQuantityWarning" classname="com.opencart.tests.ShoppingCartTest" time="1.291">
+    <system-out><![CDATA[2026-12-26 15:59:55 INFO  [main] BaseTest - Closing browser
+2026-12-26 15:59:55 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:59:55 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:59:56 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:59:56 INFO  [main] Log - Searching for product: MacBook
+2026-12-26 15:59:57 INFO  [main] Log - Opening product from search results: MacBook
+2026-12-26 15:59:57 INFO  [main] Log - Setting product quantity to: 99999
+2026-12-26 15:59:57 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-26 15:59:57 INFO  [main] Log - Clicking top-bar Shopping Cart link
+]]></system-out>
+  </testcase>
+  <testcase name="verifyRemoveIndividualAndAllProducts" classname="com.opencart.tests.ShoppingCartTest" time="2.766">
+    <system-out><![CDATA[2026-12-26 15:59:58 INFO  [main] BaseTest - Closing browser
+2026-12-26 15:59:58 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:59:58 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:59:59 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:59:59 INFO  [main] Log - Searching for product: MacBook
+2026-12-26 16:00:00 INFO  [main] Log - Opening product from search results: MacBook
+2026-12-26 16:00:00 INFO  [main] Log - Setting product quantity to: 1
+2026-12-26 16:00:00 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-26 16:00:00 INFO  [main] Log - Searching for product: iPhone
+2026-12-26 16:00:01 INFO  [main] Log - Opening product from search results: iPhone
+2026-12-26 16:00:01 INFO  [main] Log - Setting product quantity to: 1
+2026-12-26 16:00:01 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-26 16:00:01 INFO  [main] Log - Clicking top-bar Shopping Cart link
+2026-12-26 16:00:01 INFO  [main] Log - Removing product from cart: iPhone
+2026-12-26 16:00:02 INFO  [main] Log - Removing product from cart: MacBook
+]]></system-out>
+  </testcase>
+  <testcase name="verifySingleAndMultipleProductsWithMapParity" classname="com.opencart.tests.ShoppingCartTest" time="2.317">
+    <system-out><![CDATA[2026-12-26 16:00:02 INFO  [main] BaseTest - Closing browser
+2026-12-26 16:00:02 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 16:00:02 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 16:00:04 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 16:00:04 INFO  [main] Log - Searching for product: MacBook
+2026-12-26 16:00:04 INFO  [main] Log - Opening product from search results: MacBook
+2026-12-26 16:00:05 INFO  [main] Log - Setting product quantity to: 1
+2026-12-26 16:00:05 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-26 16:00:05 INFO  [main] Log - Searching for product: iPhone
+2026-12-26 16:00:05 INFO  [main] Log - Opening product from search results: iPhone
+2026-12-26 16:00:06 INFO  [main] Log - Setting product quantity to: 2
+2026-12-26 16:00:06 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-26 16:00:06 INFO  [main] Log - Clicking top-bar Shopping Cart link
+]]></system-out>
+  </testcase>
+  <testcase name="verifyUpdateQuantityAndTotalsCalculation[{scenario=macbook_cart_flow, productName=MacBook, initialQty=2, updatedQty=3, expectedBrand=Apple, expectedCode=Product 16, expectedAvailability=In Stock, expectedPrice=$602.00}](1)" classname="com.opencart.tests.ShoppingCartTest" time="1.539">
+    <system-out><![CDATA[2026-12-26 16:00:06 INFO  [main] BaseTest - Closing browser
+2026-12-26 16:00:06 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 16:00:06 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 16:00:08 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 16:00:08 INFO  [main] Log - Searching for product: MacBook
+2026-12-26 16:00:08 INFO  [main] Log - Opening product from search results: MacBook
+2026-12-26 16:00:09 INFO  [main] Log - Setting product quantity to: 2
+2026-12-26 16:00:09 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-26 16:00:09 INFO  [main] Log - Clicking top-bar Shopping Cart link
+2026-12-26 16:00:09 INFO  [main] Log - Updating cart quantity for MacBook to 3
+]]></system-out>
+  </testcase>
+  <testcase name="verifyUpdateQuantityAndTotalsCalculation[{scenario=iphone_cart_flow, productName=iPhone, initialQty=1, updatedQty=2, expectedBrand=, expectedCode=, expectedAvailability=In Stock, expectedPrice=$123.20}](2)" classname="com.opencart.tests.ShoppingCartTest" time="1.795">
+    <system-out><![CDATA[2026-12-26 16:00:09 INFO  [main] BaseTest - Closing browser
+2026-12-26 16:00:10 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 16:00:10 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 16:00:11 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 16:00:11 INFO  [main] Log - Searching for product: iPhone
+2026-12-26 16:00:12 INFO  [main] Log - Opening product from search results: iPhone
+2026-12-26 16:00:12 INFO  [main] Log - Setting product quantity to: 1
+2026-12-26 16:00:12 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-26 16:00:12 INFO  [main] Log - Clicking top-bar Shopping Cart link
+2026-12-26 16:00:13 INFO  [main] Log - Updating cart quantity for iPhone to 2
+]]></system-out>
+  </testcase>
+  <testcase name="verifyGuestWishlistPromptAndLoginRedirect" classname="com.opencart.tests.WishlistTest" time="6.908">
+    <system-out><![CDATA[2026-12-26 16:00:13 INFO  [main] BaseTest - Closing browser
+2026-12-26 16:00:13 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 16:00:13 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 16:00:15 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 16:00:15 INFO  [main] Log - Clicking Add to Wish List on featured card: MacBook
+2026-12-26 16:00:15 INFO  [main] Log - Clicking top-bar Wish List link
+]]></system-out>
+  </testcase>
+  <testcase name="verifyWishlistMultipleAndDuplicateHandling[pwtest_1797391640970@example.com, TestPassword123!](1)" classname="com.opencart.tests.WishlistTest" time="4.374">
+    <system-out><![CDATA[2026-12-26 16:00:22 INFO  [main] BaseTest - Closing browser
+2026-12-26 16:00:22 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 16:00:22 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 16:00:23 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 16:00:23 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 16:00:24 INFO  [main] Log - Selecting My Account option: Login
+2026-12-26 16:00:24 INFO  [main] Log - Entering login email: pwtest_1797391640970@example.com
+2026-12-26 16:00:24 INFO  [main] Log - Entering login password
+2026-12-26 16:00:24 INFO  [main] Log - Clicking Login button
+2026-12-26 16:00:24 INFO  [main] Log - Clicking top-bar Wish List link
+2026-12-26 16:00:24 INFO  [main] Log - Clicking top-bar Shopping Cart link
+2026-12-26 16:00:25 INFO  [main] Log - Searching for product: MacBook
+2026-12-26 16:00:25 INFO  [main] Log - Opening product from search results: MacBook
+2026-12-26 16:00:25 INFO  [main] Log - Clicking Add to Wish List on Product Details page
+2026-12-26 16:00:25 INFO  [main] Log - Searching for product: MacBook
+2026-12-26 16:00:26 INFO  [main] Log - Opening product from search results: MacBook
+2026-12-26 16:00:26 INFO  [main] Log - Clicking Add to Wish List on Product Details page
+2026-12-26 16:00:26 INFO  [main] Log - Searching for product: iPhone
+2026-12-26 16:00:26 INFO  [main] Log - Opening product from search results: iPhone
+2026-12-26 16:00:27 INFO  [main] Log - Clicking Add to Wish List on Product Details page
+2026-12-26 16:00:27 INFO  [main] Log - Clicking top-bar Wish List link
+2026-12-26 16:00:27 INFO  [main] Log - Removing product from Wishlist: MacBook
+2026-12-26 16:00:27 INFO  [main] Log - Removing product from Wishlist: iPhone
+]]></system-out>
+  </testcase>
+  <testcase name="verifyWishlistPersistenceMoveToCartAndEmptyState[pwtest_1797391640970@example.com, TestPassword123!](1)" classname="com.opencart.tests.WishlistTest" time="9.918">
+    <system-out><![CDATA[2026-12-26 16:00:28 INFO  [main] BaseTest - Closing browser
+2026-12-26 16:00:28 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 16:00:28 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 16:00:29 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 16:00:29 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 16:00:30 INFO  [main] Log - Selecting My Account option: Login
+2026-12-26 16:00:30 INFO  [main] Log - Entering login email: pwtest_1797391640970@example.com
+2026-12-26 16:00:30 INFO  [main] Log - Entering login password
+2026-12-26 16:00:30 INFO  [main] Log - Clicking Login button
+2026-12-26 16:00:30 INFO  [main] Log - Clicking top-bar Wish List link
+2026-12-26 16:00:30 INFO  [main] Log - Clicking top-bar Shopping Cart link
+2026-12-26 16:00:31 INFO  [main] Log - Searching for product: MacBook
+2026-12-26 16:00:31 INFO  [main] Log - Opening product from search results: MacBook
+2026-12-26 16:00:31 INFO  [main] Log - Clicking Add to Wish List on Product Details page
+2026-12-26 16:00:32 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 16:00:32 INFO  [main] Log - Selecting My Account option: Logout
+2026-12-26 16:00:32 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 16:00:32 INFO  [main] Log - Selecting My Account option: Login
+2026-12-26 16:00:32 INFO  [main] Log - Entering login email: pwtest_1797391640970@example.com
+2026-12-26 16:00:32 INFO  [main] Log - Entering login password
+2026-12-26 16:00:32 INFO  [main] Log - Clicking Login button
+2026-12-26 16:00:32 INFO  [main] Log - Clicking top-bar Wish List link
+2026-12-26 16:00:33 INFO  [main] Log - Moving product from Wishlist to Cart: MacBook
+2026-12-26 16:00:33 INFO  [main] Log - Removing product from Wishlist: MacBook
+2026-12-26 16:00:33 INFO  [main] Log - Clicking top-bar Shopping Cart link
+2026-12-26 16:00:39 INFO  [main] Log - Removing product from cart: MacBook
+]]></system-out>
+  </testcase>
+  <testcase name="verifyAccountDashboardAndSubpageLinks[pwtest_1797391640970@example.com, TestPassword123!](1)" classname="com.opencart.tests.MyAccountTest" time="0.942">
+    <system-out><![CDATA[2026-12-26 16:00:39 INFO  [main] BaseTest - Closing browser
+2026-12-26 16:00:40 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 16:00:40 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 16:00:41 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 16:00:41 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 16:00:42 INFO  [main] Log - Selecting My Account option: Login
+2026-12-26 16:00:42 INFO  [main] Log - Entering login email: pwtest_1797391640970@example.com
+2026-12-26 16:00:42 INFO  [main] Log - Entering login password
+2026-12-26 16:00:42 INFO  [main] Log - Clicking Login button
+]]></system-out>
+  </testcase>
+  <testcase name="verifyChangePasswordAndRelogin" classname="com.opencart.tests.MyAccountTest" time="3.058">
+    <system-out><![CDATA[2026-12-26 16:00:42 INFO  [main] BaseTest - Closing browser
+2026-12-26 16:00:43 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 16:00:43 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 16:00:44 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 16:00:44 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 16:00:44 INFO  [main] Log - Selecting My Account option: Register
+2026-12-26 16:00:45 INFO  [main] Log - Entering First Name: Lawrence
+2026-12-26 16:00:45 INFO  [main] Log - Entering Last Name: Chandler
+2026-12-26 16:00:45 INFO  [main] Log - Entering E-Mail: chgpwd_42f768e8@example.com
+2026-12-26 16:00:45 INFO  [main] Log - Entering Password
+2026-12-26 16:00:45 INFO  [main] Log - Setting Newsletter subscription to: false
+2026-12-26 16:00:45 INFO  [main] Log - Setting Privacy Policy agreement to: true
+2026-12-26 16:00:45 INFO  [main] Log - Submitting registration form
+2026-12-26 16:00:45 INFO  [main] Log - Clicking Continue on registration success page
+2026-12-26 16:00:45 INFO  [main] Log - Navigating to Change Password
+2026-12-26 16:00:46 INFO  [main] Log - Submitting password change form
+2026-12-26 16:00:46 INFO  [main] Log - Submitting password change form
+2026-12-26 16:00:46 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 16:00:46 INFO  [main] Log - Selecting My Account option: Logout
+2026-12-26 16:00:46 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 16:00:46 INFO  [main] Log - Selecting My Account option: Login
+2026-12-26 16:00:47 INFO  [main] Log - Entering login email: chgpwd_42f768e8@example.com
+2026-12-26 16:00:47 INFO  [main] Log - Entering login password
+2026-12-26 16:00:47 INFO  [main] Log - Clicking Login button
+]]></system-out>
+  </testcase>
+  <testcase name="verifyEditAccountPositiveAndValidation" classname="com.opencart.tests.MyAccountTest" time="2.147">
+    <system-out><![CDATA[2026-12-26 16:00:47 INFO  [main] BaseTest - Closing browser
+2026-12-26 16:00:47 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 16:00:47 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 16:00:49 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 16:00:49 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 16:00:49 INFO  [main] Log - Selecting My Account option: Register
+2026-12-26 16:00:49 INFO  [main] Log - Entering First Name: Morgan
+2026-12-26 16:00:49 INFO  [main] Log - Entering Last Name: Hess
+2026-12-26 16:00:49 INFO  [main] Log - Entering E-Mail: editacc_1a9b41a3@example.com
+2026-12-26 16:00:49 INFO  [main] Log - Entering Password
+2026-12-26 16:00:50 INFO  [main] Log - Setting Newsletter subscription to: false
+2026-12-26 16:00:50 INFO  [main] Log - Setting Privacy Policy agreement to: true
+2026-12-26 16:00:50 INFO  [main] Log - Submitting registration form
+2026-12-26 16:00:50 INFO  [main] Log - Clicking Continue on registration success page
+2026-12-26 16:00:50 INFO  [main] Log - Navigating to Edit Account Information
+2026-12-26 16:00:51 INFO  [main] Log - Updating account info:  
+2026-12-26 16:00:51 INFO  [main] Log - Updating account info: UpdatedFirst UpdatedLast
+]]></system-out>
+  </testcase>
+  <testcase name="verifyNewsletterSubscriptionToggle" classname="com.opencart.tests.MyAccountTest" time="2.556">
+    <system-out><![CDATA[2026-12-26 16:00:51 INFO  [main] BaseTest - Closing browser
+2026-12-26 16:00:52 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 16:00:52 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 16:00:53 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 16:00:53 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 16:00:53 INFO  [main] Log - Selecting My Account option: Register
+2026-12-26 16:00:53 INFO  [main] Log - Entering First Name: Santino
+2026-12-26 16:00:54 INFO  [main] Log - Entering Last Name: Buckley
+2026-12-26 16:00:54 INFO  [main] Log - Entering E-Mail: news_99efcd54@example.com
+2026-12-26 16:00:54 INFO  [main] Log - Entering Password
+2026-12-26 16:00:54 INFO  [main] Log - Setting Newsletter subscription to: false
+2026-12-26 16:00:54 INFO  [main] Log - Setting Privacy Policy agreement to: true
+2026-12-26 16:00:54 INFO  [main] Log - Submitting registration form
+2026-12-26 16:00:54 INFO  [main] Log - Clicking Continue on registration success page
+2026-12-26 16:00:54 INFO  [main] Log - Navigating to Newsletter Subscription
+2026-12-26 16:00:55 INFO  [main] Log - Setting newsletter subscription to: true
+2026-12-26 16:00:55 INFO  [main] Log - Navigating to Newsletter Subscription
+2026-12-26 16:00:55 INFO  [main] Log - Setting newsletter subscription to: false
+]]></system-out>
+  </testcase>
+  <testcase name="verifyOrderHistoryAndOrderDetails" classname="com.opencart.tests.MyAccountTest" time="5.313">
+    <system-out><![CDATA[2026-12-26 16:00:56 INFO  [main] BaseTest - Closing browser
+2026-12-26 16:00:56 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 16:00:56 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 16:00:57 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 16:00:57 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 16:00:57 INFO  [main] Log - Selecting My Account option: Register
+2026-12-26 16:00:58 INFO  [main] Log - Entering First Name: Murphy
+2026-12-26 16:00:58 INFO  [main] Log - Entering Last Name: Mays
+2026-12-26 16:00:58 INFO  [main] Log - Entering E-Mail: ordhist_3a92f12a@example.com
+2026-12-26 16:00:58 INFO  [main] Log - Entering Password
+2026-12-26 16:00:58 INFO  [main] Log - Setting Newsletter subscription to: false
+2026-12-26 16:00:58 INFO  [main] Log - Setting Privacy Policy agreement to: true
+2026-12-26 16:00:58 INFO  [main] Log - Submitting registration form
+2026-12-26 16:00:58 INFO  [main] Log - Searching for product: iPhone
+2026-12-26 16:00:59 INFO  [main] Log - Opening product from search results: iPhone
+2026-12-26 16:00:59 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-26 16:00:59 INFO  [main] Log - Clicking top-bar Shopping Cart link
+2026-12-26 16:01:00 INFO  [main] Log - Clicking Checkout button on Shopping Cart page
+2026-12-26 16:01:00 INFO  [main] Log - Filling logged-in shipping address
+2026-12-26 16:01:01 INFO  [main] Log - Selecting Flat Rate Shipping Method
+2026-12-26 16:01:01 INFO  [main] Log - Selecting Cash On Delivery Payment Method
+2026-12-26 16:01:01 INFO  [main] Log - Confirming order
+2026-12-26 16:01:02 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 16:01:02 INFO  [main] Log - Selecting My Account option: My Account
+2026-12-26 16:01:02 INFO  [main] Log - Navigating to Order History
+2026-12-26 16:01:02 INFO  [main] Log - Clicking View button on latest order
+]]></system-out>
+  </testcase>
+  <testcase name="verifySecondaryAccountSubpages[pwtest_1797391640970@example.com, TestPassword123!](1)" classname="com.opencart.tests.MyAccountTest" time="2.731">
+    <system-out><![CDATA[2026-12-26 16:01:03 INFO  [main] BaseTest - Closing browser
+2026-12-26 16:01:03 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 16:01:03 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 16:01:04 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 16:01:04 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 16:01:05 INFO  [main] Log - Selecting My Account option: Login
+2026-12-26 16:01:05 INFO  [main] Log - Entering login email: pwtest_1797391640970@example.com
+2026-12-26 16:01:05 INFO  [main] Log - Entering login password
+2026-12-26 16:01:05 INFO  [main] Log - Clicking Login button
+2026-12-26 16:01:05 INFO  [main] Log - Navigating to Downloads
+2026-12-26 16:01:05 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 16:01:05 INFO  [main] Log - Selecting My Account option: My Account
+2026-12-26 16:01:06 INFO  [main] Log - Navigating to Your Reward Points
+2026-12-26 16:01:06 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 16:01:06 INFO  [main] Log - Selecting My Account option: My Account
+2026-12-26 16:01:06 INFO  [main] Log - Navigating to Your Transactions
+2026-12-26 16:01:06 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 16:01:07 INFO  [main] Log - Selecting My Account option: My Account
+2026-12-26 16:01:07 INFO  [main] Log - Navigating to Product Returns
+]]></system-out>
+  </testcase>
+</testsuite>

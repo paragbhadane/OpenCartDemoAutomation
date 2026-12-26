@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="OpenCartCompleteSuite" parallel="false">
+  <listeners>
+    <listener class-name="com.opencart.listeners.TestListener"/>
+  </listeners>
+
+  <!-- Independent classes run in parallel -->
+  <test name="ParallelTests" parallel="classes" thread-count="3">
+    <classes>
+      <class name="com.opencart.tests.HomePageTest"/>
+      <class name="com.opencart.tests.RegistrationTest"/>
+      <class name="com.opencart.tests.ForgotPasswordTest"/>
+      <class name="com.opencart.tests.SearchTest"/>
+      <class name="com.opencart.tests.CategoryTest"/>
+      <class name="com.opencart.tests.ProductDetailsTest"/>
+      <class name="com.opencart.tests.ProductComparisonTest"/>
+      <class name="com.opencart.tests.CheckoutTest"/>
+      <class name="com.opencart.tests.AddressBookTest"/>
+      <class name="com.opencart.tests.ContactUsTest"/>
+      <class name="com.opencart.tests.NavigationTest"/>
+      <class name="com.opencart.tests.EndToEndTest"/>
+    </classes>
+  </test>
+
+  <!-- Classes sharing validUser run sequentially -->
+  <test name="SharedAccountSequentialTests" parallel="false">
+    <classes>
+      <class name="com.opencart.tests.LoginTest"/>
+      <class name="com.opencart.tests.LogoutTest"/>
+      <class name="com.opencart.tests.ShoppingCartTest"/>
+      <class name="com.opencart.tests.WishlistTest"/>
+      <class name="com.opencart.tests.MyAccountTest"/>
+    </classes>
+  </test>
+</suite>

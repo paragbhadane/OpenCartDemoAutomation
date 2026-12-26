@@ -1,0 +1,725 @@
+2026-12-01 17:45:27 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-01 17:45:34 INFO  [main] BaseTest - Browser initialized successfully
+2026-12-01 17:45:34 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-01 17:58:59 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-01 17:59:02 INFO  [main] BaseTest - Browser initialized successfully
+2026-12-01 17:59:03 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-01 17:59:03 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-01 17:59:06 INFO  [main] BaseTest - Browser initialized successfully
+2026-12-01 17:59:06 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-01 17:59:06 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-01 17:59:09 INFO  [main] BaseTest - Browser initialized successfully
+2026-12-01 17:59:09 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-01 17:59:09 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-01 17:59:12 INFO  [main] BaseTest - Browser initialized successfully
+2026-12-01 17:59:12 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-01 18:14:54 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-01 18:14:58 INFO  [main] BaseTest - Browser initialized successfully
+2026-12-01 18:14:58 INFO  [main] Log - Entering username - wrong_user
+2026-12-01 18:14:58 INFO  [main] Log - Entering password - wrong_password
+2026-12-01 18:14:58 INFO  [main] Log - Clicking Login Button
+2026-12-01 18:14:59 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-01 18:14:59 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-01 18:15:02 INFO  [main] BaseTest - Browser initialized successfully
+2026-12-01 18:15:02 INFO  [main] Log - Entering username - standard_user
+2026-12-01 18:15:02 INFO  [main] Log - Entering password - secret_sauce
+2026-12-01 18:15:02 INFO  [main] Log - Clicking Login Button
+2026-12-01 18:15:02 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-01 18:15:02 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-01 18:15:05 INFO  [main] BaseTest - Browser initialized successfully
+2026-12-01 18:15:05 INFO  [main] Log - Entering username - invalid_user
+2026-12-01 18:15:05 INFO  [main] Log - Entering password - wrong_password
+2026-12-01 18:15:05 INFO  [main] Log - Clicking Login Button
+2026-12-01 18:15:05 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-01 18:15:05 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-01 18:15:08 INFO  [main] BaseTest - Browser initialized successfully
+2026-12-01 18:15:08 INFO  [main] Log - Entering username - locked_out_user
+2026-12-01 18:15:08 INFO  [main] Log - Entering password - secret_sauce
+2026-12-01 18:15:08 INFO  [main] Log - Clicking Login Button
+2026-12-01 18:15:08 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-01 18:27:19 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-01 18:27:23 INFO  [main] BaseTest - Browser initialized successfully
+2026-12-01 18:27:23 INFO  [main] Log - Entering username - wrong_user
+2026-12-01 18:27:23 INFO  [main] Log - Entering password - wrong_password
+2026-12-01 18:27:23 INFO  [main] Log - Clicking Login Button
+2026-12-01 18:27:24 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-01 18:27:24 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-01 18:27:26 INFO  [main] BaseTest - Browser initialized successfully
+2026-12-01 18:27:26 INFO  [main] Log - Entering username - standard_user
+2026-12-01 18:27:26 INFO  [main] Log - Entering password - secret_sauce
+2026-12-01 18:27:27 INFO  [main] Log - Clicking Login Button
+2026-12-01 18:27:27 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-01 18:27:27 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-01 18:27:30 INFO  [main] BaseTest - Browser initialized successfully
+2026-12-01 18:27:30 INFO  [main] Log - Entering username - invalid_user
+2026-12-01 18:27:30 INFO  [main] Log - Entering password - wrong_password
+2026-12-01 18:27:30 INFO  [main] Log - Clicking Login Button
+2026-12-01 18:27:31 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-01 18:27:31 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-01 18:27:33 INFO  [main] BaseTest - Browser initialized successfully
+2026-12-01 18:27:33 INFO  [main] Log - Entering username - locked_out_user
+2026-12-01 18:27:33 INFO  [main] Log - Entering password - secret_sauce
+2026-12-01 18:27:33 INFO  [main] Log - Clicking Login Button
+2026-12-01 18:27:34 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-01 18:35:00 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-01 18:35:03 INFO  [main] BaseTest - Browser initialized successfully
+2026-12-01 18:35:03 INFO  [main] Log - Entering username - wrong_user
+2026-12-01 18:35:04 INFO  [main] Log - Entering password - wrong_password
+2026-12-01 18:35:04 INFO  [main] Log - Clicking Login Button
+2026-12-01 18:35:04 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-01 18:35:04 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-01 18:35:07 INFO  [main] BaseTest - Browser initialized successfully
+2026-12-01 18:35:07 INFO  [main] Log - Entering username - standard_user
+2026-12-01 18:35:07 INFO  [main] Log - Entering password - secret_sauce
+2026-12-01 18:35:07 INFO  [main] Log - Clicking Login Button
+2026-12-01 18:35:07 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-01 18:35:07 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-01 18:35:10 INFO  [main] BaseTest - Browser initialized successfully
+2026-12-01 18:35:10 INFO  [main] Log - Entering username - invalid_user
+2026-12-01 18:35:10 INFO  [main] Log - Entering password - wrong_password
+2026-12-01 18:35:11 INFO  [main] Log - Clicking Login Button
+2026-12-01 18:35:11 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-01 18:35:11 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-01 18:35:13 INFO  [main] BaseTest - Browser initialized successfully
+2026-12-01 18:35:13 INFO  [main] Log - Entering username - locked_out_user
+2026-12-01 18:35:14 INFO  [main] Log - Entering password - secret_sauce
+2026-12-01 18:35:14 INFO  [main] Log - Clicking Login Button
+2026-12-01 18:35:14 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-02 20:29:51 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-02 20:29:53 INFO  [main] BaseTest - Browser initialized successfully
+2026-12-02 20:29:53 INFO  [main] Log - Entering username - wrong_user
+2026-12-02 20:29:53 INFO  [main] Log - Entering password - wrong_password
+2026-12-02 20:29:53 INFO  [main] Log - Clicking Login Button
+2026-12-02 20:29:53 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-02 20:29:53 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-02 20:29:54 INFO  [main] BaseTest - Browser initialized successfully
+2026-12-02 20:29:54 INFO  [main] Log - Entering username - standard_user
+2026-12-02 20:29:54 INFO  [main] Log - Entering password - secret_sauce
+2026-12-02 20:29:54 INFO  [main] Log - Clicking Login Button
+2026-12-02 20:29:54 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-02 20:29:54 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-02 20:29:56 INFO  [main] BaseTest - Browser initialized successfully
+2026-12-02 20:29:56 INFO  [main] Log - Entering username - invalid_user
+2026-12-02 20:29:56 INFO  [main] Log - Entering password - wrong_password
+2026-12-02 20:29:56 INFO  [main] Log - Clicking Login Button
+2026-12-02 20:29:56 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-02 20:29:56 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-02 20:29:57 INFO  [main] BaseTest - Browser initialized successfully
+2026-12-02 20:29:57 INFO  [main] Log - Entering username - locked_out_user
+2026-12-02 20:29:57 INFO  [main] Log - Entering password - secret_sauce
+2026-12-02 20:29:57 INFO  [main] Log - Clicking Login Button
+2026-12-02 20:29:57 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-02 20:31:07 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-02 20:31:09 INFO  [main] BaseTest - Browser initialized successfully
+2026-12-02 20:31:09 INFO  [main] Log - Entering username - wrong_user
+2026-12-02 20:31:09 INFO  [main] Log - Entering password - wrong_password
+2026-12-02 20:31:09 INFO  [main] Log - Clicking Login Button
+2026-12-02 20:31:09 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-02 20:31:09 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-02 20:31:10 INFO  [main] BaseTest - Browser initialized successfully
+2026-12-02 20:31:10 INFO  [main] Log - Entering username - standard_user
+2026-12-02 20:31:10 INFO  [main] Log - Entering password - secret_sauce
+2026-12-02 20:31:10 INFO  [main] Log - Clicking Login Button
+2026-12-02 20:31:10 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-02 20:31:10 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-02 20:31:12 INFO  [main] BaseTest - Browser initialized successfully
+2026-12-02 20:31:12 INFO  [main] Log - Entering username - invalid_user
+2026-12-02 20:31:12 INFO  [main] Log - Entering password - wrong_password
+2026-12-02 20:31:12 INFO  [main] Log - Clicking Login Button
+2026-12-02 20:31:12 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-02 20:31:12 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-02 20:31:13 INFO  [main] BaseTest - Browser initialized successfully
+2026-12-02 20:31:13 INFO  [main] Log - Entering username - locked_out_user
+2026-12-02 20:31:13 INFO  [main] Log - Entering password - secret_sauce
+2026-12-02 20:31:13 INFO  [main] Log - Clicking Login Button
+2026-12-02 20:31:13 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-02 20:39:14 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-02 20:39:16 INFO  [main] BaseTest - Browser initialized successfully
+2026-12-02 20:39:16 INFO  [main] Log - Entering username - wrong_user
+2026-12-02 20:39:16 INFO  [main] Log - Entering password - wrong_password
+2026-12-02 20:39:16 INFO  [main] Log - Clicking Login Button
+2026-12-02 20:39:16 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-02 20:39:16 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-02 20:39:17 INFO  [main] BaseTest - Browser initialized successfully
+2026-12-02 20:39:17 INFO  [main] Log - Entering username - standard_user
+2026-12-02 20:39:17 INFO  [main] Log - Entering password - secret_sauce
+2026-12-02 20:39:17 INFO  [main] Log - Clicking Login Button
+2026-12-02 20:39:17 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-02 20:39:17 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-02 20:39:18 INFO  [main] BaseTest - Browser initialized successfully
+2026-12-02 20:39:18 INFO  [main] Log - Entering username - invalid_user
+2026-12-02 20:39:18 INFO  [main] Log - Entering password - wrong_password
+2026-12-02 20:39:18 INFO  [main] Log - Clicking Login Button
+2026-12-02 20:39:19 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-02 20:39:19 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-02 20:39:20 INFO  [main] BaseTest - Browser initialized successfully
+2026-12-02 20:39:20 INFO  [main] Log - Entering username - locked_out_user
+2026-12-02 20:39:20 INFO  [main] Log - Entering password - secret_sauce
+2026-12-02 20:39:20 INFO  [main] Log - Clicking Login Button
+2026-12-02 20:39:20 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-02 21:22:59 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-02 21:24:13 INFO  [main] BaseTest - Browser initialized successfully
+2026-12-02 21:24:13 INFO  [main] Log - Entering username - wrong_user
+2026-12-02 21:24:13 INFO  [main] Log - Entering password - wrong_password
+2026-12-02 21:24:14 INFO  [main] Log - Clicking Login Button
+2026-12-02 21:24:14 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-02 21:24:14 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-02 21:24:15 INFO  [main] BaseTest - Browser initialized successfully
+2026-12-02 21:24:15 INFO  [main] Log - Entering username - standard_user
+2026-12-02 21:24:16 INFO  [main] Log - Entering password - secret_sauce
+2026-12-02 21:24:16 INFO  [main] Log - Clicking Login Button
+2026-12-02 21:24:16 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-02 21:24:16 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-02 21:24:18 INFO  [main] BaseTest - Browser initialized successfully
+2026-12-02 21:24:18 INFO  [main] Log - Entering username - invalid_user
+2026-12-02 21:24:18 INFO  [main] Log - Entering password - wrong_password
+2026-12-02 21:24:18 INFO  [main] Log - Clicking Login Button
+2026-12-02 21:24:19 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-02 21:24:19 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-02 21:24:20 INFO  [main] BaseTest - Browser initialized successfully
+2026-12-02 21:24:20 INFO  [main] Log - Entering username - locked_out_user
+2026-12-02 21:24:20 INFO  [main] Log - Entering password - secret_sauce
+2026-12-02 21:24:20 INFO  [main] Log - Clicking Login Button
+2026-12-02 21:24:21 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-02 21:29:02 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-02 21:29:03 INFO  [main] BaseTest - Browser initialized successfully
+2026-12-02 21:29:03 INFO  [main] Log - Entering username - wrong_user
+2026-12-02 21:29:03 INFO  [main] Log - Entering password - wrong_password
+2026-12-02 21:29:03 INFO  [main] Log - Clicking Login Button
+2026-12-02 21:29:04 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-02 21:29:04 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-02 21:29:05 INFO  [main] BaseTest - Browser initialized successfully
+2026-12-02 21:29:05 INFO  [main] Log - Entering username - standard_user
+2026-12-02 21:29:05 INFO  [main] Log - Entering password - secret_sauce
+2026-12-02 21:29:05 INFO  [main] Log - Clicking Login Button
+2026-12-02 21:29:05 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-02 21:29:05 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-02 21:29:06 INFO  [main] BaseTest - Browser initialized successfully
+2026-12-02 21:29:06 INFO  [main] Log - Entering username - invalid_user
+2026-12-02 21:29:06 INFO  [main] Log - Entering password - wrong_password
+2026-12-02 21:29:06 INFO  [main] Log - Clicking Login Button
+2026-12-02 21:29:07 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-02 21:29:07 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-02 21:29:08 INFO  [main] BaseTest - Browser initialized successfully
+2026-12-02 21:29:08 INFO  [main] Log - Entering username - locked_out_user
+2026-12-02 21:29:08 INFO  [main] Log - Entering password - secret_sauce
+2026-12-02 21:29:08 INFO  [main] Log - Clicking Login Button
+2026-12-02 21:29:08 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-07 17:32:52 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-07 17:33:00 INFO  [main] BaseTest - Browser initialized successfully
+2026-12-07 17:33:00 INFO  [main] Log - Entering username - wrong_user
+2026-12-07 17:33:00 INFO  [main] Log - Entering password - wrong_password
+2026-12-07 17:33:00 INFO  [main] Log - Clicking Login Button
+2026-12-07 17:33:00 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-07 17:33:01 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-07 17:33:03 INFO  [main] BaseTest - Browser initialized successfully
+2026-12-07 17:33:03 INFO  [main] Log - Entering username - standard_user
+2026-12-07 17:33:03 INFO  [main] Log - Entering password - secret_sauce
+2026-12-07 17:33:03 INFO  [main] Log - Clicking Login Button
+2026-12-07 17:33:03 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-07 17:33:03 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-07 17:33:06 INFO  [main] BaseTest - Browser initialized successfully
+2026-12-07 17:33:06 INFO  [main] Log - Entering username - invalid_user
+2026-12-07 17:33:06 INFO  [main] Log - Entering password - wrong_password
+2026-12-07 17:33:06 INFO  [main] Log - Clicking Login Button
+2026-12-07 17:33:06 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-07 17:33:06 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-07 17:33:08 INFO  [main] BaseTest - Browser initialized successfully
+2026-12-07 17:33:08 INFO  [main] Log - Entering username - locked_out_user
+2026-12-07 17:33:08 INFO  [main] Log - Entering password - secret_sauce
+2026-12-07 17:33:08 INFO  [main] Log - Clicking Login Button
+2026-12-07 17:33:09 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-08 22:51:51 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-08 22:51:57 INFO  [main] BaseTest - Browser initialized successfully
+2026-12-08 22:51:57 INFO  [main] Log - Entering username - wrong_user
+2026-12-08 22:51:57 INFO  [main] Log - Entering password - wrong_password
+2026-12-08 22:51:57 INFO  [main] Log - Clicking Login Button
+2026-12-08 22:51:57 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-08 22:51:58 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-08 22:51:59 INFO  [main] BaseTest - Browser initialized successfully
+2026-12-08 22:51:59 INFO  [main] Log - Entering username - standard_user
+2026-12-08 22:51:59 INFO  [main] Log - Entering password - secret_sauce
+2026-12-08 22:51:59 INFO  [main] Log - Clicking Login Button
+2026-12-08 22:52:00 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-08 22:52:00 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-08 22:52:01 INFO  [main] BaseTest - Browser initialized successfully
+2026-12-08 22:52:01 INFO  [main] Log - Entering username - invalid_user
+2026-12-08 22:52:01 INFO  [main] Log - Entering password - wrong_password
+2026-12-08 22:52:02 INFO  [main] Log - Clicking Login Button
+2026-12-08 22:52:02 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-08 22:52:02 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-08 22:52:03 INFO  [main] BaseTest - Browser initialized successfully
+2026-12-08 22:52:03 INFO  [main] Log - Entering username - locked_out_user
+2026-12-08 22:52:03 INFO  [main] Log - Entering password - secret_sauce
+2026-12-08 22:52:03 INFO  [main] Log - Clicking Login Button
+2026-12-08 22:52:04 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-12 00:42:37 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-12 00:52:37 ERROR [main] BaseTest - Failed to initialize browser
+java.lang.RuntimeException: Failed to create driver
+	at com.microsoft.playwright.impl.driver.Driver.createAndInstall(Driver.java:107)
+	at com.microsoft.playwright.impl.driver.Driver.ensureDriverInstalled(Driver.java:59)
+	at com.microsoft.playwright.impl.PlaywrightImpl.createImpl(PlaywrightImpl.java:46)
+	at com.microsoft.playwright.impl.PlaywrightImpl.create(PlaywrightImpl.java:36)
+	at com.microsoft.playwright.Playwright.create(Playwright.java:111)
+	at com.microsoft.playwright.Playwright.create(Playwright.java:115)
+	at com.automation.driver.DriverFactory.createDriver(DriverFactory.java:17)
+	at com.automation.base.BaseTest.setUp(BaseTest.java:30)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:601)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: java.lang.RuntimeException: Failed to install browsers, exit code: 1
+	at com.microsoft.playwright.impl.driver.jar.DriverJar.installBrowsers(DriverJar.java:119)
+	at com.microsoft.playwright.impl.driver.jar.DriverJar.initialize(DriverJar.java:88)
+	at com.microsoft.playwright.impl.driver.Driver.initialize(Driver.java:66)
+	at com.microsoft.playwright.impl.driver.Driver.createAndInstall(Driver.java:103)
+	... 39 more
+2026-12-12 13:57:30 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-12 13:57:48 ERROR [main] BaseTest - Failed to initialize browser
+java.lang.NullPointerException: Cannot invoke "com.microsoft.playwright.Page.navigate(String)" because "this.page" is null
+	at com.automation.base.BaseTest.setUp(BaseTest.java:34)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:601)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+2026-12-12 14:05:29 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-12 14:05:32 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-12 14:05:32 INFO  [main] BaseTest - Browser initialized successfully
+2026-12-12 14:05:32 INFO  [main] Log - Entering username - wrong_user
+2026-12-12 14:05:32 INFO  [main] Log - Entering password - wrong_password
+2026-12-12 14:05:32 INFO  [main] Log - Clicking Login Button
+2026-12-12 14:05:32 INFO  [main] BaseTest - Closing browser
+2026-12-12 14:05:32 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-12 14:05:32 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-12 14:05:33 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-12 14:05:33 INFO  [main] BaseTest - Browser initialized successfully
+2026-12-12 14:05:33 INFO  [main] Log - Entering username - standard_user
+2026-12-12 14:05:34 INFO  [main] Log - Entering password - secret_sauce
+2026-12-12 14:05:34 INFO  [main] Log - Clicking Login Button
+2026-12-12 14:05:34 INFO  [main] BaseTest - Closing browser
+2026-12-12 14:05:34 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-12 14:05:34 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-12 14:05:35 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-12 14:05:35 INFO  [main] BaseTest - Browser initialized successfully
+2026-12-12 14:05:35 INFO  [main] Log - Entering username - invalid_user
+2026-12-12 14:05:35 INFO  [main] Log - Entering password - wrong_password
+2026-12-12 14:05:35 INFO  [main] Log - Clicking Login Button
+2026-12-12 14:05:35 INFO  [main] BaseTest - Closing browser
+2026-12-12 14:05:36 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-12 14:05:36 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-12 14:05:37 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-12 14:05:37 INFO  [main] BaseTest - Browser initialized successfully
+2026-12-12 14:05:37 INFO  [main] Log - Entering username - locked_out_user
+2026-12-12 14:05:37 INFO  [main] Log - Entering password - secret_sauce
+2026-12-12 14:05:37 INFO  [main] Log - Clicking Login Button
+2026-12-12 14:05:37 INFO  [main] BaseTest - Closing browser
+2026-12-12 14:05:37 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-12 22:11:24 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-12 22:11:33 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-12 22:11:33 INFO  [main] BaseTest - Browser initialized successfully
+2026-12-12 22:11:33 INFO  [main] Log - Entering username - MichaelJohnson@gmail.com
+2026-12-12 22:11:33 INFO  [main] Log - Entering password - %1LP#0a$Q22Flo3p
+2026-12-12 22:11:33 INFO  [main] Log - Clicking Login Button
+2026-12-12 22:11:34 INFO  [main] BaseTest - Closing browser
+2026-12-12 22:11:34 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-12 22:11:34 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-12 22:11:41 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-12 22:11:41 INFO  [main] BaseTest - Browser initialized successfully
+2026-12-12 22:11:41 INFO  [main] Log - Entering username - invalid_user
+2026-12-12 22:11:41 INFO  [main] Log - Entering password - wrong_password
+2026-12-12 22:11:41 INFO  [main] Log - Clicking Login Button
+2026-12-12 22:11:41 INFO  [main] BaseTest - Closing browser
+2026-12-12 22:11:41 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-13 00:32:19 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-13 00:32:25 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-13 00:33:42 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-13 00:33:51 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-13 00:38:57 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-13 00:39:07 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-13 00:39:43 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-13 00:39:54 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-13 00:43:31 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-13 00:43:37 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-13 00:43:37 INFO  [main] BaseTest - Browser initialized successfully
+2026-12-13 00:43:37 INFO  [main] Log - Clicking Login Link
+2026-12-13 00:43:38 INFO  [main] Log - Entering username - MichaelJohnson@gmail.com
+2026-12-13 00:43:38 INFO  [main] Log - Entering password - %1LP#0a$Q22Flo3p
+2026-12-13 00:43:38 INFO  [main] Log - Clicking Login Button
+2026-12-13 00:43:39 INFO  [main] BaseTest - Closing browser
+2026-12-13 00:43:39 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-13 00:43:39 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-13 00:43:44 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-13 00:43:44 INFO  [main] BaseTest - Browser initialized successfully
+2026-12-13 00:43:44 INFO  [main] Log - Clicking Login Link
+2026-12-13 00:43:45 INFO  [main] Log - Entering username - invalid_user
+2026-12-13 00:43:45 INFO  [main] Log - Entering password - wrong_password
+2026-12-13 00:43:45 INFO  [main] Log - Clicking Login Button
+2026-12-13 00:43:45 INFO  [main] BaseTest - Closing browser
+2026-12-13 00:43:45 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-13 11:39:33 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-13 11:39:35 ERROR [main] BaseTest - Failed to initialize browser
+com.microsoft.playwright.PlaywrightException: Error {
+  message='net::ERR_INTERNET_DISCONNECTED at https://demowebshop.tricentis.com/
+  name='Error
+  stack='Error: net::ERR_INTERNET_DISCONNECTED at https://demowebshop.tricentis.com/
+    at _FrameSession._navigate (C:\Users\CHAITA~1\AppData\Local\Temp\playwright-java-351517888417934416\package\lib\coreBundle.js:39475:17)
+    at async _Frame2.gotoImpl (C:\Users\CHAITA~1\AppData\Local\Temp\playwright-java-351517888417934416\package\lib\coreBundle.js:25259:28)
+}
+Call log:
+-   - navigating to "https://demowebshop.tricentis.com/", waiting until "load"
+
+	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:58)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:167)
+	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:142)
+	at com.microsoft.playwright.impl.FrameImpl.navigateImpl(FrameImpl.java:434)
+	at com.microsoft.playwright.impl.PageImpl.navigate(PageImpl.java:980)
+	at com.microsoft.playwright.impl.PageImpl.navigate(PageImpl.java:41)
+	at com.microsoft.playwright.Page.navigate(Page.java:5805)
+	at com.testDemoWebshop.base.BaseTest.setUp(BaseTest.java:49)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:601)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: com.microsoft.playwright.impl.DriverException: Error {
+  message='net::ERR_INTERNET_DISCONNECTED at https://demowebshop.tricentis.com/
+  name='Error
+  stack='Error: net::ERR_INTERNET_DISCONNECTED at https://demowebshop.tricentis.com/
+    at _FrameSession._navigate (C:\Users\CHAITA~1\AppData\Local\Temp\playwright-java-351517888417934416\package\lib\coreBundle.js:39475:17)
+    at async _Frame2.gotoImpl (C:\Users\CHAITA~1\AppData\Local\Temp\playwright-java-351517888417934416\package\lib\coreBundle.js:25259:28)
+}
+Call log:
+-   - navigating to "https://demowebshop.tricentis.com/", waiting until "load"
+
+	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:310)
+	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:261)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:162)
+	... 38 more
+2026-12-13 11:39:40 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-13 11:39:41 ERROR [main] BaseTest - Failed to initialize browser
+com.microsoft.playwright.PlaywrightException: Error {
+  message='net::ERR_INTERNET_DISCONNECTED at https://demowebshop.tricentis.com/
+  name='Error
+  stack='Error: net::ERR_INTERNET_DISCONNECTED at https://demowebshop.tricentis.com/
+    at _FrameSession._navigate (C:\Users\CHAITA~1\AppData\Local\Temp\playwright-java-1047280633506871681\package\lib\coreBundle.js:39475:17)
+    at async _Frame2.gotoImpl (C:\Users\CHAITA~1\AppData\Local\Temp\playwright-java-1047280633506871681\package\lib\coreBundle.js:25259:28)
+}
+Call log:
+-   - navigating to "https://demowebshop.tricentis.com/", waiting until "load"
+
+	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:58)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:167)
+	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:142)
+	at com.microsoft.playwright.impl.FrameImpl.navigateImpl(FrameImpl.java:434)
+	at com.microsoft.playwright.impl.PageImpl.navigate(PageImpl.java:980)
+	at com.microsoft.playwright.impl.PageImpl.navigate(PageImpl.java:41)
+	at com.microsoft.playwright.Page.navigate(Page.java:5805)
+	at com.testDemoWebshop.base.BaseTest.setUp(BaseTest.java:49)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:836)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:601)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+Caused by: com.microsoft.playwright.impl.DriverException: Error {
+  message='net::ERR_INTERNET_DISCONNECTED at https://demowebshop.tricentis.com/
+  name='Error
+  stack='Error: net::ERR_INTERNET_DISCONNECTED at https://demowebshop.tricentis.com/
+    at _FrameSession._navigate (C:\Users\CHAITA~1\AppData\Local\Temp\playwright-java-1047280633506871681\package\lib\coreBundle.js:39475:17)
+    at async _Frame2.gotoImpl (C:\Users\CHAITA~1\AppData\Local\Temp\playwright-java-1047280633506871681\package\lib\coreBundle.js:25259:28)
+}
+Call log:
+-   - navigating to "https://demowebshop.tricentis.com/", waiting until "load"
+
+	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:310)
+	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:261)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:162)
+	... 38 more
+2026-12-13 23:35:35 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-13 23:35:42 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-13 23:38:27 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-13 23:38:46 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-13 23:39:49 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-13 23:39:56 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-13 23:39:56 INFO  [main] BaseTest - Browser initialized successfully
+2026-12-13 23:39:56 INFO  [main] Log - Clicking Login Link
+2026-12-13 23:39:57 INFO  [main] Log - Entering username - MichaelJohnson@gmail.com
+2026-12-13 23:39:57 INFO  [main] Log - Entering password - %1LP#0a$Q22Flo3p
+2026-12-13 23:39:57 INFO  [main] Log - Clicking Login Button
+2026-12-13 23:39:58 INFO  [main] BaseTest - Closing browser
+2026-12-13 23:39:58 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-13 23:39:58 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-13 23:40:03 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-13 23:40:03 INFO  [main] BaseTest - Browser initialized successfully
+2026-12-13 23:40:03 INFO  [main] Log - Clicking Login Link
+2026-12-13 23:40:04 INFO  [main] Log - Entering username - invalid_user
+2026-12-13 23:40:04 INFO  [main] Log - Entering password - wrong_password
+2026-12-13 23:40:04 INFO  [main] Log - Clicking Login Button
+2026-12-13 23:40:04 INFO  [main] BaseTest - Closing browser
+2026-12-13 23:40:04 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-13 23:40:36 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-13 23:40:45 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-13 23:40:45 INFO  [main] BaseTest - Browser initialized successfully
+2026-12-13 23:40:45 INFO  [main] Log - Clicking Login Link
+2026-12-13 23:40:45 INFO  [main] Log - Searching Product: %1LP#0a$Q22Flo3p
+2026-12-13 23:40:45 INFO  [main] BaseTest - Closing browser
+2026-12-13 23:40:46 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-13 23:40:46 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-13 23:40:50 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-13 23:40:50 INFO  [main] BaseTest - Browser initialized successfully
+2026-12-13 23:40:50 INFO  [main] Log - Clicking Login Link
+2026-12-13 23:40:51 INFO  [main] Log - Searching Product: wrong_password
+2026-12-13 23:40:51 INFO  [main] BaseTest - Closing browser
+2026-12-13 23:40:51 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-24 09:36:45 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-24 09:36:52 ERROR [main] BaseTest - Failed to initialize browser
+com.microsoft.playwright.PlaywrightException: Error {
+  message='net::ERR_CONNECTION_REFUSED at http://127.0.0.1:8081/
+  name='Error
+  stack='Error: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:8081/
+    at _FrameSession._navigate (C:\Users\Zerief\AppData\Local\Temp\playwright-java-11497064995370008186\package\lib\coreBundle.js:39475:17)
+    at async _Frame2.gotoImpl (C:\Users\Zerief\AppData\Local\Temp\playwright-java-11497064995370008186\package\lib\coreBundle.js:25259:28)
+}
+Call log:
+-   - navigating to "http://127.0.0.1:8081/", waiting until "load"
+
+	at com.microsoft.playwright.impl.WaitableResult.get(WaitableResult.java:58)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:167)
+	at com.microsoft.playwright.impl.ChannelOwner.sendMessage(ChannelOwner.java:142)
+	at com.microsoft.playwright.impl.FrameImpl.navigateImpl(FrameImpl.java:434)
+	at com.microsoft.playwright.impl.PageImpl.navigate(PageImpl.java:980)
+	at com.microsoft.playwright.impl.PageImpl.navigate(PageImpl.java:41)
+	at com.microsoft.playwright.Page.navigate(Page.java:5805)
+	at com.opencart.base.BaseTest.setUp(BaseTest.java:102)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethodConsideringTimeout(MethodInvocationHelper.java:71)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurationMethod(ConfigInvoker.java:400)
+	at org.testng.internal.invokers.ConfigInvoker.invokeConfigurations(ConfigInvoker.java:333)
+	at org.testng.internal.invokers.TestInvoker.runConfigMethods(TestInvoker.java:833)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:600)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at com.intellij.rt.testng.IDEARemoteTestNG.run(IDEARemoteTestNG.java:67)
+	at com.intellij.rt.testng.RemoteTestNGStarter.main(RemoteTestNGStarter.java:109)
+Caused by: com.microsoft.playwright.impl.DriverException: Error {
+  message='net::ERR_CONNECTION_REFUSED at http://127.0.0.1:8081/
+  name='Error
+  stack='Error: net::ERR_CONNECTION_REFUSED at http://127.0.0.1:8081/
+    at _FrameSession._navigate (C:\Users\Zerief\AppData\Local\Temp\playwright-java-11497064995370008186\package\lib\coreBundle.js:39475:17)
+    at async _Frame2.gotoImpl (C:\Users\Zerief\AppData\Local\Temp\playwright-java-11497064995370008186\package\lib\coreBundle.js:25259:28)
+}
+Call log:
+-   - navigating to "http://127.0.0.1:8081/", waiting until "load"
+
+	at com.microsoft.playwright.impl.Connection.dispatch(Connection.java:310)
+	at com.microsoft.playwright.impl.Connection.processOneMessage(Connection.java:261)
+	at com.microsoft.playwright.impl.Connection.sendMessage(Connection.java:162)
+	... 35 more
+2026-12-24 09:36:53 INFO  [main] BaseTest - Closing browser
+2026-12-24 09:36:53 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-24 09:38:33 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-24 09:38:38 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-24 09:38:38 INFO  [main] Log - Switching currency to: EUR
+2026-12-24 09:38:39 INFO  [main] BaseTest - Closing browser
+2026-12-24 09:38:40 INFO  [main] BaseTest - Failure Playwright trace saved: reports\Execution_20261224_093839\Traces\verifyCurrencySwitchingUpdatesPrices_20261224_093839_trace.zip
+2026-12-24 09:38:40 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-24 09:39:42 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-24 09:39:47 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-24 09:39:48 INFO  [main] BaseTest - Closing browser
+2026-12-24 09:39:48 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-24 09:39:48 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-24 09:39:50 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-24 09:39:50 INFO  [main] Log - Switching currency to: EUR
+2026-12-24 09:39:50 INFO  [main] BaseTest - Closing browser
+2026-12-24 09:39:51 INFO  [main] BaseTest - Failure Playwright trace saved: reports\Execution_20261224_093950\Traces\verifyCurrencySwitchingUpdatesPrices_20261224_093950_trace.zip
+2026-12-24 09:39:51 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-24 09:39:51 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-24 09:39:53 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-24 09:39:53 INFO  [main] BaseTest - Closing browser
+2026-12-24 09:39:53 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-24 09:39:53 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-24 09:39:55 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-24 09:39:55 INFO  [main] Log - Opening My Account dropdown
+2026-12-24 09:39:55 INFO  [main] Log - Selecting My Account option: Login
+2026-12-24 09:39:55 INFO  [main] Log - Clicking store logo to navigate to Home page
+2026-12-24 09:39:56 INFO  [main] BaseTest - Closing browser
+2026-12-24 09:39:56 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-24 09:39:56 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-24 09:39:57 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-24 09:39:57 INFO  [main] BaseTest - Closing browser
+2026-12-24 09:39:57 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-24 09:39:57 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-24 09:39:59 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-24 09:39:59 INFO  [main] Log - Clicking hero carousel indicator index: 1
+2026-12-24 09:40:00 INFO  [main] Log - Clicking next arrow on manufacturer carousel
+2026-12-24 09:40:00 INFO  [main] BaseTest - Closing browser
+2026-12-24 09:40:00 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:29:37 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:29:42 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:29:42 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 15:29:42 INFO  [main] Log - Selecting My Account option: Register
+2026-12-26 15:29:43 INFO  [main] Log - Entering First Name: Zechariah
+2026-12-26 15:29:43 INFO  [main] Log - Entering Last Name: Lee
+2026-12-26 15:29:43 INFO  [main] Log - Entering E-Mail: addrcrud_90be0923@example.com
+2026-12-26 15:29:43 INFO  [main] Log - Entering Password
+2026-12-26 15:29:43 INFO  [main] Log - Setting Newsletter subscription to: false
+2026-12-26 15:29:43 INFO  [main] Log - Setting Privacy Policy agreement to: true
+2026-12-26 15:29:43 INFO  [main] Log - Submitting registration form
+2026-12-26 15:29:43 INFO  [main] Log - Clicking Continue on registration success page
+2026-12-26 15:29:43 INFO  [main] Log - Navigating to Address Book
+2026-12-26 15:29:44 INFO  [main] Log - Clicking New Address button
+2026-12-26 15:29:44 INFO  [main] Log - Saving address for city: London
+2026-12-26 15:29:44 INFO  [main] Log - Clicking New Address button
+2026-12-26 15:29:45 INFO  [main] Log - Saving address for city: Bristol
+2026-12-26 15:29:45 INFO  [main] Log - Clicking Edit on address matching: London
+2026-12-26 15:29:46 INFO  [main] Log - Saving address for city: Manchester
+2026-12-26 15:29:46 INFO  [main] Log - Clicking Delete on address matching: Bristol
+2026-12-26 15:29:47 INFO  [main] Log - Clicking Delete on address matching: Manchester
+2026-12-26 15:29:47 INFO  [main] Log - Clicking Delete on address matching: Bristol
+2026-12-26 15:29:47 INFO  [main] BaseTest - Closing browser
+2026-12-26 15:29:47 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 15:29:47 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 15:29:50 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 15:29:50 INFO  [main] Log - Opening My Account dropdown
+2026-12-26 15:29:50 INFO  [main] Log - Selecting My Account option: Register
+2026-12-26 15:29:50 INFO  [main] Log - Entering First Name: Elle
+2026-12-26 15:29:50 INFO  [main] Log - Entering Last Name: Carey
+2026-12-26 15:29:50 INFO  [main] Log - Entering E-Mail: addrempty_1d2f735f@example.com
+2026-12-26 15:29:50 INFO  [main] Log - Entering Password
+2026-12-26 15:29:50 INFO  [main] Log - Setting Newsletter subscription to: false
+2026-12-26 15:29:50 INFO  [main] Log - Setting Privacy Policy agreement to: true
+2026-12-26 15:29:50 INFO  [main] Log - Submitting registration form
+2026-12-26 15:29:51 INFO  [main] Log - Clicking Continue on registration success page
+2026-12-26 15:29:51 INFO  [main] Log - Navigating to Address Book
+2026-12-26 15:29:51 INFO  [main] Log - Clicking New Address button
+2026-12-26 15:29:52 INFO  [main] Log - Submitting empty address form
+2026-12-26 15:29:52 INFO  [main] BaseTest - Closing browser
+2026-12-26 15:29:52 INFO  [main] BaseTest - ========== Test Execution Completed ==========

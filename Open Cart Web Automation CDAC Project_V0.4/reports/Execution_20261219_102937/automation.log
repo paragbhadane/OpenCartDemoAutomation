@@ -1,0 +1,851 @@
+2026-12-19 10:29:39 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:29:45 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-19 10:29:45 INFO  [main] Log - Opening My Account dropdown
+2026-12-19 10:29:45 INFO  [main] Log - Selecting My Account option: Register
+2026-12-19 10:29:45 INFO  [main] Log - Entering First Name: Veda
+2026-12-19 10:29:45 INFO  [main] Log - Entering Last Name: Hess
+2026-12-19 10:29:45 INFO  [main] Log - Entering E-Mail: addrcrud_5ee7b8c8@example.com
+2026-12-19 10:29:45 INFO  [main] Log - Entering Password
+2026-12-19 10:29:45 INFO  [main] Log - Setting Newsletter subscription to: false
+2026-12-19 10:29:45 INFO  [main] Log - Setting Privacy Policy agreement to: true
+2026-12-19 10:29:45 INFO  [main] Log - Submitting registration form
+2026-12-19 10:29:46 INFO  [main] Log - Clicking Continue on registration success page
+2026-12-19 10:29:46 INFO  [main] Log - Navigating to Address Book
+2026-12-19 10:29:46 INFO  [main] Log - Clicking New Address button
+2026-12-19 10:29:47 INFO  [main] Log - Saving address for city: London
+2026-12-19 10:29:47 INFO  [main] Log - Clicking New Address button
+2026-12-19 10:29:47 INFO  [main] Log - Saving address for city: Bristol
+2026-12-19 10:29:48 INFO  [main] Log - Clicking Edit on address matching: London
+2026-12-19 10:29:48 INFO  [main] Log - Saving address for city: Manchester
+2026-12-19 10:29:49 INFO  [main] Log - Clicking Delete on address matching: Bristol
+2026-12-19 10:29:54 ERROR [main] Log - org.opentest4j.AssertionFailedError: Locator expected to contain text
+Error: element(s) not found
+Expected: Your address has been successfully deleted
+Received: - navigation:
+  - list:
+    - listitem:
+      - link "$ Currency ":
+        - /url: "#"
+        - strong: $
+        - text: Currency 
+    - listitem
+  - list:
+    - listitem:
+      - link "":
+        - /url: http://127.0.0.1:8081/index.php?route=information/contact&language=en-gb
+      - text: "123456789"
+    - listitem:
+      - link " My Account ":
+        - /url: http://127.0.0.1:8081/index.php?route=account/account&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - listitem:
+      - link " Wish List (0)":
+        - /url: http://127.0.0.1:8081/index.php?route=account/wishlist&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - listitem:
+      - link " Shopping Cart":
+        - /url: http://127.0.0.1:8081/index.php?route=checkout/cart&language=en-gb
+    - listitem:
+      - link " Checkout":
+        - /url: http://127.0.0.1:8081/index.php?route=checkout/checkout&language=en-gb
+- banner:
+  - link "Your Store":
+    - /url: http://127.0.0.1:8081/index.php?route=common/home&language=en-gb
+    - img "Your Store"
+  - textbox "Search"
+  - button ""
+  - button " 0 item(s) - $0.00"
+- main:
+  - navigation:
+    - list:
+      - listitem:
+        - link "Desktops":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=20
+      - listitem:
+        - link "Laptops & Notebooks":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=18
+      - listitem:
+        - link "Components":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=25
+      - listitem:
+        - link "Tablets":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=57
+      - listitem:
+        - link "Software":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=17
+      - listitem:
+        - link "Phones & PDAs":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=24
+      - listitem:
+        - link "Cameras":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=33
+      - listitem:
+        - link "MP3 Players":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=34
+  - list:
+    - listitem:
+      - link "":
+        - /url: http://127.0.0.1:8081/index.php?route=common/home&language=en-gb
+    - listitem:
+      - link "Account":
+        - /url: http://127.0.0.1:8081/index.php?route=account/account&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - listitem:
+      - link "Address Book":
+        - /url: http://127.0.0.1:8081/index.php?route=account/address&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+  - heading "Address Book Entries" [level=1]
+  - text: " Warning: Default address required!"
+  - button
+  - table:
+    - rowgroup:
+      - row "Oliver Grant Automation Ltd 14 Fleet Street Floor 2 Manchester, Greater London M1 1AE United Kingdom  ":
+        - cell "Oliver Grant Automation Ltd 14 Fleet Street Floor 2 Manchester, Greater London M1 1AE United Kingdom"
+        - cell " ":
+          - link "":
+            - /url: http://127.0.0.1:8081/index.php?route=account/address.form&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9&address_id=26
+          - link "":
+            - /url: http://127.0.0.1:8081/index.php?route=account/address.delete&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9&address_id=26
+      - row "Second User Second Co 99 Oxford Street Bristol, Greater London BS1 1AA United Kingdom  Delete":
+        - cell "Second User Second Co 99 Oxford Street Bristol, Greater London BS1 1AA United Kingdom"
+        - cell " Delete":
+          - link "":
+            - /url: http://127.0.0.1:8081/index.php?route=account/address.form&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9&address_id=27
+          - link "Delete":
+            - /url: http://127.0.0.1:8081/index.php?route=account/address.delete&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9&address_id=27
+            - text: 
+  - link "Back":
+    - /url: http://127.0.0.1:8081/index.php?route=account/account&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+  - link "New Address":
+    - /url: http://127.0.0.1:8081/index.php?route=account/address.form&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+  - complementary:
+    - link "My Account":
+      - /url: http://127.0.0.1:8081/index.php?route=account/account&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - link "Edit Account":
+      - /url: http://127.0.0.1:8081/index.php?route=account/edit&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - link "Password":
+      - /url: http://127.0.0.1:8081/index.php?route=account/password&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - link "Address Book":
+      - /url: http://127.0.0.1:8081/index.php?route=account/address&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - link "Wish List":
+      - /url: http://127.0.0.1:8081/index.php?route=account/wishlist&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - link "Order History":
+      - /url: http://127.0.0.1:8081/index.php?route=account/order&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - link "Downloads":
+      - /url: http://127.0.0.1:8081/index.php?route=account/download&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - link "Subscriptions":
+      - /url: http://127.0.0.1:8081/index.php?route=account/subscription&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - link "Reward Points":
+      - /url: http://127.0.0.1:8081/index.php?route=account/reward&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - link "Returns":
+      - /url: http://127.0.0.1:8081/index.php?route=account/returns&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - link "Transactions":
+      - /url: http://127.0.0.1:8081/index.php?route=account/transaction&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - link "Newsletter":
+      - /url: http://127.0.0.1:8081/index.php?route=account/newsletter&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - link "Logout":
+      - /url: http://127.0.0.1:8081/index.php?route=account/logout&language=en-gb
+- contentinfo:
+  - heading "Information" [level=5]
+  - list:
+    - listitem:
+      - link "Terms & Conditions":
+        - /url: http://127.0.0.1:8081/index.php?route=information/information&language=en-gb&information_id=2
+    - listitem:
+      - link "Delivery Information":
+        - /url: http://127.0.0.1:8081/index.php?route=information/information&language=en-gb&information_id=4
+    - listitem:
+      - link "About Us":
+        - /url: http://127.0.0.1:8081/index.php?route=information/information&language=en-gb&information_id=1
+    - listitem:
+      - link "Privacy Policy":
+        - /url: http://127.0.0.1:8081/index.php?route=information/information&language=en-gb&information_id=3
+  - heading "Customer Service" [level=5]
+  - list:
+    - listitem:
+      - link "Contact Us":
+        - /url: http://127.0.0.1:8081/index.php?route=information/contact&language=en-gb
+    - listitem:
+      - link "Returns":
+        - /url: http://127.0.0.1:8081/index.php?route=account/returns.add&language=en-gb
+    - listitem:
+      - link "Site Map":
+        - /url: http://127.0.0.1:8081/index.php?route=information/sitemap&language=en-gb
+  - heading "Extras" [level=5]
+  - list:
+    - listitem:
+      - link "Brands":
+        - /url: http://127.0.0.1:8081/index.php?route=product/manufacturer&language=en-gb
+    - listitem:
+      - link "Gift Certificates":
+        - /url: http://127.0.0.1:8081/index.php?route=checkout/voucher&language=en-gb
+    - listitem:
+      - link "Affiliate":
+        - /url: http://127.0.0.1:8081/index.php?route=account/affiliate&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - listitem:
+      - link "Specials":
+        - /url: http://127.0.0.1:8081/index.php?route=product/special&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+  - heading "My Account" [level=5]
+  - list:
+    - listitem:
+      - link "My Account":
+        - /url: http://127.0.0.1:8081/index.php?route=account/account&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - listitem:
+      - link "Order History":
+        - /url: http://127.0.0.1:8081/index.php?route=account/order&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - listitem:
+      - link "Wish List":
+        - /url: http://127.0.0.1:8081/index.php?route=account/wishlist&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - listitem:
+      - link "Newsletter":
+        - /url: http://127.0.0.1:8081/index.php?route=account/newsletter&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+  - separator
+  - paragraph:
+    - text: Powered By
+    - link "OpenCart":
+      - /url: https://www.opencart.com
+    - text: Your Store © 2026
+- tooltip "Delete"
+
+Call log:
+  - Assert "containsText" locator("#alert .alert.alert-success, .alert.alert-success").first() with timeout 5000ms
+  - waiting for locator("#alert .alert.alert-success, .alert.alert-success").first()
+    - locator resolved to <div class="alert alert-success alert-dismissible">…</div>
+    - unexpected value " Your address has been successfully updated"
+2026-12-19 10:29:54 INFO  [main] Log - Failure Reason: Locator expected to contain text
+Error: element(s) not found
+Expected: Your address has been successfully deleted
+Received: - navigation:
+  - list:
+    - listitem:
+      - link "$ Currency ":
+        - /url: "#"
+        - strong: $
+        - text: Currency 
+    - listitem
+  - list:
+    - listitem:
+      - link "":
+        - /url: http://127.0.0.1:8081/index.php?route=information/contact&language=en-gb
+      - text: "123456789"
+    - listitem:
+      - link " My Account ":
+        - /url: http://127.0.0.1:8081/index.php?route=account/account&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - listitem:
+      - link " Wish List (0)":
+        - /url: http://127.0.0.1:8081/index.php?route=account/wishlist&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - listitem:
+      - link " Shopping Cart":
+        - /url: http://127.0.0.1:8081/index.php?route=checkout/cart&language=en-gb
+    - listitem:
+      - link " Checkout":
+        - /url: http://127.0.0.1:8081/index.php?route=checkout/checkout&language=en-gb
+- banner:
+  - link "Your Store":
+    - /url: http://127.0.0.1:8081/index.php?route=common/home&language=en-gb
+    - img "Your Store"
+  - textbox "Search"
+  - button ""
+  - button " 0 item(s) - $0.00"
+- main:
+  - navigation:
+    - list:
+      - listitem:
+        - link "Desktops":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=20
+      - listitem:
+        - link "Laptops & Notebooks":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=18
+      - listitem:
+        - link "Components":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=25
+      - listitem:
+        - link "Tablets":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=57
+      - listitem:
+        - link "Software":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=17
+      - listitem:
+        - link "Phones & PDAs":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=24
+      - listitem:
+        - link "Cameras":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=33
+      - listitem:
+        - link "MP3 Players":
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&language=en-gb&path=34
+  - list:
+    - listitem:
+      - link "":
+        - /url: http://127.0.0.1:8081/index.php?route=common/home&language=en-gb
+    - listitem:
+      - link "Account":
+        - /url: http://127.0.0.1:8081/index.php?route=account/account&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - listitem:
+      - link "Address Book":
+        - /url: http://127.0.0.1:8081/index.php?route=account/address&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+  - heading "Address Book Entries" [level=1]
+  - text: " Warning: Default address required!"
+  - button
+  - table:
+    - rowgroup:
+      - row "Oliver Grant Automation Ltd 14 Fleet Street Floor 2 Manchester, Greater London M1 1AE United Kingdom  ":
+        - cell "Oliver Grant Automation Ltd 14 Fleet Street Floor 2 Manchester, Greater London M1 1AE United Kingdom"
+        - cell " ":
+          - link "":
+            - /url: http://127.0.0.1:8081/index.php?route=account/address.form&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9&address_id=26
+          - link "":
+            - /url: http://127.0.0.1:8081/index.php?route=account/address.delete&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9&address_id=26
+      - row "Second User Second Co 99 Oxford Street Bristol, Greater London BS1 1AA United Kingdom  Delete":
+        - cell "Second User Second Co 99 Oxford Street Bristol, Greater London BS1 1AA United Kingdom"
+        - cell " Delete":
+          - link "":
+            - /url: http://127.0.0.1:8081/index.php?route=account/address.form&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9&address_id=27
+          - link "Delete":
+            - /url: http://127.0.0.1:8081/index.php?route=account/address.delete&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9&address_id=27
+            - text: 
+  - link "Back":
+    - /url: http://127.0.0.1:8081/index.php?route=account/account&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+  - link "New Address":
+    - /url: http://127.0.0.1:8081/index.php?route=account/address.form&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+  - complementary:
+    - link "My Account":
+      - /url: http://127.0.0.1:8081/index.php?route=account/account&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - link "Edit Account":
+      - /url: http://127.0.0.1:8081/index.php?route=account/edit&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - link "Password":
+      - /url: http://127.0.0.1:8081/index.php?route=account/password&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - link "Address Book":
+      - /url: http://127.0.0.1:8081/index.php?route=account/address&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - link "Wish List":
+      - /url: http://127.0.0.1:8081/index.php?route=account/wishlist&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - link "Order History":
+      - /url: http://127.0.0.1:8081/index.php?route=account/order&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - link "Downloads":
+      - /url: http://127.0.0.1:8081/index.php?route=account/download&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - link "Subscriptions":
+      - /url: http://127.0.0.1:8081/index.php?route=account/subscription&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - link "Reward Points":
+      - /url: http://127.0.0.1:8081/index.php?route=account/reward&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - link "Returns":
+      - /url: http://127.0.0.1:8081/index.php?route=account/returns&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - link "Transactions":
+      - /url: http://127.0.0.1:8081/index.php?route=account/transaction&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - link "Newsletter":
+      - /url: http://127.0.0.1:8081/index.php?route=account/newsletter&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - link "Logout":
+      - /url: http://127.0.0.1:8081/index.php?route=account/logout&language=en-gb
+- contentinfo:
+  - heading "Information" [level=5]
+  - list:
+    - listitem:
+      - link "Terms & Conditions":
+        - /url: http://127.0.0.1:8081/index.php?route=information/information&language=en-gb&information_id=2
+    - listitem:
+      - link "Delivery Information":
+        - /url: http://127.0.0.1:8081/index.php?route=information/information&language=en-gb&information_id=4
+    - listitem:
+      - link "About Us":
+        - /url: http://127.0.0.1:8081/index.php?route=information/information&language=en-gb&information_id=1
+    - listitem:
+      - link "Privacy Policy":
+        - /url: http://127.0.0.1:8081/index.php?route=information/information&language=en-gb&information_id=3
+  - heading "Customer Service" [level=5]
+  - list:
+    - listitem:
+      - link "Contact Us":
+        - /url: http://127.0.0.1:8081/index.php?route=information/contact&language=en-gb
+    - listitem:
+      - link "Returns":
+        - /url: http://127.0.0.1:8081/index.php?route=account/returns.add&language=en-gb
+    - listitem:
+      - link "Site Map":
+        - /url: http://127.0.0.1:8081/index.php?route=information/sitemap&language=en-gb
+  - heading "Extras" [level=5]
+  - list:
+    - listitem:
+      - link "Brands":
+        - /url: http://127.0.0.1:8081/index.php?route=product/manufacturer&language=en-gb
+    - listitem:
+      - link "Gift Certificates":
+        - /url: http://127.0.0.1:8081/index.php?route=checkout/voucher&language=en-gb
+    - listitem:
+      - link "Affiliate":
+        - /url: http://127.0.0.1:8081/index.php?route=account/affiliate&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - listitem:
+      - link "Specials":
+        - /url: http://127.0.0.1:8081/index.php?route=product/special&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+  - heading "My Account" [level=5]
+  - list:
+    - listitem:
+      - link "My Account":
+        - /url: http://127.0.0.1:8081/index.php?route=account/account&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - listitem:
+      - link "Order History":
+        - /url: http://127.0.0.1:8081/index.php?route=account/order&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - listitem:
+      - link "Wish List":
+        - /url: http://127.0.0.1:8081/index.php?route=account/wishlist&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+    - listitem:
+      - link "Newsletter":
+        - /url: http://127.0.0.1:8081/index.php?route=account/newsletter&language=en-gb&customer_token=07778b7e556b84f2d240e55ad9
+  - separator
+  - paragraph:
+    - text: Powered By
+    - link "OpenCart":
+      - /url: https://www.opencart.com
+    - text: Your Store © 2026
+- tooltip "Delete"
+
+Call log:
+  - Assert "containsText" locator("#alert .alert.alert-success, .alert.alert-success").first() with timeout 5000ms
+  - waiting for locator("#alert .alert.alert-success, .alert.alert-success").first()
+    - locator resolved to <div class="alert alert-success alert-dismissible">…</div>
+    - unexpected value " Your address has been successfully updated"
+2026-12-19 10:29:54 ERROR [main] Log - Screenshot captured at failure
+2026-12-19 10:29:54 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:29:56 INFO  [main] BaseTest - Failure Playwright trace saved: reports\Execution_20261219_102937\Traces\verifyAddressBookCrudAndLastDeleteGuard_20261219_102954_trace.zip
+2026-12-19 10:29:57 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:29:57 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:29:58 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-19 10:29:58 INFO  [main] Log - Hovering category dropdown: Desktops
+2026-12-19 10:29:59 INFO  [main] Log - Clicking Show All for category: Desktops
+2026-12-19 10:29:59 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:29:59 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:29:59 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:30:01 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-19 10:30:01 INFO  [main] Log - Hovering category dropdown: Desktops
+2026-12-19 10:30:01 INFO  [main] Log - Selecting subcategory: Mac
+2026-12-19 10:30:02 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:30:02 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:30:02 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:30:04 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-19 10:30:04 INFO  [main] Log - Hovering category dropdown: Desktops
+2026-12-19 10:30:04 INFO  [main] Log - Selecting subcategory: PC
+2026-12-19 10:30:05 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:30:05 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:30:05 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:30:07 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-19 10:30:07 INFO  [main] Log - Navigating to direct category: Tablets
+2026-12-19 10:30:07 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:30:08 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:30:08 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:30:09 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-19 10:30:09 INFO  [main] Log - Navigating to direct category: Phones & PDAs
+2026-12-19 10:30:10 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:30:10 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:30:10 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:30:12 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-19 10:30:12 INFO  [main] Log - Searching for product: iPhone
+2026-12-19 10:30:12 INFO  [main] Log - Opening product from search results: iPhone
+2026-12-19 10:30:13 INFO  [main] Log - Setting product quantity to: 1
+2026-12-19 10:30:13 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-19 10:30:13 INFO  [main] Log - Searching for product: MacBook
+2026-12-19 10:30:13 INFO  [main] Log - Opening product from search results: MacBook
+2026-12-19 10:30:14 INFO  [main] Log - Setting product quantity to: 1
+2026-12-19 10:30:14 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-19 10:30:14 INFO  [main] Log - Clicking top-bar Shopping Cart link
+2026-12-19 10:30:14 INFO  [main] Log - Clicking Checkout button on Shopping Cart page
+2026-12-19 10:30:15 INFO  [main] Log - Selecting Guest Checkout option
+2026-12-19 10:30:15 INFO  [main] Log - Filling guest checkout personal and shipping details
+2026-12-19 10:30:16 INFO  [main] Log - Selecting Flat Rate Shipping Method
+2026-12-19 10:30:16 INFO  [main] Log - Selecting Cash On Delivery Payment Method
+2026-12-19 10:30:16 INFO  [main] Log - Entering order comment
+2026-12-19 10:30:16 INFO  [main] Log - Confirming order
+2026-12-19 10:30:17 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:30:17 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:30:17 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:30:19 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-19 10:30:19 INFO  [main] Log - Opening My Account dropdown
+2026-12-19 10:30:19 INFO  [main] Log - Selecting My Account option: Register
+2026-12-19 10:30:19 INFO  [main] Log - Entering First Name: Emma
+2026-12-19 10:30:19 INFO  [main] Log - Entering Last Name: Watson
+2026-12-19 10:30:19 INFO  [main] Log - Entering E-Mail: userchk_9e68a2f0@example.com
+2026-12-19 10:30:19 INFO  [main] Log - Entering Password
+2026-12-19 10:30:19 INFO  [main] Log - Setting Newsletter subscription to: false
+2026-12-19 10:30:19 INFO  [main] Log - Setting Privacy Policy agreement to: true
+2026-12-19 10:30:19 INFO  [main] Log - Submitting registration form
+2026-12-19 10:30:20 INFO  [main] Log - Searching for product: iPhone
+2026-12-19 10:30:20 INFO  [main] Log - Opening product from search results: iPhone
+2026-12-19 10:30:21 INFO  [main] Log - Setting product quantity to: 2
+2026-12-19 10:30:21 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-19 10:30:21 INFO  [main] Log - Clicking top-bar Shopping Cart link
+2026-12-19 10:30:21 INFO  [main] Log - Clicking Checkout button on Shopping Cart page
+2026-12-19 10:30:22 INFO  [main] Log - Filling logged-in shipping address
+2026-12-19 10:30:22 INFO  [main] Log - Selecting Flat Rate Shipping Method
+2026-12-19 10:30:22 INFO  [main] Log - Selecting Cash On Delivery Payment Method
+2026-12-19 10:30:23 INFO  [main] Log - Entering order comment
+2026-12-19 10:30:23 INFO  [main] Log - Confirming order
+2026-12-19 10:30:23 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:30:23 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:30:24 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:30:25 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-19 10:30:25 INFO  [main] Log - Clicking footer link: Contact Us
+2026-12-19 10:30:26 INFO  [main] Log - Submitting Contact Us enquiry
+2026-12-19 10:30:26 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:30:26 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:30:26 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:30:28 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-19 10:30:28 INFO  [main] Log - Clicking footer link: Contact Us
+2026-12-19 10:30:29 INFO  [main] Log - Submitting Contact Us enquiry
+2026-12-19 10:30:29 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:30:29 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:30:29 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:30:31 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-19 10:30:31 INFO  [main] Log - Clicking footer link: Contact Us
+2026-12-19 10:30:31 INFO  [main] Log - Submitting Contact Us enquiry
+2026-12-19 10:30:32 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:30:32 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:30:32 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:30:33 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-19 10:30:33 INFO  [main] Log - Opening My Account dropdown
+2026-12-19 10:30:34 INFO  [main] Log - Selecting My Account option: Login
+2026-12-19 10:30:34 INFO  [main] Log - Clicking Forgotten Password link
+2026-12-19 10:30:34 INFO  [main] Log - Clicking Back on Forgotten Password page
+2026-12-19 10:30:35 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:30:35 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:30:35 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:30:37 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-19 10:30:37 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:30:37 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:30:37 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:30:39 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-19 10:30:39 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:30:39 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:30:39 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:30:41 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-19 10:30:41 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:30:41 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:30:41 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:30:43 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-19 10:30:43 INFO  [main] Log - Opening My Account dropdown
+2026-12-19 10:30:43 INFO  [main] Log - Selecting My Account option: Login
+2026-12-19 10:30:43 INFO  [main] Log - Entering login email: pwtest_1797391640970@example.com
+2026-12-19 10:30:43 INFO  [main] Log - Entering login password
+2026-12-19 10:30:43 INFO  [main] Log - Clicking Login button
+2026-12-19 10:30:44 INFO  [main] Log - Opening My Account dropdown
+2026-12-19 10:30:44 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:30:44 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:30:44 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:30:46 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-19 10:30:46 INFO  [main] Log - Opening My Account dropdown
+2026-12-19 10:30:46 INFO  [main] Log - Selecting My Account option: Login
+2026-12-19 10:30:46 INFO  [main] Log - Entering login email: pwtest_1797391640970@example.com
+2026-12-19 10:30:46 INFO  [main] Log - Entering login password
+2026-12-19 10:30:46 INFO  [main] Log - Clicking Login button
+2026-12-19 10:30:47 INFO  [main] Log - Opening My Account dropdown
+2026-12-19 10:30:47 INFO  [main] Log - Selecting My Account option: Logout
+2026-12-19 10:30:47 INFO  [main] Log - Clicking Continue on Account Logout page
+2026-12-19 10:30:47 INFO  [main] Log - Opening My Account dropdown
+2026-12-19 10:30:47 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:30:48 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:30:48 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:30:49 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-19 10:30:49 INFO  [main] Log - Opening My Account dropdown
+2026-12-19 10:30:50 INFO  [main] Log - Selecting My Account option: Login
+2026-12-19 10:30:50 INFO  [main] Log - Entering login email: pwtest_1797391640970@example.com
+2026-12-19 10:30:50 INFO  [main] Log - Entering login password
+2026-12-19 10:30:50 INFO  [main] Log - Clicking Login button
+2026-12-19 10:30:50 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:30:51 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:30:51 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:30:52 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-19 10:30:52 INFO  [main] Log - Opening My Account dropdown
+2026-12-19 10:30:53 INFO  [main] Log - Selecting My Account option: Register
+2026-12-19 10:30:53 INFO  [main] Log - Entering First Name: Darius
+2026-12-19 10:30:53 INFO  [main] Log - Entering Last Name: Ryan
+2026-12-19 10:30:53 INFO  [main] Log - Entering E-Mail: ordhist_36f1fdea@example.com
+2026-12-19 10:30:53 INFO  [main] Log - Entering Password
+2026-12-19 10:30:53 INFO  [main] Log - Setting Newsletter subscription to: false
+2026-12-19 10:30:53 INFO  [main] Log - Setting Privacy Policy agreement to: true
+2026-12-19 10:30:53 INFO  [main] Log - Submitting registration form
+2026-12-19 10:30:53 INFO  [main] Log - Searching for product: iPhone
+2026-12-19 10:30:54 INFO  [main] Log - Opening product from search results: iPhone
+2026-12-19 10:30:54 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-19 10:30:54 INFO  [main] Log - Clicking top-bar Shopping Cart link
+2026-12-19 10:30:55 INFO  [main] Log - Clicking Checkout button on Shopping Cart page
+2026-12-19 10:30:55 INFO  [main] Log - Filling logged-in shipping address
+2026-12-19 10:30:56 INFO  [main] Log - Selecting Flat Rate Shipping Method
+2026-12-19 10:30:56 INFO  [main] Log - Selecting Cash On Delivery Payment Method
+2026-12-19 10:30:56 INFO  [main] Log - Confirming order
+2026-12-19 10:30:57 INFO  [main] Log - Opening My Account dropdown
+2026-12-19 10:30:57 INFO  [main] Log - Selecting My Account option: My Account
+2026-12-19 10:30:57 INFO  [main] Log - Navigating to Order History
+2026-12-19 10:30:57 INFO  [main] Log - Clicking View button on latest order
+2026-12-19 10:30:57 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:30:58 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:30:58 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:30:59 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-19 10:30:59 INFO  [main] Log - Clicking footer link: About Us
+2026-12-19 10:31:00 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:31:00 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:31:00 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:31:02 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-19 10:31:02 INFO  [main] Log - Clicking footer link: Privacy Policy
+2026-12-19 10:31:03 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:31:03 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:31:03 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:31:05 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-19 10:31:05 INFO  [main] Log - Clicking footer link: Terms & Conditions
+2026-12-19 10:31:05 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:31:05 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:31:05 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:31:07 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-19 10:31:07 INFO  [main] Log - Clicking footer link: Delivery Information
+2026-12-19 10:31:08 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:31:08 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:31:08 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:31:09 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-19 10:31:09 INFO  [main] Log - Clicking footer link: Site Map
+2026-12-19 10:31:10 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:31:10 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:31:10 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:31:12 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-19 10:31:12 INFO  [main] Log - Clicking footer link: Brands
+2026-12-19 10:31:12 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:31:13 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:31:13 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:31:14 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-19 10:31:14 INFO  [main] Log - Clicking footer link: Specials
+2026-12-19 10:31:15 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:31:15 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:31:15 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:31:17 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-19 10:31:17 INFO  [main] Log - Clicking footer link: Gift Certificates
+2026-12-19 10:31:17 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:31:18 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:31:18 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:31:20 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-19 10:31:20 INFO  [main] Log - Searching for product: MacBook
+2026-12-19 10:31:20 INFO  [main] Log - Adding product to compare from search results: MacBook
+2026-12-19 10:31:20 INFO  [main] Log - Searching for product: iPhone
+2026-12-19 10:31:22 INFO  [main] Log - Adding product to compare from search results: iPhone
+2026-12-19 10:31:22 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:31:22 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:31:22 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:31:24 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-19 10:31:24 INFO  [main] Log - Opening featured product: Canon EOS 5D
+2026-12-19 10:31:25 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-19 10:31:25 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:31:25 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:31:25 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:31:27 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-19 10:31:27 INFO  [main] Log - Searching for product: MacBook
+2026-12-19 10:31:27 INFO  [main] Log - Opening product from search results: MacBook
+2026-12-19 10:31:28 INFO  [main] Log - Opening Specification tab
+2026-12-19 10:31:28 INFO  [main] Log - Opening Reviews tab
+2026-12-19 10:31:28 INFO  [main] Log - Opening Description tab
+2026-12-19 10:31:28 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:31:28 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:31:28 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:31:30 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-19 10:31:30 INFO  [main] Log - Searching for product: iPhone
+2026-12-19 10:31:30 INFO  [main] Log - Opening product from search results: iPhone
+2026-12-19 10:31:31 INFO  [main] Log - Opening Reviews tab
+2026-12-19 10:31:31 INFO  [main] Log - Opening Description tab
+2026-12-19 10:31:31 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:31:31 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:31:31 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:31:33 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-19 10:31:33 INFO  [main] Log - Opening My Account dropdown
+2026-12-19 10:31:33 INFO  [main] Log - Selecting My Account option: Register
+2026-12-19 10:31:33 INFO  [main] Log - Entering First Name: Alice
+2026-12-19 10:31:33 INFO  [main] Log - Entering Last Name: Walker
+2026-12-19 10:31:34 INFO  [main] Log - Entering E-Mail: ocreg_294ef950@example.com
+2026-12-19 10:31:34 INFO  [main] Log - Entering Password
+2026-12-19 10:31:34 INFO  [main] Log - Setting Newsletter subscription to: true
+2026-12-19 10:31:34 INFO  [main] Log - Setting Privacy Policy agreement to: true
+2026-12-19 10:31:34 INFO  [main] Log - Submitting registration form
+2026-12-19 10:31:34 INFO  [main] Log - Clicking Continue on registration success page
+2026-12-19 10:31:34 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:31:35 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:31:35 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:31:36 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-19 10:31:36 INFO  [main] Log - Opening My Account dropdown
+2026-12-19 10:31:37 INFO  [main] Log - Selecting My Account option: Register
+2026-12-19 10:31:37 INFO  [main] Log - Entering First Name: Bob
+2026-12-19 10:31:37 INFO  [main] Log - Entering Last Name: Miller
+2026-12-19 10:31:37 INFO  [main] Log - Entering E-Mail: ocreg_e429ce42@example.com
+2026-12-19 10:31:37 INFO  [main] Log - Entering Password
+2026-12-19 10:31:37 INFO  [main] Log - Setting Newsletter subscription to: false
+2026-12-19 10:31:37 INFO  [main] Log - Setting Privacy Policy agreement to: true
+2026-12-19 10:31:37 INFO  [main] Log - Submitting registration form
+2026-12-19 10:31:38 INFO  [main] Log - Clicking Continue on registration success page
+2026-12-19 10:31:38 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:31:38 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:31:38 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:31:40 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-19 10:31:40 INFO  [main] Log - Opening My Account dropdown
+2026-12-19 10:31:40 INFO  [main] Log - Selecting My Account option: Register
+2026-12-19 10:31:40 INFO  [main] Log - Entering First Name: Alice
+2026-12-19 10:31:40 INFO  [main] Log - Entering Last Name: Walker
+2026-12-19 10:31:41 INFO  [main] Log - Entering E-Mail: pwtest_1797391640970@example.com
+2026-12-19 10:31:41 INFO  [main] Log - Entering Password
+2026-12-19 10:31:41 INFO  [main] Log - Setting Newsletter subscription to: false
+2026-12-19 10:31:41 INFO  [main] Log - Setting Privacy Policy agreement to: true
+2026-12-19 10:31:41 INFO  [main] Log - Submitting registration form
+2026-12-19 10:31:41 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:31:41 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:31:41 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:31:43 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-19 10:31:43 INFO  [main] Log - Opening My Account dropdown
+2026-12-19 10:31:43 INFO  [main] Log - Selecting My Account option: Register
+2026-12-19 10:31:43 INFO  [main] Log - Entering First Name: Jane
+2026-12-19 10:31:43 INFO  [main] Log - Entering Last Name: Doe
+2026-12-19 10:31:43 INFO  [main] Log - Entering E-Mail: ocreg_df5b943b@example.com
+2026-12-19 10:31:43 INFO  [main] Log - Entering Password
+2026-12-19 10:31:43 INFO  [main] Log - Setting Newsletter subscription to: false
+2026-12-19 10:31:43 INFO  [main] Log - Setting Privacy Policy agreement to: false
+2026-12-19 10:31:43 INFO  [main] Log - Submitting registration form
+2026-12-19 10:31:44 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:31:44 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:31:44 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:31:46 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-19 10:31:46 INFO  [main] Log - Opening My Account dropdown
+2026-12-19 10:31:46 INFO  [main] Log - Selecting My Account option: Register
+2026-12-19 10:31:46 INFO  [main] Log - Entering First Name: 
+2026-12-19 10:31:46 INFO  [main] Log - Entering Last Name: 
+2026-12-19 10:31:46 INFO  [main] Log - Entering E-Mail: 
+2026-12-19 10:31:46 INFO  [main] Log - Entering Password
+2026-12-19 10:31:46 INFO  [main] Log - Setting Newsletter subscription to: false
+2026-12-19 10:31:46 INFO  [main] Log - Setting Privacy Policy agreement to: false
+2026-12-19 10:31:47 INFO  [main] Log - Submitting registration form
+2026-12-19 10:31:47 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:31:47 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:31:47 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:31:48 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-19 10:31:48 INFO  [main] Log - Opening My Account dropdown
+2026-12-19 10:31:49 INFO  [main] Log - Selecting My Account option: Register
+2026-12-19 10:31:49 INFO  [main] Log - Entering First Name: Mark
+2026-12-19 10:31:49 INFO  [main] Log - Entering Last Name: Stone
+2026-12-19 10:31:49 INFO  [main] Log - Entering E-Mail: ocreg_7d3c37dc@example.com
+2026-12-19 10:31:49 INFO  [main] Log - Entering Password
+2026-12-19 10:31:49 INFO  [main] Log - Setting Newsletter subscription to: false
+2026-12-19 10:31:49 INFO  [main] Log - Setting Privacy Policy agreement to: true
+2026-12-19 10:31:49 INFO  [main] Log - Submitting registration form
+2026-12-19 10:31:49 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:31:50 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:31:50 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:31:51 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-19 10:31:51 INFO  [main] Log - Searching for product: MacBook
+2026-12-19 10:31:52 INFO  [main] Log - Opening product from search results: MacBook
+2026-12-19 10:31:52 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:31:52 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:31:53 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:31:54 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-19 10:31:54 INFO  [main] Log - Searching for product: MacBook
+2026-12-19 10:31:55 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:31:55 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:31:55 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:31:57 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-19 10:31:57 INFO  [main] Log - Searching for product: Mac
+2026-12-19 10:31:58 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:31:58 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:31:58 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:31:59 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-19 10:31:59 INFO  [main] Log - Searching for product: IPHONE
+2026-12-19 10:32:00 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:32:00 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:32:00 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:32:02 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-19 10:32:02 INFO  [main] Log - Searching for product: MacBook
+2026-12-19 10:32:03 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:32:03 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:32:03 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:32:05 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-19 10:32:05 INFO  [main] Log - Searching for product: xyznonexistent123
+2026-12-19 10:32:05 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:32:06 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:32:06 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:32:07 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-19 10:32:07 INFO  [main] Log - Searching for product: @#$%^&*
+2026-12-19 10:32:08 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:32:08 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:32:08 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:32:10 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-19 10:32:10 INFO  [main] Log - Searching for product: 
+2026-12-19 10:32:11 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:32:11 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:32:11 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:32:12 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-19 10:32:12 INFO  [main] Log - Searching for product: MacBook
+2026-12-19 10:32:13 INFO  [main] Log - Opening product from search results: MacBook
+2026-12-19 10:32:13 INFO  [main] Log - Setting product quantity to: 1
+2026-12-19 10:32:13 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-19 10:32:13 INFO  [main] Log - Opening header mini-cart dropdown
+2026-12-19 10:32:14 INFO  [main] Log - Removing item from mini-cart: MacBook
+2026-12-19 10:32:14 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:32:14 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:32:14 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:32:16 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-19 10:32:16 INFO  [main] Log - Searching for product: MacBook
+2026-12-19 10:32:16 INFO  [main] Log - Opening product from search results: MacBook
+2026-12-19 10:32:17 INFO  [main] Log - Setting product quantity to: 1
+2026-12-19 10:32:17 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-19 10:32:17 INFO  [main] Log - Searching for product: iPhone
+2026-12-19 10:32:17 INFO  [main] Log - Opening product from search results: iPhone
+2026-12-19 10:32:17 INFO  [main] Log - Setting product quantity to: 1
+2026-12-19 10:32:17 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-19 10:32:18 INFO  [main] Log - Clicking top-bar Shopping Cart link
+2026-12-19 10:32:18 INFO  [main] Log - Removing product from cart: iPhone
+2026-12-19 10:32:18 INFO  [main] Log - Removing product from cart: MacBook
+2026-12-19 10:32:19 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:32:19 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:32:19 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:32:20 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-19 10:32:20 INFO  [main] Log - Searching for product: MacBook
+2026-12-19 10:32:21 INFO  [main] Log - Opening product from search results: MacBook
+2026-12-19 10:32:21 INFO  [main] Log - Setting product quantity to: 1
+2026-12-19 10:32:21 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-19 10:32:22 INFO  [main] Log - Searching for product: iPhone
+2026-12-19 10:32:22 INFO  [main] Log - Opening product from search results: iPhone
+2026-12-19 10:32:22 INFO  [main] Log - Setting product quantity to: 2
+2026-12-19 10:32:22 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-19 10:32:22 INFO  [main] Log - Clicking top-bar Shopping Cart link
+2026-12-19 10:32:23 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:32:23 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:32:23 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:32:25 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-19 10:32:25 INFO  [main] Log - Searching for product: MacBook
+2026-12-19 10:32:25 INFO  [main] Log - Opening product from search results: MacBook
+2026-12-19 10:32:26 INFO  [main] Log - Setting product quantity to: 2
+2026-12-19 10:32:26 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-19 10:32:26 INFO  [main] Log - Clicking top-bar Shopping Cart link
+2026-12-19 10:32:26 INFO  [main] Log - Updating cart quantity for MacBook to 3
+2026-12-19 10:32:27 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:32:27 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:32:27 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:32:28 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-19 10:32:28 INFO  [main] Log - Searching for product: iPhone
+2026-12-19 10:32:29 INFO  [main] Log - Opening product from search results: iPhone
+2026-12-19 10:32:29 INFO  [main] Log - Setting product quantity to: 1
+2026-12-19 10:32:29 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-19 10:32:30 INFO  [main] Log - Clicking top-bar Shopping Cart link
+2026-12-19 10:32:30 INFO  [main] Log - Updating cart quantity for iPhone to 2
+2026-12-19 10:32:30 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:32:30 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:32:30 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:32:32 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-19 10:32:32 INFO  [main] Log - Clicking Add to Wish List on featured card: MacBook
+2026-12-19 10:32:33 INFO  [main] Log - Clicking top-bar Wish List link
+2026-12-19 10:32:39 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:32:40 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:32:40 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:32:41 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-19 10:32:41 INFO  [main] Log - Opening My Account dropdown
+2026-12-19 10:32:42 INFO  [main] Log - Selecting My Account option: Login
+2026-12-19 10:32:42 INFO  [main] Log - Entering login email: pwtest_1797391640970@example.com
+2026-12-19 10:32:42 INFO  [main] Log - Entering login password
+2026-12-19 10:32:42 INFO  [main] Log - Clicking Login button
+2026-12-19 10:32:42 INFO  [main] Log - Clicking top-bar Wish List link
+2026-12-19 10:32:42 INFO  [main] Log - Clicking top-bar Shopping Cart link
+2026-12-19 10:32:43 INFO  [main] Log - Searching for product: MacBook
+2026-12-19 10:32:43 INFO  [main] Log - Opening product from search results: MacBook
+2026-12-19 10:32:43 INFO  [main] Log - Clicking Add to Wish List on Product Details page
+2026-12-19 10:32:44 INFO  [main] Log - Searching for product: MacBook
+2026-12-19 10:32:44 INFO  [main] Log - Opening product from search results: MacBook
+2026-12-19 10:32:44 INFO  [main] Log - Clicking Add to Wish List on Product Details page
+2026-12-19 10:32:44 INFO  [main] Log - Searching for product: iPhone
+2026-12-19 10:32:45 INFO  [main] Log - Opening product from search results: iPhone
+2026-12-19 10:32:45 INFO  [main] Log - Clicking Add to Wish List on Product Details page
+2026-12-19 10:32:45 INFO  [main] Log - Clicking top-bar Wish List link
+2026-12-19 10:32:46 INFO  [main] Log - Removing product from Wishlist: MacBook
+2026-12-19 10:32:46 INFO  [main] Log - Removing product from Wishlist: iPhone
+2026-12-19 10:32:46 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:32:46 INFO  [main] BaseTest - ========== Test Execution Completed ==========

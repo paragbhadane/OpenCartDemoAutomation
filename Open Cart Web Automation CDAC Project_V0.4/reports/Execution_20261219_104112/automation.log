@@ -1,0 +1,585 @@
+2026-12-19 10:41:14 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:41:21 INFO  [main] BaseTest - Browser initialized successfully: chromium
+2026-12-19 10:41:21 INFO  [main] Log - Hovering category dropdown: Desktops
+2026-12-19 10:41:21 INFO  [main] Log - Clicking Show All for category: Desktops
+2026-12-19 10:41:22 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:41:22 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:41:22 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:41:23 INFO  [main] BaseTest - Browser initialized successfully: chromium
+2026-12-19 10:41:23 INFO  [main] Log - Hovering category dropdown: Desktops
+2026-12-19 10:41:23 INFO  [main] Log - Selecting subcategory: Mac
+2026-12-19 10:41:23 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:41:24 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:41:24 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:41:25 INFO  [main] BaseTest - Browser initialized successfully: chromium
+2026-12-19 10:41:25 INFO  [main] Log - Hovering category dropdown: Desktops
+2026-12-19 10:41:25 INFO  [main] Log - Selecting subcategory: PC
+2026-12-19 10:41:25 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:41:26 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:41:26 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:41:27 INFO  [main] BaseTest - Browser initialized successfully: chromium
+2026-12-19 10:41:27 INFO  [main] Log - Navigating to direct category: Tablets
+2026-12-19 10:41:27 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:41:27 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:41:27 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:41:28 INFO  [main] BaseTest - Browser initialized successfully: chromium
+2026-12-19 10:41:28 INFO  [main] Log - Navigating to direct category: Phones & PDAs
+2026-12-19 10:41:29 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:41:29 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:41:29 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:41:30 INFO  [main] BaseTest - Browser initialized successfully: chromium
+2026-12-19 10:41:30 INFO  [main] Log - Searching for product: iPhone
+2026-12-19 10:41:30 INFO  [main] Log - Opening product from search results: iPhone
+2026-12-19 10:41:31 INFO  [main] Log - Setting product quantity to: 1
+2026-12-19 10:41:31 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-19 10:41:31 INFO  [main] Log - Searching for product: MacBook
+2026-12-19 10:41:31 INFO  [main] Log - Opening product from search results: MacBook
+2026-12-19 10:41:31 INFO  [main] Log - Setting product quantity to: 1
+2026-12-19 10:41:31 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-19 10:41:32 INFO  [main] Log - Clicking top-bar Shopping Cart link
+2026-12-19 10:41:32 INFO  [main] Log - Clicking Checkout button on Shopping Cart page
+2026-12-19 10:41:32 INFO  [main] Log - Selecting Guest Checkout option
+2026-12-19 10:41:32 INFO  [main] Log - Filling guest checkout personal and shipping details
+2026-12-19 10:41:33 INFO  [main] Log - Selecting Flat Rate Shipping Method
+2026-12-19 10:41:33 INFO  [main] Log - Selecting Cash On Delivery Payment Method
+2026-12-19 10:41:34 INFO  [main] Log - Entering order comment
+2026-12-19 10:41:34 INFO  [main] Log - Confirming order
+2026-12-19 10:41:34 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:41:34 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:41:34 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:41:35 INFO  [main] BaseTest - Browser initialized successfully: chromium
+2026-12-19 10:41:35 INFO  [main] Log - Opening My Account dropdown
+2026-12-19 10:41:36 INFO  [main] Log - Selecting My Account option: Register
+2026-12-19 10:41:36 INFO  [main] Log - Entering First Name: Emma
+2026-12-19 10:41:36 INFO  [main] Log - Entering Last Name: Watson
+2026-12-19 10:41:36 INFO  [main] Log - Entering E-Mail: userchk_e105d557@example.com
+2026-12-19 10:41:36 INFO  [main] Log - Entering Password
+2026-12-19 10:41:36 INFO  [main] Log - Setting Newsletter subscription to: false
+2026-12-19 10:41:36 INFO  [main] Log - Setting Privacy Policy agreement to: true
+2026-12-19 10:41:36 INFO  [main] Log - Submitting registration form
+2026-12-19 10:41:36 INFO  [main] Log - Searching for product: iPhone
+2026-12-19 10:41:37 INFO  [main] Log - Opening product from search results: iPhone
+2026-12-19 10:41:37 INFO  [main] Log - Setting product quantity to: 2
+2026-12-19 10:41:37 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-19 10:41:37 INFO  [main] Log - Clicking top-bar Shopping Cart link
+2026-12-19 10:41:38 INFO  [main] Log - Clicking Checkout button on Shopping Cart page
+2026-12-19 10:41:38 INFO  [main] Log - Filling logged-in shipping address
+2026-12-19 10:41:38 INFO  [main] Log - Selecting Flat Rate Shipping Method
+2026-12-19 10:41:39 INFO  [main] Log - Selecting Cash On Delivery Payment Method
+2026-12-19 10:41:39 INFO  [main] Log - Entering order comment
+2026-12-19 10:41:39 INFO  [main] Log - Confirming order
+2026-12-19 10:41:39 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:41:40 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:41:40 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:41:41 INFO  [main] BaseTest - Browser initialized successfully: chromium
+2026-12-19 10:41:41 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:41:41 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:41:41 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:41:42 INFO  [main] BaseTest - Browser initialized successfully: chromium
+2026-12-19 10:41:42 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:41:42 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:41:42 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:41:43 INFO  [main] BaseTest - Browser initialized successfully: chromium
+2026-12-19 10:41:43 INFO  [main] Log - Opening My Account dropdown
+2026-12-19 10:41:43 INFO  [main] Log - Selecting My Account option: Login
+2026-12-19 10:41:44 INFO  [main] Log - Entering login email: pwtest_1797391640970@example.com
+2026-12-19 10:41:44 INFO  [main] Log - Entering login password
+2026-12-19 10:41:44 INFO  [main] Log - Clicking Login button
+2026-12-19 10:41:44 INFO  [main] Log - Opening My Account dropdown
+2026-12-19 10:41:44 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:41:44 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:41:45 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:41:46 INFO  [main] BaseTest - Browser initialized successfully: chromium
+2026-12-19 10:41:46 INFO  [main] Log - Clicking footer link: About Us
+2026-12-19 10:41:46 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:41:46 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:41:46 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:41:47 INFO  [main] BaseTest - Browser initialized successfully: chromium
+2026-12-19 10:41:47 INFO  [main] Log - Clicking footer link: Privacy Policy
+2026-12-19 10:41:47 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:41:48 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:41:48 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:41:48 INFO  [main] BaseTest - Browser initialized successfully: chromium
+2026-12-19 10:41:48 INFO  [main] Log - Clicking footer link: Terms & Conditions
+2026-12-19 10:41:49 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:41:49 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:41:49 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:41:50 INFO  [main] BaseTest - Browser initialized successfully: chromium
+2026-12-19 10:41:50 INFO  [main] Log - Clicking footer link: Delivery Information
+2026-12-19 10:41:50 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:41:51 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:41:51 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:41:52 INFO  [main] BaseTest - Browser initialized successfully: chromium
+2026-12-19 10:41:52 INFO  [main] Log - Clicking footer link: Site Map
+2026-12-19 10:41:52 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:41:53 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:41:53 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:41:54 INFO  [main] BaseTest - Browser initialized successfully: chromium
+2026-12-19 10:41:54 INFO  [main] Log - Clicking footer link: Brands
+2026-12-19 10:41:54 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:41:54 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:41:54 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:41:55 INFO  [main] BaseTest - Browser initialized successfully: chromium
+2026-12-19 10:41:55 INFO  [main] Log - Clicking footer link: Specials
+2026-12-19 10:41:56 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:41:56 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:41:56 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:41:57 INFO  [main] BaseTest - Browser initialized successfully: chromium
+2026-12-19 10:41:57 INFO  [main] Log - Clicking footer link: Gift Certificates
+2026-12-19 10:41:57 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:41:58 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:41:58 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:41:59 INFO  [main] BaseTest - Browser initialized successfully: chromium
+2026-12-19 10:41:59 INFO  [main] Log - Searching for product: MacBook
+2026-12-19 10:41:59 INFO  [main] Log - Opening product from search results: MacBook
+2026-12-19 10:41:59 INFO  [main] Log - Opening Specification tab
+2026-12-19 10:41:59 INFO  [main] Log - Opening Reviews tab
+2026-12-19 10:41:59 INFO  [main] Log - Opening Description tab
+2026-12-19 10:41:59 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:42:00 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:42:00 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:42:01 INFO  [main] BaseTest - Browser initialized successfully: chromium
+2026-12-19 10:42:01 INFO  [main] Log - Searching for product: iPhone
+2026-12-19 10:42:01 INFO  [main] Log - Opening product from search results: iPhone
+2026-12-19 10:42:01 INFO  [main] Log - Opening Reviews tab
+2026-12-19 10:42:02 INFO  [main] Log - Opening Description tab
+2026-12-19 10:42:02 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:42:02 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:42:02 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:42:03 INFO  [main] BaseTest - Browser initialized successfully: chromium
+2026-12-19 10:42:03 INFO  [main] Log - Searching for product: MacBook
+2026-12-19 10:42:03 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:42:04 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:42:04 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:42:05 INFO  [main] BaseTest - Browser initialized successfully: chromium
+2026-12-19 10:42:05 INFO  [main] Log - Searching for product: Mac
+2026-12-19 10:42:05 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:42:06 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:42:06 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:42:06 INFO  [main] BaseTest - Browser initialized successfully: chromium
+2026-12-19 10:42:06 INFO  [main] Log - Searching for product: IPHONE
+2026-12-19 10:42:07 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:42:07 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:42:07 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:42:08 INFO  [main] BaseTest - Browser initialized successfully: chromium
+2026-12-19 10:42:08 INFO  [main] Log - Searching for product: MacBook
+2026-12-19 10:42:09 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:42:09 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:42:09 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:42:10 INFO  [main] BaseTest - Browser initialized successfully: chromium
+2026-12-19 10:42:10 INFO  [main] Log - Searching for product: xyznonexistent123
+2026-12-19 10:42:10 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:42:11 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:42:11 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:42:12 INFO  [main] BaseTest - Browser initialized successfully: chromium
+2026-12-19 10:42:12 INFO  [main] Log - Searching for product: @#$%^&*
+2026-12-19 10:42:12 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:42:12 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:42:12 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:42:13 INFO  [main] BaseTest - Browser initialized successfully: chromium
+2026-12-19 10:42:13 INFO  [main] Log - Searching for product: 
+2026-12-19 10:42:14 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:42:14 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:42:14 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:42:15 INFO  [main] BaseTest - Browser initialized successfully: chromium
+2026-12-19 10:42:15 INFO  [main] Log - Searching for product: MacBook
+2026-12-19 10:42:15 INFO  [main] Log - Opening product from search results: MacBook
+2026-12-19 10:42:16 INFO  [main] Log - Setting product quantity to: 1
+2026-12-19 10:42:16 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-19 10:42:16 INFO  [main] Log - Searching for product: iPhone
+2026-12-19 10:42:16 INFO  [main] Log - Opening product from search results: iPhone
+2026-12-19 10:42:16 INFO  [main] Log - Setting product quantity to: 2
+2026-12-19 10:42:16 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-19 10:42:16 INFO  [main] Log - Clicking top-bar Shopping Cart link
+2026-12-19 10:42:17 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:42:17 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:42:18 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:42:22 INFO  [main] BaseTest - Browser initialized successfully: firefox
+2026-12-19 10:42:22 INFO  [main] Log - Hovering category dropdown: Desktops
+2026-12-19 10:42:23 INFO  [main] Log - Clicking Show All for category: Desktops
+2026-12-19 10:42:25 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:42:25 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:42:25 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:42:29 INFO  [main] BaseTest - Browser initialized successfully: firefox
+2026-12-19 10:42:29 INFO  [main] Log - Hovering category dropdown: Desktops
+2026-12-19 10:42:29 INFO  [main] Log - Selecting subcategory: Mac
+2026-12-19 10:42:31 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:42:32 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:42:32 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:42:35 INFO  [main] BaseTest - Browser initialized successfully: firefox
+2026-12-19 10:42:35 INFO  [main] Log - Hovering category dropdown: Desktops
+2026-12-19 10:42:35 INFO  [main] Log - Selecting subcategory: PC
+2026-12-19 10:42:36 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:42:37 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:42:37 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:42:48 INFO  [main] BaseTest - Browser initialized successfully: firefox
+2026-12-19 10:42:49 INFO  [main] Log - Navigating to direct category: Tablets
+2026-12-19 10:42:49 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:42:50 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:42:50 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:42:53 INFO  [main] BaseTest - Browser initialized successfully: firefox
+2026-12-19 10:42:53 INFO  [main] Log - Navigating to direct category: Phones & PDAs
+2026-12-19 10:42:55 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:42:56 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:42:56 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:42:59 INFO  [main] BaseTest - Browser initialized successfully: firefox
+2026-12-19 10:42:59 INFO  [main] Log - Searching for product: iPhone
+2026-12-19 10:43:00 INFO  [main] Log - Opening product from search results: iPhone
+2026-12-19 10:43:01 INFO  [main] Log - Setting product quantity to: 1
+2026-12-19 10:43:01 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-19 10:43:01 INFO  [main] Log - Searching for product: MacBook
+2026-12-19 10:43:02 INFO  [main] Log - Opening product from search results: MacBook
+2026-12-19 10:43:02 INFO  [main] Log - Setting product quantity to: 1
+2026-12-19 10:43:02 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-19 10:43:03 INFO  [main] Log - Clicking top-bar Shopping Cart link
+2026-12-19 10:43:03 INFO  [main] Log - Clicking Checkout button on Shopping Cart page
+2026-12-19 10:43:04 INFO  [main] Log - Selecting Guest Checkout option
+2026-12-19 10:43:04 INFO  [main] Log - Filling guest checkout personal and shipping details
+2026-12-19 10:43:04 INFO  [main] Log - Selecting Flat Rate Shipping Method
+2026-12-19 10:43:05 INFO  [main] Log - Selecting Cash On Delivery Payment Method
+2026-12-19 10:43:05 INFO  [main] Log - Entering order comment
+2026-12-19 10:43:06 INFO  [main] Log - Confirming order
+2026-12-19 10:43:06 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:43:07 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:43:07 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:43:10 INFO  [main] BaseTest - Browser initialized successfully: firefox
+2026-12-19 10:43:10 INFO  [main] Log - Opening My Account dropdown
+2026-12-19 10:43:11 INFO  [main] Log - Selecting My Account option: Register
+2026-12-19 10:43:11 INFO  [main] Log - Entering First Name: Emma
+2026-12-19 10:43:11 INFO  [main] Log - Entering Last Name: Watson
+2026-12-19 10:43:11 INFO  [main] Log - Entering E-Mail: userchk_0258aeb1@example.com
+2026-12-19 10:43:11 INFO  [main] Log - Entering Password
+2026-12-19 10:43:12 INFO  [main] Log - Setting Newsletter subscription to: false
+2026-12-19 10:43:12 INFO  [main] Log - Setting Privacy Policy agreement to: true
+2026-12-19 10:43:12 INFO  [main] Log - Submitting registration form
+2026-12-19 10:43:12 INFO  [main] Log - Searching for product: iPhone
+2026-12-19 10:43:13 INFO  [main] Log - Opening product from search results: iPhone
+2026-12-19 10:43:13 INFO  [main] Log - Setting product quantity to: 2
+2026-12-19 10:43:13 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-19 10:43:14 INFO  [main] Log - Clicking top-bar Shopping Cart link
+2026-12-19 10:43:14 INFO  [main] Log - Clicking Checkout button on Shopping Cart page
+2026-12-19 10:43:14 INFO  [main] Log - Filling logged-in shipping address
+2026-12-19 10:43:15 INFO  [main] Log - Selecting Flat Rate Shipping Method
+2026-12-19 10:43:15 INFO  [main] Log - Selecting Cash On Delivery Payment Method
+2026-12-19 10:43:16 INFO  [main] Log - Entering order comment
+2026-12-19 10:43:16 INFO  [main] Log - Confirming order
+2026-12-19 10:43:16 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:43:17 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:43:17 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:43:20 INFO  [main] BaseTest - Browser initialized successfully: firefox
+2026-12-19 10:43:21 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:43:22 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:43:22 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:43:25 INFO  [main] BaseTest - Browser initialized successfully: firefox
+2026-12-19 10:43:25 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:43:26 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:43:26 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:43:29 INFO  [main] BaseTest - Browser initialized successfully: firefox
+2026-12-19 10:43:29 INFO  [main] Log - Opening My Account dropdown
+2026-12-19 10:43:30 INFO  [main] Log - Selecting My Account option: Login
+2026-12-19 10:43:31 INFO  [main] Log - Entering login email: pwtest_1797391640970@example.com
+2026-12-19 10:43:31 INFO  [main] Log - Entering login password
+2026-12-19 10:43:31 INFO  [main] Log - Clicking Login button
+2026-12-19 10:43:31 INFO  [main] Log - Opening My Account dropdown
+2026-12-19 10:43:32 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:43:32 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:43:32 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:43:36 INFO  [main] BaseTest - Browser initialized successfully: firefox
+2026-12-19 10:43:36 INFO  [main] Log - Clicking footer link: About Us
+2026-12-19 10:43:36 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:43:37 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:43:37 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:43:40 INFO  [main] BaseTest - Browser initialized successfully: firefox
+2026-12-19 10:43:40 INFO  [main] Log - Clicking footer link: Privacy Policy
+2026-12-19 10:43:41 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:43:42 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:43:42 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:43:45 INFO  [main] BaseTest - Browser initialized successfully: firefox
+2026-12-19 10:43:45 INFO  [main] Log - Clicking footer link: Terms & Conditions
+2026-12-19 10:43:46 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:43:47 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:43:47 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:43:50 INFO  [main] BaseTest - Browser initialized successfully: firefox
+2026-12-19 10:43:50 INFO  [main] Log - Clicking footer link: Delivery Information
+2026-12-19 10:43:51 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:43:52 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:43:52 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:43:56 INFO  [main] BaseTest - Browser initialized successfully: firefox
+2026-12-19 10:43:56 INFO  [main] Log - Clicking footer link: Site Map
+2026-12-19 10:43:57 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:43:57 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:43:57 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:44:00 INFO  [main] BaseTest - Browser initialized successfully: firefox
+2026-12-19 10:44:00 INFO  [main] Log - Clicking footer link: Brands
+2026-12-19 10:44:01 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:44:03 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:44:03 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:44:06 INFO  [main] BaseTest - Browser initialized successfully: firefox
+2026-12-19 10:44:06 INFO  [main] Log - Clicking footer link: Specials
+2026-12-19 10:44:07 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:44:08 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:44:08 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:44:11 INFO  [main] BaseTest - Browser initialized successfully: firefox
+2026-12-19 10:44:11 INFO  [main] Log - Clicking footer link: Gift Certificates
+2026-12-19 10:44:12 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:44:13 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:44:13 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:44:16 INFO  [main] BaseTest - Browser initialized successfully: firefox
+2026-12-19 10:44:16 INFO  [main] Log - Searching for product: MacBook
+2026-12-19 10:44:17 INFO  [main] Log - Opening product from search results: MacBook
+2026-12-19 10:44:18 INFO  [main] Log - Opening Specification tab
+2026-12-19 10:44:19 INFO  [main] Log - Opening Reviews tab
+2026-12-19 10:44:19 INFO  [main] Log - Opening Description tab
+2026-12-19 10:44:19 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:44:19 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:44:19 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:44:22 INFO  [main] BaseTest - Browser initialized successfully: firefox
+2026-12-19 10:44:22 INFO  [main] Log - Searching for product: iPhone
+2026-12-19 10:44:23 INFO  [main] Log - Opening product from search results: iPhone
+2026-12-19 10:44:24 INFO  [main] Log - Opening Reviews tab
+2026-12-19 10:44:25 INFO  [main] Log - Opening Description tab
+2026-12-19 10:44:25 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:44:25 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:44:25 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:44:29 INFO  [main] BaseTest - Browser initialized successfully: firefox
+2026-12-19 10:44:29 INFO  [main] Log - Searching for product: MacBook
+2026-12-19 10:44:30 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:44:31 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:44:31 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:44:34 INFO  [main] BaseTest - Browser initialized successfully: firefox
+2026-12-19 10:44:34 INFO  [main] Log - Searching for product: Mac
+2026-12-19 10:44:35 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:44:36 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:44:36 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:44:39 INFO  [main] BaseTest - Browser initialized successfully: firefox
+2026-12-19 10:44:39 INFO  [main] Log - Searching for product: IPHONE
+2026-12-19 10:44:41 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:44:42 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:44:42 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:44:45 INFO  [main] BaseTest - Browser initialized successfully: firefox
+2026-12-19 10:44:45 INFO  [main] Log - Searching for product: MacBook
+2026-12-19 10:44:46 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:44:47 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:44:47 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:44:50 INFO  [main] BaseTest - Browser initialized successfully: firefox
+2026-12-19 10:44:50 INFO  [main] Log - Searching for product: xyznonexistent123
+2026-12-19 10:44:52 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:44:53 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:44:53 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:44:56 INFO  [main] BaseTest - Browser initialized successfully: firefox
+2026-12-19 10:44:56 INFO  [main] Log - Searching for product: @#$%^&*
+2026-12-19 10:44:57 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:44:59 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:44:59 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:45:02 INFO  [main] BaseTest - Browser initialized successfully: firefox
+2026-12-19 10:45:02 INFO  [main] Log - Searching for product: 
+2026-12-19 10:45:03 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:45:04 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:45:04 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:45:07 INFO  [main] BaseTest - Browser initialized successfully: firefox
+2026-12-19 10:45:07 INFO  [main] Log - Searching for product: MacBook
+2026-12-19 10:45:08 INFO  [main] Log - Opening product from search results: MacBook
+2026-12-19 10:45:09 INFO  [main] Log - Setting product quantity to: 1
+2026-12-19 10:45:09 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-19 10:45:10 INFO  [main] Log - Searching for product: iPhone
+2026-12-19 10:45:10 INFO  [main] Log - Opening product from search results: iPhone
+2026-12-19 10:45:11 INFO  [main] Log - Setting product quantity to: 2
+2026-12-19 10:45:11 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-19 10:45:11 INFO  [main] Log - Clicking top-bar Shopping Cart link
+2026-12-19 10:45:11 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:45:12 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:45:12 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:45:15 INFO  [main] BaseTest - Browser initialized successfully: webkit
+2026-12-19 10:45:15 INFO  [main] Log - Hovering category dropdown: Desktops
+2026-12-19 10:45:15 INFO  [main] Log - Clicking Show All for category: Desktops
+2026-12-19 10:45:16 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:45:16 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:45:16 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:45:17 INFO  [main] BaseTest - Browser initialized successfully: webkit
+2026-12-19 10:45:17 INFO  [main] Log - Hovering category dropdown: Desktops
+2026-12-19 10:45:17 INFO  [main] Log - Selecting subcategory: Mac
+2026-12-19 10:45:17 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:45:17 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:45:17 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:45:19 INFO  [main] BaseTest - Browser initialized successfully: webkit
+2026-12-19 10:45:19 INFO  [main] Log - Hovering category dropdown: Desktops
+2026-12-19 10:45:19 INFO  [main] Log - Selecting subcategory: PC
+2026-12-19 10:45:19 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:45:19 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:45:19 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:45:20 INFO  [main] BaseTest - Browser initialized successfully: webkit
+2026-12-19 10:45:20 INFO  [main] Log - Navigating to direct category: Tablets
+2026-12-19 10:45:21 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:45:21 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:45:21 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:45:22 INFO  [main] BaseTest - Browser initialized successfully: webkit
+2026-12-19 10:45:22 INFO  [main] Log - Navigating to direct category: Phones & PDAs
+2026-12-19 10:45:22 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:45:22 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:45:22 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:45:23 INFO  [main] BaseTest - Browser initialized successfully: webkit
+2026-12-19 10:45:23 INFO  [main] Log - Searching for product: iPhone
+2026-12-19 10:45:24 INFO  [main] Log - Opening product from search results: iPhone
+2026-12-19 10:45:24 INFO  [main] Log - Setting product quantity to: 1
+2026-12-19 10:45:24 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-19 10:45:25 INFO  [main] Log - Searching for product: MacBook
+2026-12-19 10:45:25 INFO  [main] Log - Opening product from search results: MacBook
+2026-12-19 10:45:25 INFO  [main] Log - Setting product quantity to: 1
+2026-12-19 10:45:25 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-19 10:45:26 INFO  [main] Log - Clicking top-bar Shopping Cart link
+2026-12-19 10:45:26 INFO  [main] Log - Clicking Checkout button on Shopping Cart page
+2026-12-19 10:45:27 INFO  [main] Log - Selecting Guest Checkout option
+2026-12-19 10:45:27 INFO  [main] Log - Filling guest checkout personal and shipping details
+2026-12-19 10:45:28 INFO  [main] Log - Selecting Flat Rate Shipping Method
+2026-12-19 10:45:28 INFO  [main] Log - Selecting Cash On Delivery Payment Method
+2026-12-19 10:45:29 INFO  [main] Log - Entering order comment
+2026-12-19 10:45:29 INFO  [main] Log - Confirming order
+2026-12-19 10:45:29 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:45:29 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:45:29 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:45:30 INFO  [main] BaseTest - Browser initialized successfully: webkit
+2026-12-19 10:45:30 INFO  [main] Log - Opening My Account dropdown
+2026-12-19 10:45:31 INFO  [main] Log - Selecting My Account option: Register
+2026-12-19 10:45:31 INFO  [main] Log - Entering First Name: Emma
+2026-12-19 10:45:31 INFO  [main] Log - Entering Last Name: Watson
+2026-12-19 10:45:31 INFO  [main] Log - Entering E-Mail: userchk_160d63f4@example.com
+2026-12-19 10:45:31 INFO  [main] Log - Entering Password
+2026-12-19 10:45:31 INFO  [main] Log - Setting Newsletter subscription to: false
+2026-12-19 10:45:31 INFO  [main] Log - Setting Privacy Policy agreement to: true
+2026-12-19 10:45:31 INFO  [main] Log - Submitting registration form
+2026-12-19 10:45:32 INFO  [main] Log - Searching for product: iPhone
+2026-12-19 10:45:32 INFO  [main] Log - Opening product from search results: iPhone
+2026-12-19 10:45:32 INFO  [main] Log - Setting product quantity to: 2
+2026-12-19 10:45:32 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-19 10:45:33 INFO  [main] Log - Clicking top-bar Shopping Cart link
+2026-12-19 10:45:33 INFO  [main] Log - Clicking Checkout button on Shopping Cart page
+2026-12-19 10:45:34 INFO  [main] Log - Filling logged-in shipping address
+2026-12-19 10:45:34 INFO  [main] Log - Selecting Flat Rate Shipping Method
+2026-12-19 10:45:35 INFO  [main] Log - Selecting Cash On Delivery Payment Method
+2026-12-19 10:45:35 INFO  [main] Log - Entering order comment
+2026-12-19 10:45:36 INFO  [main] Log - Confirming order
+2026-12-19 10:45:36 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:45:36 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:45:36 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:45:37 INFO  [main] BaseTest - Browser initialized successfully: webkit
+2026-12-19 10:45:38 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:45:38 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:45:38 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:45:39 INFO  [main] BaseTest - Browser initialized successfully: webkit
+2026-12-19 10:45:39 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:45:39 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:45:39 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:45:40 INFO  [main] BaseTest - Browser initialized successfully: webkit
+2026-12-19 10:45:40 INFO  [main] Log - Opening My Account dropdown
+2026-12-19 10:45:40 INFO  [main] Log - Selecting My Account option: Login
+2026-12-19 10:45:40 INFO  [main] Log - Entering login email: pwtest_1797391640970@example.com
+2026-12-19 10:45:40 INFO  [main] Log - Entering login password
+2026-12-19 10:45:40 INFO  [main] Log - Clicking Login button
+2026-12-19 10:45:41 INFO  [main] Log - Opening My Account dropdown
+2026-12-19 10:45:41 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:45:41 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:45:41 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:45:42 INFO  [main] BaseTest - Browser initialized successfully: webkit
+2026-12-19 10:45:42 INFO  [main] Log - Clicking footer link: About Us
+2026-12-19 10:45:43 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:45:43 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:45:43 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:45:44 INFO  [main] BaseTest - Browser initialized successfully: webkit
+2026-12-19 10:45:44 INFO  [main] Log - Clicking footer link: Privacy Policy
+2026-12-19 10:45:44 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:45:44 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:45:44 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:45:45 INFO  [main] BaseTest - Browser initialized successfully: webkit
+2026-12-19 10:45:45 INFO  [main] Log - Clicking footer link: Terms & Conditions
+2026-12-19 10:45:46 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:45:46 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:45:46 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:45:47 INFO  [main] BaseTest - Browser initialized successfully: webkit
+2026-12-19 10:45:47 INFO  [main] Log - Clicking footer link: Delivery Information
+2026-12-19 10:45:47 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:45:47 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:45:47 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:45:48 INFO  [main] BaseTest - Browser initialized successfully: webkit
+2026-12-19 10:45:48 INFO  [main] Log - Clicking footer link: Site Map
+2026-12-19 10:45:49 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:45:49 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:45:49 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:45:50 INFO  [main] BaseTest - Browser initialized successfully: webkit
+2026-12-19 10:45:50 INFO  [main] Log - Clicking footer link: Brands
+2026-12-19 10:45:50 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:45:50 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:45:50 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:45:51 INFO  [main] BaseTest - Browser initialized successfully: webkit
+2026-12-19 10:45:51 INFO  [main] Log - Clicking footer link: Specials
+2026-12-19 10:45:52 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:45:52 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:45:52 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:45:53 INFO  [main] BaseTest - Browser initialized successfully: webkit
+2026-12-19 10:45:53 INFO  [main] Log - Clicking footer link: Gift Certificates
+2026-12-19 10:45:53 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:45:53 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:45:53 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:45:54 INFO  [main] BaseTest - Browser initialized successfully: webkit
+2026-12-19 10:45:54 INFO  [main] Log - Searching for product: MacBook
+2026-12-19 10:45:54 INFO  [main] Log - Opening product from search results: MacBook
+2026-12-19 10:45:55 INFO  [main] Log - Opening Specification tab
+2026-12-19 10:45:55 INFO  [main] Log - Opening Reviews tab
+2026-12-19 10:45:55 INFO  [main] Log - Opening Description tab
+2026-12-19 10:45:55 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:45:56 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:45:56 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:45:57 INFO  [main] BaseTest - Browser initialized successfully: webkit
+2026-12-19 10:45:57 INFO  [main] Log - Searching for product: iPhone
+2026-12-19 10:45:57 INFO  [main] Log - Opening product from search results: iPhone
+2026-12-19 10:45:57 INFO  [main] Log - Opening Reviews tab
+2026-12-19 10:45:57 INFO  [main] Log - Opening Description tab
+2026-12-19 10:45:58 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:45:58 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:45:58 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:45:59 INFO  [main] BaseTest - Browser initialized successfully: webkit
+2026-12-19 10:45:59 INFO  [main] Log - Searching for product: MacBook
+2026-12-19 10:45:59 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:45:59 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:45:59 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:46:00 INFO  [main] BaseTest - Browser initialized successfully: webkit
+2026-12-19 10:46:00 INFO  [main] Log - Searching for product: Mac
+2026-12-19 10:46:01 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:46:01 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:46:01 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:46:02 INFO  [main] BaseTest - Browser initialized successfully: webkit
+2026-12-19 10:46:02 INFO  [main] Log - Searching for product: IPHONE
+2026-12-19 10:46:03 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:46:03 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:46:03 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:46:04 INFO  [main] BaseTest - Browser initialized successfully: webkit
+2026-12-19 10:46:04 INFO  [main] Log - Searching for product: MacBook
+2026-12-19 10:46:04 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:46:04 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:46:04 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:46:05 INFO  [main] BaseTest - Browser initialized successfully: webkit
+2026-12-19 10:46:05 INFO  [main] Log - Searching for product: xyznonexistent123
+2026-12-19 10:46:06 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:46:06 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:46:06 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:46:07 INFO  [main] BaseTest - Browser initialized successfully: webkit
+2026-12-19 10:46:07 INFO  [main] Log - Searching for product: @#$%^&*
+2026-12-19 10:46:07 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:46:07 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:46:07 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:46:08 INFO  [main] BaseTest - Browser initialized successfully: webkit
+2026-12-19 10:46:08 INFO  [main] Log - Searching for product: 
+2026-12-19 10:46:09 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:46:09 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-19 10:46:09 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-19 10:46:10 INFO  [main] BaseTest - Browser initialized successfully: webkit
+2026-12-19 10:46:10 INFO  [main] Log - Searching for product: MacBook
+2026-12-19 10:46:10 INFO  [main] Log - Opening product from search results: MacBook
+2026-12-19 10:46:11 INFO  [main] Log - Setting product quantity to: 1
+2026-12-19 10:46:11 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-19 10:46:11 INFO  [main] Log - Searching for product: iPhone
+2026-12-19 10:46:11 INFO  [main] Log - Opening product from search results: iPhone
+2026-12-19 10:46:12 INFO  [main] Log - Setting product quantity to: 2
+2026-12-19 10:46:12 INFO  [main] Log - Clicking Add to Cart on Product Details page
+2026-12-19 10:46:12 INFO  [main] Log - Clicking top-bar Shopping Cart link
+2026-12-19 10:46:13 INFO  [main] BaseTest - Closing browser
+2026-12-19 10:46:13 INFO  [main] BaseTest - ========== Test Execution Completed ==========

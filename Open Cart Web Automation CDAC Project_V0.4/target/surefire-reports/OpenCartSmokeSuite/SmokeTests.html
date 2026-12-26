@@ -1,0 +1,773 @@
+<html>
+<head>
+<title>TestNG:  SmokeTests</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>SmokeTests</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>51/1/0</td>
+</tr><tr>
+<td>Started on:</td><td>Sat Dec 19 10:29:38 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>187 seconds (187862 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td>smoke </td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-failed'>
+<tr><td colspan='4' align='center'><b>FAILED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.opencart.tests.AddressBookTest.verifyAddressBookCrudAndLastDeleteGuard()'><b>verifyAddressBookCrudAndLastDeleteGuard</b><br>Test class: com.opencart.tests.AddressBookTest<br>Parameters: {scenario=uk_london_address, firstName=Oliver, lastName=Grant, company=Automation Ltd, address1=14 Fleet Street, address2=Floor 2, city=London, postcode=EC4Y 1AA, countryId=222, zoneId=3553, editCity=Manchester, editPostcode=M1 1AE}</td>
+<td><div><pre>org.opentest4j.AssertionFailedError: Locator expected to contain text
+Error: element(s) not found
+Expected: Your address has been successfully deleted
+Received: - navigation:
+  - list:
+    - listitem:
+      - link &quot;$ Currency &quot;:
+        - /url: &quot;#&quot;
+        - strong: $
+        - text: Currency 
+    - listitem
+  - list:
+    - listitem:
+      - link &quot;&quot;:
+        - /url: http://127.0.0.1:8081/index.php?route=information/contact&amp;language=en-gb
+      - text: &quot;123456789&quot;
+    - listitem:
+      - link &quot; My Account &quot;:
+        - /url: http://127.0.0.1:8081/index.php?route=account/account&amp;language=en-gb&amp;customer_token=07778b7e556b84f2d240e55ad9
+    - listitem:
+      - link &quot; Wish List (0)&quot;:
+        - /url: http://127.0.0.1:8081/index.php?route=account/wishlist&amp;language=en-gb&amp;customer_token=07778b7e556b84f2d240e55ad9
+    - listitem:
+      - link &quot; Shopping Cart&quot;:
+        - /url: http://127.0.0.1:8081/index.php?route=checkout/cart&amp;language=en-gb
+    - listitem:
+      - link &quot; Checkout&quot;:
+        - /url: http://127.0.0.1:8081/index.php?route=checkout/checkout&amp;language=en-gb
+- banner:
+  - link &quot;Your Store&quot;:
+    - /url: http://127.0.0.1:8081/index.php?route=common/home&amp;language=en-gb
+    - img &quot;Your Store&quot;
+  - textbox &quot;Search&quot;
+  - button &quot;&quot;
+  - button &quot; 0 item(s) - $0.00&quot;
+- main:
+  - navigation:
+    - list:
+      - listitem:
+        - link &quot;Desktops&quot;:
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&amp;language=en-gb&amp;path=20
+      - listitem:
+        - link &quot;Laptops &amp; Notebooks&quot;:
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&amp;language=en-gb&amp;path=18
+      - listitem:
+        - link &quot;Components&quot;:
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&amp;language=en-gb&amp;path=25
+      - listitem:
+        - link &quot;Tablets&quot;:
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&amp;language=en-gb&amp;path=57
+      - listitem:
+        - link &quot;Software&quot;:
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&amp;language=en-gb&amp;path=17
+      - listitem:
+        - link &quot;Phones &amp; PDAs&quot;:
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&amp;language=en-gb&amp;path=24
+      - listitem:
+        - link &quot;Cameras&quot;:
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&amp;language=en-gb&amp;path=33
+      - listitem:
+        - link &quot;MP3 Players&quot;:
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&amp;language=en-gb&amp;path=34
+  - list:
+    - listitem:
+      - link &quot;&quot;:
+        - /url: http://127.0.0.1:8081/index.php?route=common/home&amp;language=en-gb
+    - listitem:
+      - link &quot;Account&quot;:
+        - /url: http://127.0.0.1:8081/index.php?route=account/account&amp;language=en-gb&amp;customer_token=07778b7e556b84f2d240e55ad9
+    - listitem:
+      - link &quot;Address Book&quot;:
+        - /url: http://127.0.0.1:8081/index.php?route=account/address&amp;language=en-gb&amp;customer_token=07778b7e556b84f2d240e55ad9
+  - heading &quot;Address Book Entries&quot; [level=1]
+  - text: &quot; Warning: Default address required!&quot;
+  - button
+  - table:
+    - rowgroup:
+      - row &quot;Oliver Grant Automation Ltd 14 Fleet Street Floor 2 Manchester, Greater London M1 1AE United Kingdom  &quot;:
+        - cell &quot;Oliver Grant Automation Ltd 14 Fleet Street Floor 2 Manchester, Greater London M1 1AE United Kingdom&quot;
+        - cell &quot; &quot;:
+          - link &quot;&quot;:
+            - /url: http://127.0.0.1:8081/index.php?route=account/address.form&amp;language=en-gb&amp;customer_token=07778b7e556b84f2d240e55ad9&amp;address_id=26
+          - link &quot;&quot;:
+            - /url: http://127.0.0.1:8081/index.php?route=account/address.delete&amp;language=en-gb&amp;customer_token=07778b7e556b84f2d240e55ad9&amp;address_id=26
+      - row &quot;Second User Second Co 99 Oxford Street Bristol, Greater London BS1 1AA United Kingdom  Delete&quot;:
+        - cell &quot;Second User Second Co 99 Oxford Street Bristol, Greater London BS1 1AA United Kingdom&quot;
+        - cell &quot; Delete&quot;:
+          - link &quot;&quot;:
+            - /url: http://127.0.0.1:8081/index.php?route=account/address.form&amp;language=en-gb&amp;customer_token=07778b7e556b84f2d240e55ad9&amp;address_id=27
+          - link &quot;Delete&quot;:
+            - /url: http://127.0.0.1:8081/index.php?route=account/address.delete&amp;language=en-gb&amp;customer_token=07778b7e556b84f2d240e55ad9&amp;address_id=27
+            - text: 
+  - link &quot;Back&quot;:
+    - /url: http://127.0.0.1:8081/index.php?route=account/account&amp;language=en-gb&amp;customer_token=07778b7e556b84f2d240e55ad9
+  - link &quot;New Address&quot;:
+    - /url: http://127.0.0.1:8081/index.php?route=account/address.form&amp;language=en-gb&amp;customer_token=07778b7e556b84f2d240e55ad9
+  - complementary:
+    - link &quot;My Account&quot;:
+      - /url: http://127.0.0.1:8081/index.php?route=account/account&amp;language=en-gb&amp;customer_token=07778b7e556b84f2d240e55ad9
+    - link &quot;Edit Account&quot;:
+      - /url: http://127.0.0.1:8081/index.php?route=account/edit&amp;language=en-gb&amp;customer_token=07778b7e556b84f2d240e55ad9
+    - link &quot;Password&quot;:
+      - /url: http://127.0.0.1:8081/index.php?route=account/password&amp;language=en-gb&amp;customer_token=07778b7e556b84f2d240e55ad9
+    - link &quot;Address Book&quot;:
+      - /url: http://127.0.0.1:8081/index.php?route=account/address&amp;language=en-gb&amp;customer_token=07778b7e556b84f2d240e55ad9
+    - link &quot;Wish List&quot;:
+      - /url: http://127.0.0.1:8081/index.php?route=account/wishlist&amp;language=en-gb&amp;customer_token=07778b7e556b84f2d240e55ad9
+    - link &quot;Order History&quot;:
+      - /url: http://127.0.0.1:8081/index.php?route=account/order&amp;language=en-gb&amp;customer_token=07778b7e556b84f2d240e55ad9
+    - link &quot;Downloads&quot;:
+      - /url: http://127.0.0.1:8081/index.php?route=account/download&amp;language=en-gb&amp;customer_token=07778b7e556b84f2d240e55ad9
+    - link &quot;Subscriptions&quot;:
+      - /url: http://127.0.0.1:8081/index.php?route=account/subscription&amp;language=en-gb&amp;customer_token=07778b7e556b84f2d240e55ad9
+    - link &quot;Reward Points&quot;:
+      - /url: http://127.0.0.1:8081/index.php?route=account/reward&amp;language=en-gb&amp;customer_token=07778b7e556b84f2d240e55ad9
+    - link &quot;Returns&quot;:
+      - /url: http://127.0.0.1:8081/index.php?route=account/returns&amp;language=en-gb&amp;customer_token=07778b7e556b84f2d240e55ad9
+    - link &quot;Transactions&quot;:
+      - /url: http://127.0.0.1:8081/index.php?route=account/transaction&amp;language=en-gb&amp;customer_token=07778b7e556b84f2d240e55ad9
+    - link &quot;Newsletter&quot;:
+      - /url: http://127.0.0.1:8081/index.php?route=account/newsletter&amp;language=en-gb&amp;customer_token=07778b7e556b84f2d240e55ad9
+    - link &quot;Logout&quot;:
+      - /url: http://127.0.0.1:8081/index.php?route=account/logout&amp;language=en-gb
+- contentinfo:
+  - heading &quot;Information&quot; [level=5]
+  - list:
+    - listitem:
+      - link &quot;Terms &amp; Conditions&quot;:
+        - /url: http://127.0.0.1:8081/index.php?route=information/information&amp;language=en-gb&amp;information_id=2
+    - listitem:
+      - link &quot;Delivery Information&quot;:
+        - /url: http://127.0.0.1:8081/index.php?route=information/information&amp;language=en-gb&amp;information_id=4
+    - listitem:
+      - link &quot;About Us&quot;:
+        - /url: http://127.0.0.1:8081/index.php?route=information/information&amp;language=en-gb&amp;information_id=1
+    - listitem:
+      - link &quot;Privacy Policy&quot;:
+        - /url: http://127.0.0.1:8081/index.php?route=information/information&amp;language=en-gb&amp;information_id=3
+  - heading &quot;Customer Service&quot; [level=5]
+  - list:
+    - listitem:
+      - link &quot;Contact Us&quot;:
+        - /url: http://127.0.0.1:8081/index.php?route=information/contact&amp;language=en-gb
+    - listitem:
+      - link &quot;Returns&quot;:
+        - /url: http://127.0.0.1:8081/index.php?route=account/returns.add&amp;language=en-gb
+    - listitem:
+      - link &quot;Site Map&quot;:
+        - /url: http://127.0.0.1:8081/index.php?route=information/sitemap&amp;language=en-gb
+  - heading &quot;Extras&quot; [level=5]
+  - list:
+    - listitem:
+      - link &quot;Brands&quot;:
+        - /url: http://127.0.0.1:8081/index.php?route=product/manufacturer&amp;language=en-gb
+    - listitem:
+      - link &quot;Gift Certificates&quot;:
+        - /url: http://127.0.0.1:8081/index.php?route=checkout/voucher&amp;language=en-gb
+    - listitem:
+      - link &quot;Affiliate&quot;:
+        - /url: http://127.0.0.1:8081/index.php?route=account/affiliate&amp;language=en-gb&amp;customer_token=07778b7e556b84f2d240e55ad9
+    - listitem:
+      - link &quot;Specials&quot;:
+        - /url: http://127.0.0.1:8081/index.php?route=product/special&amp;language=en-gb&amp;customer_token=07778b7e556b84f2d240e55ad9
+  - heading &quot;My Account&quot; [level=5]
+  - list:
+    - listitem:
+      - link &quot;My Account&quot;:
+        - /url: http://127.0.0.1:8081/index.php?route=account/account&amp;language=en-gb&amp;customer_token=07778b7e556b84f2d240e55ad9
+    - listitem:
+      - link &quot;Order History&quot;:
+        - /url: http://127.0.0.1:8081/index.php?route=account/order&amp;language=en-gb&amp;customer_token=07778b7e556b84f2d240e55ad9
+    - listitem:
+      - link &quot;Wish List&quot;:
+        - /url: http://127.0.0.1:8081/index.php?route=account/wishlist&amp;language=en-gb&amp;customer_token=07778b7e556b84f2d240e55ad9
+    - listitem:
+      - link &quot;Newsletter&quot;:
+        - /url: http://127.0.0.1:8081/index.php?route=account/newsletter&amp;language=en-gb&amp;customer_token=07778b7e556b84f2d240e55ad9
+  - separator
+  - paragraph:
+    - text: Powered By
+    - link &quot;OpenCart&quot;:
+      - /url: https://www.opencart.com
+    - text: Your Store © 2026
+- tooltip &quot;Delete&quot;
+
+Call log:
+  - Assert &quot;containsText&quot; locator(&quot;#alert .alert.alert-success, .alert.alert-success&quot;).first() with timeout 5000ms
+  - waiting for locator(&quot;#alert .alert.alert-success, .alert.alert-success&quot;).first()
+    - locator resolved to &lt;div class=&quot;alert alert-success alert-dismissible&quot;&gt;…&lt;/div&gt;
+    - unexpected value &quot; Your address has been successfully updated&quot;
+	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:81)
+	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:47)
+	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:39)
+	at com.microsoft.playwright.impl.LocatorAssertionsImpl.containsText(LocatorAssertionsImpl.java:75)
+	at com.microsoft.playwright.assertions.LocatorAssertions.containsText(LocatorAssertions.java:1024)
+	at com.opencart.tests.AddressBookTest.verifyAddressBookCrudAndLastDeleteGuard(AddressBookTest.java:110)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+... Removed 29 stack frames</pre></div><a href='#' onClick='toggleBox("stack-trace1735962278", this, "Click to show all stack frames", "Click to hide stack frames")'>Click to show all stack frames</a>
+<div class='stack-trace' id='stack-trace1735962278'><pre>org.opentest4j.AssertionFailedError: Locator expected to contain text
+Error: element(s) not found
+Expected: Your address has been successfully deleted
+Received: - navigation:
+  - list:
+    - listitem:
+      - link &quot;$ Currency &quot;:
+        - /url: &quot;#&quot;
+        - strong: $
+        - text: Currency 
+    - listitem
+  - list:
+    - listitem:
+      - link &quot;&quot;:
+        - /url: http://127.0.0.1:8081/index.php?route=information/contact&amp;language=en-gb
+      - text: &quot;123456789&quot;
+    - listitem:
+      - link &quot; My Account &quot;:
+        - /url: http://127.0.0.1:8081/index.php?route=account/account&amp;language=en-gb&amp;customer_token=07778b7e556b84f2d240e55ad9
+    - listitem:
+      - link &quot; Wish List (0)&quot;:
+        - /url: http://127.0.0.1:8081/index.php?route=account/wishlist&amp;language=en-gb&amp;customer_token=07778b7e556b84f2d240e55ad9
+    - listitem:
+      - link &quot; Shopping Cart&quot;:
+        - /url: http://127.0.0.1:8081/index.php?route=checkout/cart&amp;language=en-gb
+    - listitem:
+      - link &quot; Checkout&quot;:
+        - /url: http://127.0.0.1:8081/index.php?route=checkout/checkout&amp;language=en-gb
+- banner:
+  - link &quot;Your Store&quot;:
+    - /url: http://127.0.0.1:8081/index.php?route=common/home&amp;language=en-gb
+    - img &quot;Your Store&quot;
+  - textbox &quot;Search&quot;
+  - button &quot;&quot;
+  - button &quot; 0 item(s) - $0.00&quot;
+- main:
+  - navigation:
+    - list:
+      - listitem:
+        - link &quot;Desktops&quot;:
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&amp;language=en-gb&amp;path=20
+      - listitem:
+        - link &quot;Laptops &amp; Notebooks&quot;:
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&amp;language=en-gb&amp;path=18
+      - listitem:
+        - link &quot;Components&quot;:
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&amp;language=en-gb&amp;path=25
+      - listitem:
+        - link &quot;Tablets&quot;:
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&amp;language=en-gb&amp;path=57
+      - listitem:
+        - link &quot;Software&quot;:
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&amp;language=en-gb&amp;path=17
+      - listitem:
+        - link &quot;Phones &amp; PDAs&quot;:
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&amp;language=en-gb&amp;path=24
+      - listitem:
+        - link &quot;Cameras&quot;:
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&amp;language=en-gb&amp;path=33
+      - listitem:
+        - link &quot;MP3 Players&quot;:
+          - /url: http://127.0.0.1:8081/index.php?route=product/category&amp;language=en-gb&amp;path=34
+  - list:
+    - listitem:
+      - link &quot;&quot;:
+        - /url: http://127.0.0.1:8081/index.php?route=common/home&amp;language=en-gb
+    - listitem:
+      - link &quot;Account&quot;:
+        - /url: http://127.0.0.1:8081/index.php?route=account/account&amp;language=en-gb&amp;customer_token=07778b7e556b84f2d240e55ad9
+    - listitem:
+      - link &quot;Address Book&quot;:
+        - /url: http://127.0.0.1:8081/index.php?route=account/address&amp;language=en-gb&amp;customer_token=07778b7e556b84f2d240e55ad9
+  - heading &quot;Address Book Entries&quot; [level=1]
+  - text: &quot; Warning: Default address required!&quot;
+  - button
+  - table:
+    - rowgroup:
+      - row &quot;Oliver Grant Automation Ltd 14 Fleet Street Floor 2 Manchester, Greater London M1 1AE United Kingdom  &quot;:
+        - cell &quot;Oliver Grant Automation Ltd 14 Fleet Street Floor 2 Manchester, Greater London M1 1AE United Kingdom&quot;
+        - cell &quot; &quot;:
+          - link &quot;&quot;:
+            - /url: http://127.0.0.1:8081/index.php?route=account/address.form&amp;language=en-gb&amp;customer_token=07778b7e556b84f2d240e55ad9&amp;address_id=26
+          - link &quot;&quot;:
+            - /url: http://127.0.0.1:8081/index.php?route=account/address.delete&amp;language=en-gb&amp;customer_token=07778b7e556b84f2d240e55ad9&amp;address_id=26
+      - row &quot;Second User Second Co 99 Oxford Street Bristol, Greater London BS1 1AA United Kingdom  Delete&quot;:
+        - cell &quot;Second User Second Co 99 Oxford Street Bristol, Greater London BS1 1AA United Kingdom&quot;
+        - cell &quot; Delete&quot;:
+          - link &quot;&quot;:
+            - /url: http://127.0.0.1:8081/index.php?route=account/address.form&amp;language=en-gb&amp;customer_token=07778b7e556b84f2d240e55ad9&amp;address_id=27
+          - link &quot;Delete&quot;:
+            - /url: http://127.0.0.1:8081/index.php?route=account/address.delete&amp;language=en-gb&amp;customer_token=07778b7e556b84f2d240e55ad9&amp;address_id=27
+            - text: 
+  - link &quot;Back&quot;:
+    - /url: http://127.0.0.1:8081/index.php?route=account/account&amp;language=en-gb&amp;customer_token=07778b7e556b84f2d240e55ad9
+  - link &quot;New Address&quot;:
+    - /url: http://127.0.0.1:8081/index.php?route=account/address.form&amp;language=en-gb&amp;customer_token=07778b7e556b84f2d240e55ad9
+  - complementary:
+    - link &quot;My Account&quot;:
+      - /url: http://127.0.0.1:8081/index.php?route=account/account&amp;language=en-gb&amp;customer_token=07778b7e556b84f2d240e55ad9
+    - link &quot;Edit Account&quot;:
+      - /url: http://127.0.0.1:8081/index.php?route=account/edit&amp;language=en-gb&amp;customer_token=07778b7e556b84f2d240e55ad9
+    - link &quot;Password&quot;:
+      - /url: http://127.0.0.1:8081/index.php?route=account/password&amp;language=en-gb&amp;customer_token=07778b7e556b84f2d240e55ad9
+    - link &quot;Address Book&quot;:
+      - /url: http://127.0.0.1:8081/index.php?route=account/address&amp;language=en-gb&amp;customer_token=07778b7e556b84f2d240e55ad9
+    - link &quot;Wish List&quot;:
+      - /url: http://127.0.0.1:8081/index.php?route=account/wishlist&amp;language=en-gb&amp;customer_token=07778b7e556b84f2d240e55ad9
+    - link &quot;Order History&quot;:
+      - /url: http://127.0.0.1:8081/index.php?route=account/order&amp;language=en-gb&amp;customer_token=07778b7e556b84f2d240e55ad9
+    - link &quot;Downloads&quot;:
+      - /url: http://127.0.0.1:8081/index.php?route=account/download&amp;language=en-gb&amp;customer_token=07778b7e556b84f2d240e55ad9
+    - link &quot;Subscriptions&quot;:
+      - /url: http://127.0.0.1:8081/index.php?route=account/subscription&amp;language=en-gb&amp;customer_token=07778b7e556b84f2d240e55ad9
+    - link &quot;Reward Points&quot;:
+      - /url: http://127.0.0.1:8081/index.php?route=account/reward&amp;language=en-gb&amp;customer_token=07778b7e556b84f2d240e55ad9
+    - link &quot;Returns&quot;:
+      - /url: http://127.0.0.1:8081/index.php?route=account/returns&amp;language=en-gb&amp;customer_token=07778b7e556b84f2d240e55ad9
+    - link &quot;Transactions&quot;:
+      - /url: http://127.0.0.1:8081/index.php?route=account/transaction&amp;language=en-gb&amp;customer_token=07778b7e556b84f2d240e55ad9
+    - link &quot;Newsletter&quot;:
+      - /url: http://127.0.0.1:8081/index.php?route=account/newsletter&amp;language=en-gb&amp;customer_token=07778b7e556b84f2d240e55ad9
+    - link &quot;Logout&quot;:
+      - /url: http://127.0.0.1:8081/index.php?route=account/logout&amp;language=en-gb
+- contentinfo:
+  - heading &quot;Information&quot; [level=5]
+  - list:
+    - listitem:
+      - link &quot;Terms &amp; Conditions&quot;:
+        - /url: http://127.0.0.1:8081/index.php?route=information/information&amp;language=en-gb&amp;information_id=2
+    - listitem:
+      - link &quot;Delivery Information&quot;:
+        - /url: http://127.0.0.1:8081/index.php?route=information/information&amp;language=en-gb&amp;information_id=4
+    - listitem:
+      - link &quot;About Us&quot;:
+        - /url: http://127.0.0.1:8081/index.php?route=information/information&amp;language=en-gb&amp;information_id=1
+    - listitem:
+      - link &quot;Privacy Policy&quot;:
+        - /url: http://127.0.0.1:8081/index.php?route=information/information&amp;language=en-gb&amp;information_id=3
+  - heading &quot;Customer Service&quot; [level=5]
+  - list:
+    - listitem:
+      - link &quot;Contact Us&quot;:
+        - /url: http://127.0.0.1:8081/index.php?route=information/contact&amp;language=en-gb
+    - listitem:
+      - link &quot;Returns&quot;:
+        - /url: http://127.0.0.1:8081/index.php?route=account/returns.add&amp;language=en-gb
+    - listitem:
+      - link &quot;Site Map&quot;:
+        - /url: http://127.0.0.1:8081/index.php?route=information/sitemap&amp;language=en-gb
+  - heading &quot;Extras&quot; [level=5]
+  - list:
+    - listitem:
+      - link &quot;Brands&quot;:
+        - /url: http://127.0.0.1:8081/index.php?route=product/manufacturer&amp;language=en-gb
+    - listitem:
+      - link &quot;Gift Certificates&quot;:
+        - /url: http://127.0.0.1:8081/index.php?route=checkout/voucher&amp;language=en-gb
+    - listitem:
+      - link &quot;Affiliate&quot;:
+        - /url: http://127.0.0.1:8081/index.php?route=account/affiliate&amp;language=en-gb&amp;customer_token=07778b7e556b84f2d240e55ad9
+    - listitem:
+      - link &quot;Specials&quot;:
+        - /url: http://127.0.0.1:8081/index.php?route=product/special&amp;language=en-gb&amp;customer_token=07778b7e556b84f2d240e55ad9
+  - heading &quot;My Account&quot; [level=5]
+  - list:
+    - listitem:
+      - link &quot;My Account&quot;:
+        - /url: http://127.0.0.1:8081/index.php?route=account/account&amp;language=en-gb&amp;customer_token=07778b7e556b84f2d240e55ad9
+    - listitem:
+      - link &quot;Order History&quot;:
+        - /url: http://127.0.0.1:8081/index.php?route=account/order&amp;language=en-gb&amp;customer_token=07778b7e556b84f2d240e55ad9
+    - listitem:
+      - link &quot;Wish List&quot;:
+        - /url: http://127.0.0.1:8081/index.php?route=account/wishlist&amp;language=en-gb&amp;customer_token=07778b7e556b84f2d240e55ad9
+    - listitem:
+      - link &quot;Newsletter&quot;:
+        - /url: http://127.0.0.1:8081/index.php?route=account/newsletter&amp;language=en-gb&amp;customer_token=07778b7e556b84f2d240e55ad9
+  - separator
+  - paragraph:
+    - text: Powered By
+    - link &quot;OpenCart&quot;:
+      - /url: https://www.opencart.com
+    - text: Your Store © 2026
+- tooltip &quot;Delete&quot;
+
+Call log:
+  - Assert &quot;containsText&quot; locator(&quot;#alert .alert.alert-success, .alert.alert-success&quot;).first() with timeout 5000ms
+  - waiting for locator(&quot;#alert .alert.alert-success, .alert.alert-success&quot;).first()
+    - locator resolved to &lt;div class=&quot;alert alert-success alert-dismissible&quot;&gt;…&lt;/div&gt;
+    - unexpected value &quot; Your address has been successfully updated&quot;
+	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:81)
+	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:47)
+	at com.microsoft.playwright.impl.AssertionsBase.expectImpl(AssertionsBase.java:39)
+	at com.microsoft.playwright.impl.LocatorAssertionsImpl.containsText(LocatorAssertionsImpl.java:75)
+	at com.microsoft.playwright.assertions.LocatorAssertions.containsText(LocatorAssertions.java:1024)
+	at com.opencart.tests.AddressBookTest.verifyAddressBookCrudAndLastDeleteGuard(AddressBookTest.java:110)
+	at java.base/jdk.internal.reflect.DirectMethodHandleAccessor.invoke(DirectMethodHandleAccessor.java:103)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:580)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:686)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:992)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1597)
+	at org.testng.TestRunner.privateRun(TestRunner.java:739)
+	at org.testng.TestRunner.run(TestRunner.java:614)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.apache.maven.surefire.testng.TestNGExecutor.run(TestNGExecutor.java:308)
+	at org.apache.maven.surefire.testng.TestNGXmlTestSuite.execute(TestNGXmlTestSuite.java:71)
+	at org.apache.maven.surefire.testng.TestNGProvider.invoke(TestNGProvider.java:113)
+	at org.apache.maven.surefire.booter.ForkedBooter.runSuitesInProcess(ForkedBooter.java:385)
+	at org.apache.maven.surefire.booter.ForkedBooter.execute(ForkedBooter.java:162)
+	at org.apache.maven.surefire.booter.ForkedBooter.run(ForkedBooter.java:507)
+	at org.apache.maven.surefire.booter.ForkedBooter.main(ForkedBooter.java:495)
+</pre></div></td>
+<td>9</td>
+<td>com.opencart.tests.AddressBookTest@6f3c660a</td></tr>
+</table><p>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.opencart.tests.NavigationTest.verifyAllFooterInformationAndExtrasPages()'><b>verifyAllFooterInformationAndExtrasPages</b><br>Test class: com.opencart.tests.NavigationTest<br>Parameters: {linkText=Terms & Conditions, expectedRoute=route=information/information, expectedTitle=Terms & Conditions, headingTag=h1}</td>
+<td></td>
+<td>0</td>
+<td>com.opencart.tests.NavigationTest@134d26af</td></tr>
+<tr>
+<td title='com.opencart.tests.WishlistTest.verifyGuestWishlistPromptAndLoginRedirect()'><b>verifyGuestWishlistPromptAndLoginRedirect</b><br>Test class: com.opencart.tests.WishlistTest</td>
+<td></td>
+<td>7</td>
+<td>com.opencart.tests.WishlistTest@517d4a0d</td></tr>
+<tr>
+<td title='com.opencart.tests.WishlistTest.verifyWishlistMultipleAndDuplicateHandling()'><b>verifyWishlistMultipleAndDuplicateHandling</b><br>Test class: com.opencart.tests.WishlistTest<br>Parameters: pwtest_1797391640970@example.com, TestPassword123!</td>
+<td></td>
+<td>4</td>
+<td>com.opencart.tests.WishlistTest@517d4a0d</td></tr>
+<tr>
+<td title='com.opencart.tests.ContactUsTest.verifyContactUsScenarios()'><b>verifyContactUsScenarios</b><br>Test class: com.opencart.tests.ContactUsTest<br>Parameters: {scenario=invalid_email_short_enquiry, name=Al, email=invalid@, enquiry=Too short, isValid=false}</td>
+<td></td>
+<td>0</td>
+<td>com.opencart.tests.ContactUsTest@18a136ac</td></tr>
+<tr>
+<td title='com.opencart.tests.ContactUsTest.verifyContactUsScenarios()'><b>verifyContactUsScenarios</b><br>Test class: com.opencart.tests.ContactUsTest<br>Parameters: {scenario=empty_fields, name=, email=, enquiry=, isValid=false}</td>
+<td></td>
+<td>0</td>
+<td>com.opencart.tests.ContactUsTest@18a136ac</td></tr>
+<tr>
+<td title='com.opencart.tests.CheckoutTest.verifyCheckoutFlowsWithCartMapParity()'><b>verifyCheckoutFlowsWithCartMapParity</b><br>Test class: com.opencart.tests.CheckoutTest<br>Parameters: {scenario=logged_in_checkout, checkoutType=LOGGED_IN, product1=iPhone, qty1=2, product2=, qty2=0, firstName=Emma, lastName=Watson, emailPrefix=userchk, company=QA Corp, address1=10 Downing Street, address2=, city=London, postcode=SW1A 2AA, countryId=222, zoneId=3553, comment=Logged-in checkout verification}</td>
+<td></td>
+<td>4</td>
+<td>com.opencart.tests.CheckoutTest@1a6c1270</td></tr>
+<tr>
+<td title='com.opencart.tests.ProductDetailsTest.verifyProductMetadataAndTabs()'><b>verifyProductMetadataAndTabs</b><br>Test class: com.opencart.tests.ProductDetailsTest<br>Parameters: {scenario=iphone_cart_flow, productName=iPhone, initialQty=1, updatedQty=2, expectedBrand=, expectedCode=, expectedAvailability=In Stock, expectedPrice=$123.20}</td>
+<td></td>
+<td>1</td>
+<td>com.opencart.tests.ProductDetailsTest@797cf65c</td></tr>
+<tr>
+<td title='com.opencart.tests.LoginTest.verifyValidLogin()'><b>verifyValidLogin</b><br>Test class: com.opencart.tests.LoginTest<br>Parameters: pwtest_1797391640970@example.com, TestPassword123!</td>
+<td></td>
+<td>1</td>
+<td>com.opencart.tests.LoginTest@6ee6f53</td></tr>
+<tr>
+<td title='com.opencart.tests.ForgotPasswordTest.verifyNavigationAndBackButton()'><b>verifyNavigationAndBackButton</b><br>Test class: com.opencart.tests.ForgotPasswordTest</td>
+<td></td>
+<td>1</td>
+<td>com.opencart.tests.ForgotPasswordTest@6dee4f1b</td></tr>
+<tr>
+<td title='com.opencart.tests.CheckoutTest.verifyCheckoutFlowsWithCartMapParity()'><b>verifyCheckoutFlowsWithCartMapParity</b><br>Test class: com.opencart.tests.CheckoutTest<br>Parameters: {scenario=guest_checkout, checkoutType=GUEST, product1=iPhone, qty1=1, product2=MacBook, qty2=1, firstName=John, lastName=Carter, emailPrefix=guestchk, company=OpenCart QA, address1=221B Baker Street, address2=Suite 4, city=London, postcode=NW1 6XE, countryId=222, zoneId=3553, comment=Guest checkout verification}</td>
+<td></td>
+<td>5</td>
+<td>com.opencart.tests.CheckoutTest@1a6c1270</td></tr>
+<tr>
+<td title='com.opencart.tests.ShoppingCartTest.verifySingleAndMultipleProductsWithMapParity()'><b>verifySingleAndMultipleProductsWithMapParity</b><br>Test class: com.opencart.tests.ShoppingCartTest</td>
+<td></td>
+<td>2</td>
+<td>com.opencart.tests.ShoppingCartTest@4fad9bb2</td></tr>
+<tr>
+<td title='com.opencart.tests.CategoryTest.verifyCategoryNavigationScenarios()'><b>verifyCategoryNavigationScenarios</b><br>Test class: com.opencart.tests.CategoryTest<br>Parameters: {scenario=desktops_pc_empty, parentCategory=Desktops, subCategory=PC, expectedHeading=PC, hasProducts=false, expectedEmptyMessage=There are no products to list in this category.}</td>
+<td></td>
+<td>0</td>
+<td>com.opencart.tests.CategoryTest@6d1ef78d</td></tr>
+<tr>
+<td title='com.opencart.tests.NavigationTest.verifyAllFooterInformationAndExtrasPages()'><b>verifyAllFooterInformationAndExtrasPages</b><br>Test class: com.opencart.tests.NavigationTest<br>Parameters: {linkText=About Us, expectedRoute=route=information/information, expectedTitle=About Us, headingTag=h1}</td>
+<td></td>
+<td>0</td>
+<td>com.opencart.tests.NavigationTest@134d26af</td></tr>
+<tr>
+<td title='com.opencart.tests.ShoppingCartTest.verifyUpdateQuantityAndTotalsCalculation()'><b>verifyUpdateQuantityAndTotalsCalculation</b><br>Test class: com.opencart.tests.ShoppingCartTest<br>Parameters: {scenario=macbook_cart_flow, productName=MacBook, initialQty=2, updatedQty=3, expectedBrand=Apple, expectedCode=Product 16, expectedAvailability=In Stock, expectedPrice=$602.00}</td>
+<td></td>
+<td>1</td>
+<td>com.opencart.tests.ShoppingCartTest@4fad9bb2</td></tr>
+<tr>
+<td title='com.opencart.tests.NavigationTest.verifyAllFooterInformationAndExtrasPages()'><b>verifyAllFooterInformationAndExtrasPages</b><br>Test class: com.opencart.tests.NavigationTest<br>Parameters: {linkText=Brands, expectedRoute=route=product/manufacturer, expectedTitle=Find Your Favorite Brand, headingTag=h1}</td>
+<td></td>
+<td>0</td>
+<td>com.opencart.tests.NavigationTest@134d26af</td></tr>
+<tr>
+<td title='com.opencart.tests.ContactUsTest.verifyContactUsScenarios()'><b>verifyContactUsScenarios</b><br>Test class: com.opencart.tests.ContactUsTest<br>Parameters: {scenario=valid_enquiry, name=Sarah Connor, email=sarah.connor@example.com, enquiry=Automated test enquiry verifying the OpenCart contact form., isValid=true}</td>
+<td></td>
+<td>1</td>
+<td>com.opencart.tests.ContactUsTest@18a136ac</td></tr>
+<tr>
+<td title='com.opencart.tests.SearchTest.verifySearchScenarios()'><b>verifySearchScenarios</b><br>Test class: com.opencart.tests.SearchTest<br>Parameters: {scenario=partial_mac, keyword=Mac, expectedMatch=true, minResultCount=4, expectedMessage=}</td>
+<td></td>
+<td>0</td>
+<td>com.opencart.tests.SearchTest@4b3ed2f0</td></tr>
+<tr>
+<td title='com.opencart.tests.CategoryTest.verifyCategoryNavigationScenarios()'><b>verifyCategoryNavigationScenarios</b><br>Test class: com.opencart.tests.CategoryTest<br>Parameters: {scenario=desktops_mac, parentCategory=Desktops, subCategory=Mac, expectedHeading=Mac, hasProducts=true, expectedEmptyMessage=}</td>
+<td></td>
+<td>0</td>
+<td>com.opencart.tests.CategoryTest@6d1ef78d</td></tr>
+<tr>
+<td title='com.opencart.tests.SearchTest.verifySearchScenarios()'><b>verifySearchScenarios</b><br>Test class: com.opencart.tests.SearchTest<br>Parameters: {scenario=exact_macbook, keyword=MacBook, expectedMatch=true, minResultCount=3, expectedMessage=}</td>
+<td></td>
+<td>0</td>
+<td>com.opencart.tests.SearchTest@4b3ed2f0</td></tr>
+<tr>
+<td title='com.opencart.tests.RegistrationTest.verifyRegistrationScenarios()'><b>verifyRegistrationScenarios</b><br>Test class: com.opencart.tests.RegistrationTest<br>Parameters: {scenario=duplicate_email, firstName=Alice, lastName=Walker, emailPrefix=, exactEmail=pwtest_1797391640970@example.com, password=SecurePass123!, newsletter=false, agreePrivacy=true, expectedResult=ERROR_DUPLICATE}</td>
+<td></td>
+<td>0</td>
+<td>com.opencart.tests.RegistrationTest@31bcf236</td></tr>
+<tr>
+<td title='com.opencart.tests.HomePageTest.verifyCategoryMenuAndSubcategories()'><b>verifyCategoryMenuAndSubcategories</b><br>Test class: com.opencart.tests.HomePageTest</td>
+<td></td>
+<td>0</td>
+<td>com.opencart.tests.HomePageTest@176b3f44</td></tr>
+<tr>
+<td title='com.opencart.tests.NavigationTest.verifyAllFooterInformationAndExtrasPages()'><b>verifyAllFooterInformationAndExtrasPages</b><br>Test class: com.opencart.tests.NavigationTest<br>Parameters: {linkText=Delivery Information, expectedRoute=route=information/information, expectedTitle=Delivery Information, headingTag=h1}</td>
+<td></td>
+<td>0</td>
+<td>com.opencart.tests.NavigationTest@134d26af</td></tr>
+<tr>
+<td title='com.opencart.tests.SearchTest.verifySearchScenarios()'><b>verifySearchScenarios</b><br>Test class: com.opencart.tests.SearchTest<br>Parameters: {scenario=uppercase_iphone, keyword=IPHONE, expectedMatch=true, minResultCount=1, expectedMessage=}</td>
+<td></td>
+<td>0</td>
+<td>com.opencart.tests.SearchTest@4b3ed2f0</td></tr>
+<tr>
+<td title='com.opencart.tests.RegistrationTest.verifyRegistrationScenarios()'><b>verifyRegistrationScenarios</b><br>Test class: com.opencart.tests.RegistrationTest<br>Parameters: {scenario=short_password, firstName=Mark, lastName=Stone, emailPrefix=ocreg, exactEmail=, password=Ab1, newsletter=false, agreePrivacy=true, expectedResult=ERROR_PASSWORD}</td>
+<td></td>
+<td>1</td>
+<td>com.opencart.tests.RegistrationTest@31bcf236</td></tr>
+<tr>
+<td title='com.opencart.tests.SearchTest.verifySearchScenarios()'><b>verifySearchScenarios</b><br>Test class: com.opencart.tests.SearchTest<br>Parameters: {scenario=special_characters, keyword=@#$%^&*, expectedMatch=false, minResultCount=0, expectedMessage=There is no product that matches the search criteria.}</td>
+<td></td>
+<td>0</td>
+<td>com.opencart.tests.SearchTest@4b3ed2f0</td></tr>
+<tr>
+<td title='com.opencart.tests.SearchTest.verifyProductNavigationFromSearchResults()'><b>verifyProductNavigationFromSearchResults</b><br>Test class: com.opencart.tests.SearchTest</td>
+<td></td>
+<td>0</td>
+<td>com.opencart.tests.SearchTest@4b3ed2f0</td></tr>
+<tr>
+<td title='com.opencart.tests.MyAccountTest.verifyOrderHistoryAndOrderDetails()'><b>verifyOrderHistoryAndOrderDetails</b><br>Test class: com.opencart.tests.MyAccountTest</td>
+<td></td>
+<td>5</td>
+<td>com.opencart.tests.MyAccountTest@5d12a356</td></tr>
+<tr>
+<td title='com.opencart.tests.ShoppingCartTest.verifyRemoveIndividualAndAllProducts()'><b>verifyRemoveIndividualAndAllProducts</b><br>Test class: com.opencart.tests.ShoppingCartTest</td>
+<td></td>
+<td>2</td>
+<td>com.opencart.tests.ShoppingCartTest@4fad9bb2</td></tr>
+<tr>
+<td title='com.opencart.tests.ShoppingCartTest.verifyUpdateQuantityAndTotalsCalculation()'><b>verifyUpdateQuantityAndTotalsCalculation</b><br>Test class: com.opencart.tests.ShoppingCartTest<br>Parameters: {scenario=iphone_cart_flow, productName=iPhone, initialQty=1, updatedQty=2, expectedBrand=, expectedCode=, expectedAvailability=In Stock, expectedPrice=$123.20}</td>
+<td></td>
+<td>1</td>
+<td>com.opencart.tests.ShoppingCartTest@4fad9bb2</td></tr>
+<tr>
+<td title='com.opencart.tests.NavigationTest.verifyAllFooterInformationAndExtrasPages()'><b>verifyAllFooterInformationAndExtrasPages</b><br>Test class: com.opencart.tests.NavigationTest<br>Parameters: {linkText=Specials, expectedRoute=route=product/special, expectedTitle=Special Offers, headingTag=h2}</td>
+<td></td>
+<td>0</td>
+<td>com.opencart.tests.NavigationTest@134d26af</td></tr>
+<tr>
+<td title='com.opencart.tests.ShoppingCartTest.verifyMiniCartDropdownAndRemove()'><b>verifyMiniCartDropdownAndRemove</b><br>Test class: com.opencart.tests.ShoppingCartTest</td>
+<td></td>
+<td>1</td>
+<td>com.opencart.tests.ShoppingCartTest@4fad9bb2</td></tr>
+<tr>
+<td title='com.opencart.tests.NavigationTest.verifyAllFooterInformationAndExtrasPages()'><b>verifyAllFooterInformationAndExtrasPages</b><br>Test class: com.opencart.tests.NavigationTest<br>Parameters: {linkText=Gift Certificates, expectedRoute=route=checkout/voucher, expectedTitle=Purchase a Gift Certificate, headingTag=h1}</td>
+<td></td>
+<td>0</td>
+<td>com.opencart.tests.NavigationTest@134d26af</td></tr>
+<tr>
+<td title='com.opencart.tests.NavigationTest.verifyAllFooterInformationAndExtrasPages()'><b>verifyAllFooterInformationAndExtrasPages</b><br>Test class: com.opencart.tests.NavigationTest<br>Parameters: {linkText=Privacy Policy, expectedRoute=route=information/information, expectedTitle=Privacy Policy, headingTag=h1}</td>
+<td></td>
+<td>0</td>
+<td>com.opencart.tests.NavigationTest@134d26af</td></tr>
+<tr>
+<td title='com.opencart.tests.LogoutTest.verifySuccessfulLogoutAndContinueHome()'><b>verifySuccessfulLogoutAndContinueHome</b><br>Test class: com.opencart.tests.LogoutTest<br>Parameters: pwtest_1797391640970@example.com, TestPassword123!</td>
+<td></td>
+<td>1</td>
+<td>com.opencart.tests.LogoutTest@421bba99</td></tr>
+<tr>
+<td title='com.opencart.tests.ProductDetailsTest.verifyMissingRequiredOptionError()'><b>verifyMissingRequiredOptionError</b><br>Test class: com.opencart.tests.ProductDetailsTest</td>
+<td></td>
+<td>0</td>
+<td>com.opencart.tests.ProductDetailsTest@797cf65c</td></tr>
+<tr>
+<td title='com.opencart.tests.ProductDetailsTest.verifyProductMetadataAndTabs()'><b>verifyProductMetadataAndTabs</b><br>Test class: com.opencart.tests.ProductDetailsTest<br>Parameters: {scenario=macbook_cart_flow, productName=MacBook, initialQty=2, updatedQty=3, expectedBrand=Apple, expectedCode=Product 16, expectedAvailability=In Stock, expectedPrice=$602.00}</td>
+<td></td>
+<td>1</td>
+<td>com.opencart.tests.ProductDetailsTest@797cf65c</td></tr>
+<tr>
+<td title='com.opencart.tests.SearchTest.verifySearchScenarios()'><b>verifySearchScenarios</b><br>Test class: com.opencart.tests.SearchTest<br>Parameters: {scenario=nonexistent_product, keyword=xyznonexistent123, expectedMatch=false, minResultCount=0, expectedMessage=There is no product that matches the search criteria.}</td>
+<td></td>
+<td>0</td>
+<td>com.opencart.tests.SearchTest@4b3ed2f0</td></tr>
+<tr>
+<td title='com.opencart.tests.RegistrationTest.verifyRegistrationScenarios()'><b>verifyRegistrationScenarios</b><br>Test class: com.opencart.tests.RegistrationTest<br>Parameters: {scenario=missing_privacy_policy, firstName=Jane, lastName=Doe, emailPrefix=ocreg, exactEmail=, password=SecurePass123!, newsletter=false, agreePrivacy=false, expectedResult=ERROR_PRIVACY}</td>
+<td></td>
+<td>0</td>
+<td>com.opencart.tests.RegistrationTest@31bcf236</td></tr>
+<tr>
+<td title='com.opencart.tests.CategoryTest.verifyCategoryNavigationScenarios()'><b>verifyCategoryNavigationScenarios</b><br>Test class: com.opencart.tests.CategoryTest<br>Parameters: {scenario=phones_and_pdas, parentCategory=Phones & PDAs, subCategory=, expectedHeading=Phones & PDAs, hasProducts=true, expectedEmptyMessage=}</td>
+<td></td>
+<td>0</td>
+<td>com.opencart.tests.CategoryTest@6d1ef78d</td></tr>
+<tr>
+<td title='com.opencart.tests.CategoryTest.verifyCategoryNavigationScenarios()'><b>verifyCategoryNavigationScenarios</b><br>Test class: com.opencart.tests.CategoryTest<br>Parameters: {scenario=desktops_all, parentCategory=Desktops, subCategory=, expectedHeading=Desktops, hasProducts=true, expectedEmptyMessage=}</td>
+<td></td>
+<td>0</td>
+<td>com.opencart.tests.CategoryTest@6d1ef78d</td></tr>
+<tr>
+<td title='com.opencart.tests.MyAccountTest.verifyAccountDashboardAndSubpageLinks()'><b>verifyAccountDashboardAndSubpageLinks</b><br>Test class: com.opencart.tests.MyAccountTest<br>Parameters: pwtest_1797391640970@example.com, TestPassword123!</td>
+<td></td>
+<td>1</td>
+<td>com.opencart.tests.MyAccountTest@5d12a356</td></tr>
+<tr>
+<td title='com.opencart.tests.SearchTest.verifySearchScenarios()'><b>verifySearchScenarios</b><br>Test class: com.opencart.tests.SearchTest<br>Parameters: {scenario=empty_keyword, keyword=, expectedMatch=false, minResultCount=0, expectedMessage=There is no product that matches the search criteria.}</td>
+<td></td>
+<td>0</td>
+<td>com.opencart.tests.SearchTest@4b3ed2f0</td></tr>
+<tr>
+<td title='com.opencart.tests.RegistrationTest.verifyRegistrationScenarios()'><b>verifyRegistrationScenarios</b><br>Test class: com.opencart.tests.RegistrationTest<br>Parameters: {scenario=empty_required_fields, firstName=, lastName=, emailPrefix=, exactEmail=, password=, newsletter=false, agreePrivacy=false, expectedResult=ERROR_VALIDATION}</td>
+<td></td>
+<td>1</td>
+<td>com.opencart.tests.RegistrationTest@31bcf236</td></tr>
+<tr>
+<td title='com.opencart.tests.RegistrationTest.verifyRegistrationScenarios()'><b>verifyRegistrationScenarios</b><br>Test class: com.opencart.tests.RegistrationTest<br>Parameters: {scenario=valid_register_mandatory_only, firstName=Bob, lastName=Miller, emailPrefix=ocreg, exactEmail=, password=SecurePass456!, newsletter=false, agreePrivacy=true, expectedResult=SUCCESS}</td>
+<td></td>
+<td>1</td>
+<td>com.opencart.tests.RegistrationTest@31bcf236</td></tr>
+<tr>
+<td title='com.opencart.tests.SearchTest.verifySearchScenarios()'><b>verifySearchScenarios</b><br>Test class: com.opencart.tests.SearchTest<br>Parameters: {scenario=padded_spaces, keyword=MacBook, expectedMatch=true, minResultCount=3, expectedMessage=}</td>
+<td></td>
+<td>0</td>
+<td>com.opencart.tests.SearchTest@4b3ed2f0</td></tr>
+<tr>
+<td title='com.opencart.tests.RegistrationTest.verifyRegistrationScenarios()'><b>verifyRegistrationScenarios</b><br>Test class: com.opencart.tests.RegistrationTest<br>Parameters: {scenario=valid_register_subscribed, firstName=Alice, lastName=Walker, emailPrefix=ocreg, exactEmail=, password=SecurePass123!, newsletter=true, agreePrivacy=true, expectedResult=SUCCESS}</td>
+<td></td>
+<td>1</td>
+<td>com.opencart.tests.RegistrationTest@31bcf236</td></tr>
+<tr>
+<td title='com.opencart.tests.HomePageTest.verifyFeaturedProductsDisplayed()'><b>verifyFeaturedProductsDisplayed</b><br>Test class: com.opencart.tests.HomePageTest</td>
+<td></td>
+<td>0</td>
+<td>com.opencart.tests.HomePageTest@176b3f44</td></tr>
+<tr>
+<td title='com.opencart.tests.NavigationTest.verifyAllFooterInformationAndExtrasPages()'><b>verifyAllFooterInformationAndExtrasPages</b><br>Test class: com.opencart.tests.NavigationTest<br>Parameters: {linkText=Site Map, expectedRoute=route=information/sitemap, expectedTitle=Site Map, headingTag=h1}</td>
+<td></td>
+<td>0</td>
+<td>com.opencart.tests.NavigationTest@134d26af</td></tr>
+<tr>
+<td title='com.opencart.tests.CategoryTest.verifyCategoryNavigationScenarios()'><b>verifyCategoryNavigationScenarios</b><br>Test class: com.opencart.tests.CategoryTest<br>Parameters: {scenario=tablets, parentCategory=Tablets, subCategory=, expectedHeading=Tablets, hasProducts=true, expectedEmptyMessage=}</td>
+<td></td>
+<td>0</td>
+<td>com.opencart.tests.CategoryTest@6d1ef78d</td></tr>
+<tr>
+<td title='com.opencart.tests.ProductComparisonTest.verifyCompareMultipleProductsAndDetails()'><b>verifyCompareMultipleProductsAndDetails</b><br>Test class: com.opencart.tests.ProductComparisonTest<br>Parameters: {scenario=compare_macbook_iphone, firstProduct=MacBook, secondProduct=iPhone}</td>
+<td></td>
+<td>2</td>
+<td>com.opencart.tests.ProductComparisonTest@66ac5762</td></tr>
+<tr>
+<td title='com.opencart.tests.HomePageTest.verifyHomePageLoadsWithTitleLogoAndHeader()'><b>verifyHomePageLoadsWithTitleLogoAndHeader</b><br>Test class: com.opencart.tests.HomePageTest</td>
+<td></td>
+<td>0</td>
+<td>com.opencart.tests.HomePageTest@176b3f44</td></tr>
+</table><p>
+</body>
+</html>

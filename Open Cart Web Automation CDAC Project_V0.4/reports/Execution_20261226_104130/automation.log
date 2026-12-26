@@ -1,0 +1,44 @@
+2026-12-26 10:41:31 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 10:41:38 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 10:41:38 ERROR [main] Log - java.lang.AssertionError: expected [true] but found [false]
+2026-12-26 10:41:38 INFO  [main] Log - Failure Reason: expected [true] but found [false]
+2026-12-26 10:41:39 ERROR [main] Log - Screenshot captured at failure
+2026-12-26 10:41:39 INFO  [main] BaseTest - Closing browser
+2026-12-26 10:41:40 INFO  [main] BaseTest - Failure Playwright trace saved: reports\Execution_20261226_104130\Traces\verifyCategoryMenuAndSubcategories_20261226_104139_trace.zip
+2026-12-26 10:41:40 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 10:41:40 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 10:41:43 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 10:41:43 INFO  [main] Log - Switching currency to: EUR
+2026-12-26 10:41:53 ERROR [main] Log - com.opencart.exceptions.ElementActionException: Timed out trying to click on Locator@form#form-currency a.dropdown-toggle
+2026-12-26 10:41:53 INFO  [main] Log - Failure Reason: Timed out trying to click on Locator@form#form-currency a.dropdown-toggle
+2026-12-26 10:41:53 ERROR [main] Log - Screenshot captured at failure
+2026-12-26 10:41:53 INFO  [main] BaseTest - Closing browser
+2026-12-26 10:41:55 INFO  [main] BaseTest - Failure Playwright trace saved: reports\Execution_20261226_104130\Traces\verifyCurrencySwitchingUpdatesPrices_20261226_104153_trace.zip
+2026-12-26 10:41:55 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 10:41:55 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-26 10:41:58 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-26 10:42:02 ERROR [main] Log - org.opentest4j.AssertionFailedError: Locator expected to be visible
+Error: element(s) not found
+Call log:
+  - Assert "isVisible" locator("#content h3").filter(new Locator.FilterOptions().setHasText("Featured")) with timeout 5000ms
+  - waiting for locator("#content h3").filter(new Locator.FilterOptions().setHasText("Featured"))
+  - Target page, context or browser has been closed
+2026-12-26 10:42:02 INFO  [main] Log - Failure Reason: Locator expected to be visible
+Error: element(s) not found
+Call log:
+  - Assert "isVisible" locator("#content h3").filter(new Locator.FilterOptions().setHasText("Featured")) with timeout 5000ms
+  - waiting for locator("#content h3").filter(new Locator.FilterOptions().setHasText("Featured"))
+  - Target page, context or browser has been closed
+2026-12-26 10:42:02 WARN  [main] Log - Screenshot capture failed: Error {
+  message='Target page, context or browser has been closed
+  name='TargetClosedError
+  stack='TargetClosedError: Target page, context or browser has been closed
+    at DispatcherConnection.dispatch (C:\Users\Zerief\AppData\Local\Temp\playwright-java-14687583323360912548\package\lib\coreBundle.js:20471:54)
+    at transport.onmessage (C:\Users\Zerief\AppData\Local\Temp\playwright-java-14687583323360912548\package\lib\coreBundle.js:72753:59)
+    at Immediate._onImmediate (C:\Users\Zerief\AppData\Local\Temp\playwright-java-14687583323360912548\package\lib\coreBundle.js:36523:20)
+    at process.processImmediate (node:internal/timers:574:21)
+}
+2026-12-26 10:42:02 INFO  [main] BaseTest - Closing browser
+2026-12-26 10:42:04 INFO  [main] BaseTest - Failure Playwright trace saved: reports\Execution_20261226_104130\Traces\verifyFeaturedProductsDisplayed_20261226_104202_trace.zip
+2026-12-26 10:42:04 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-26 10:42:04 INFO  [main] BaseTest - ========== Test Execution Started ==========

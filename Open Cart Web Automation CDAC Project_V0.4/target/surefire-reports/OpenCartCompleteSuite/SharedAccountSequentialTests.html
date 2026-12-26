@@ -1,0 +1,245 @@
+<html>
+<head>
+<title>TestNG:  SharedAccountSequentialTests</title>
+<link href="../testng.css" rel="stylesheet" type="text/css" />
+<link href="../my-testng.css" rel="stylesheet" type="text/css" />
+
+<style type="text/css">
+.log { display: none;} 
+.stack-trace { display: none;} 
+</style>
+<script type="text/javascript">
+<!--
+function flip(e) {
+  current = e.style.display;
+  if (current == 'block') {
+    e.style.display = 'none';
+    return 0;
+  }
+  else {
+    e.style.display = 'block';
+    return 1;
+  }
+}
+
+function toggleBox(szDivId, elem, msg1, msg2)
+{
+  var res = -1;  if (document.getElementById) {
+    res = flip(document.getElementById(szDivId));
+  }
+  else if (document.all) {
+    // this is the way old msie versions work
+    res = flip(document.all[szDivId]);
+  }
+  if(elem) {
+    if(res == 0) elem.innerHTML = msg1; else elem.innerHTML = msg2;
+  }
+
+}
+
+function toggleAllBoxes() {
+  if (document.getElementsByTagName) {
+    d = document.getElementsByTagName('div');
+    for (i = 0; i < d.length; i++) {
+      if (d[i].className == 'log') {
+        flip(d[i]);
+      }
+    }
+  }
+}
+
+// -->
+</script>
+
+</head>
+<body>
+<h2 align='center'>SharedAccountSequentialTests</h2><table border='1' align="center">
+<tr>
+<td>Tests passed/Failed/Skipped:</td><td>33/0/0</td>
+</tr><tr>
+<td>Started on:</td><td>Sat Dec 26 15:58:47 IST 2026</td>
+</tr>
+<tr><td>Total time:</td><td>139 seconds (139988 ms)</td>
+</tr><tr>
+<td>Included groups:</td><td></td>
+</tr><tr>
+<td>Excluded groups:</td><td></td>
+</tr>
+</table><p/>
+<small><i>(Hover the method name to see the test class name)</i></small><p/>
+<table width='100%' border='1' class='invocation-passed'>
+<tr><td colspan='4' align='center'><b>PASSED TESTS</b></td></tr>
+<tr><td><b>Test method</b></td>
+<td><b>Attribute(s)</b></td>
+<td width="30%"><b>Exception</b></td>
+<td width="10%"><b>Time (seconds)</b></td>
+<td><b>Instance</b></td>
+</tr>
+<tr>
+<td title='com.opencart.tests.LogoutTest.verifySuccessfulLogoutAndContinueHome()'><b>verifySuccessfulLogoutAndContinueHome</b><br>Test class: com.opencart.tests.LogoutTest<br>Parameters: pwtest_1797391640970@example.com, TestPassword123!</td>
+<td></td>
+<td>1</td>
+<td>com.opencart.tests.LogoutTest@59b38691</td></tr>
+<tr>
+<td title='com.opencart.tests.ShoppingCartTest.verifyInvalidCouponAndVoucherCodes()'><b>verifyInvalidCouponAndVoucherCodes</b><br>Test class: com.opencart.tests.ShoppingCartTest<br>Parameters: {scenario=invalid_coupon, type=COUPON, code=INVALID99, expectedResult=DANGER, expectedMessage=Warning: Coupon is either invalid, expired or reached its usage limit!}</td>
+<td></td>
+<td>1</td>
+<td>com.opencart.tests.ShoppingCartTest@2e2ff723</td></tr>
+<tr>
+<td title='com.opencart.tests.ShoppingCartTest.verifyInvalidCouponAndVoucherCodes()'><b>verifyInvalidCouponAndVoucherCodes</b><br>Test class: com.opencart.tests.ShoppingCartTest<br>Parameters: {scenario=empty_coupon, type=COUPON, code=, expectedResult=SUCCESS, expectedMessage=Success: Your coupon discount has been removed!}</td>
+<td></td>
+<td>1</td>
+<td>com.opencart.tests.ShoppingCartTest@2e2ff723</td></tr>
+<tr>
+<td title='com.opencart.tests.WishlistTest.verifyGuestWishlistPromptAndLoginRedirect()'><b>verifyGuestWishlistPromptAndLoginRedirect</b><br>Test class: com.opencart.tests.WishlistTest</td>
+<td></td>
+<td>6</td>
+<td>com.opencart.tests.WishlistTest@324a0017</td></tr>
+<tr>
+<td title='com.opencart.tests.LoginTest.verifyRepeatedInvalidLoginSafetyCheck()'><b>verifyRepeatedInvalidLoginSafetyCheck</b><br>Test class: com.opencart.tests.LoginTest</td>
+<td></td>
+<td>3</td>
+<td>com.opencart.tests.LoginTest@5dd1c9f2</td></tr>
+<tr>
+<td title='com.opencart.tests.ShoppingCartTest.verifyInvalidCouponAndVoucherCodes()'><b>verifyInvalidCouponAndVoucherCodes</b><br>Test class: com.opencart.tests.ShoppingCartTest<br>Parameters: {scenario=invalid_voucher, type=VOUCHER, code=VOUCH99, expectedResult=DANGER, expectedMessage=Warning: Gift Certificate is either invalid or the balance has been used up!}</td>
+<td></td>
+<td>1</td>
+<td>com.opencart.tests.ShoppingCartTest@2e2ff723</td></tr>
+<tr>
+<td title='com.opencart.tests.ShoppingCartTest.verifyInvalidQuantityUpdateRemovesItem()'><b>verifyInvalidQuantityUpdateRemovesItem</b><br>Test class: com.opencart.tests.ShoppingCartTest</td>
+<td></td>
+<td>5</td>
+<td>com.opencart.tests.ShoppingCartTest@2e2ff723</td></tr>
+<tr>
+<td title='com.opencart.tests.WishlistTest.verifyWishlistMultipleAndDuplicateHandling()'><b>verifyWishlistMultipleAndDuplicateHandling</b><br>Test class: com.opencart.tests.WishlistTest<br>Parameters: pwtest_1797391640970@example.com, TestPassword123!</td>
+<td></td>
+<td>4</td>
+<td>com.opencart.tests.WishlistTest@324a0017</td></tr>
+<tr>
+<td title='com.opencart.tests.MyAccountTest.verifyOrderHistoryAndOrderDetails()'><b>verifyOrderHistoryAndOrderDetails</b><br>Test class: com.opencart.tests.MyAccountTest</td>
+<td></td>
+<td>5</td>
+<td>com.opencart.tests.MyAccountTest@6187d1f5</td></tr>
+<tr>
+<td title='com.opencart.tests.ShoppingCartTest.verifyInvalidCouponAndVoucherCodes()'><b>verifyInvalidCouponAndVoucherCodes</b><br>Test class: com.opencart.tests.ShoppingCartTest<br>Parameters: {scenario=empty_voucher, type=VOUCHER, code=, expectedResult=SUCCESS, expectedMessage=Success: Your gift certificate discount has been removed!}</td>
+<td></td>
+<td>1</td>
+<td>com.opencart.tests.ShoppingCartTest@2e2ff723</td></tr>
+<tr>
+<td title='com.opencart.tests.ShoppingCartTest.verifyMiniCartDropdownAndRemove()'><b>verifyMiniCartDropdownAndRemove</b><br>Test class: com.opencart.tests.ShoppingCartTest</td>
+<td></td>
+<td>1</td>
+<td>com.opencart.tests.ShoppingCartTest@2e2ff723</td></tr>
+<tr>
+<td title='com.opencart.tests.LoginTest.verifyInvalidLoginScenarios()'><b>verifyInvalidLoginScenarios</b><br>Test class: com.opencart.tests.LoginTest<br>Parameters: {scenario=unregistered_email, email=nobody_998877@example.com, password=TestPassword123!, expectedError=Warning: No match for E-Mail Address and/or Password.}</td>
+<td></td>
+<td>0</td>
+<td>com.opencart.tests.LoginTest@5dd1c9f2</td></tr>
+<tr>
+<td title='com.opencart.tests.ShoppingCartTest.verifyUpdateQuantityAndTotalsCalculation()'><b>verifyUpdateQuantityAndTotalsCalculation</b><br>Test class: com.opencart.tests.ShoppingCartTest<br>Parameters: {scenario=macbook_cart_flow, productName=MacBook, initialQty=2, updatedQty=3, expectedBrand=Apple, expectedCode=Product 16, expectedAvailability=In Stock, expectedPrice=$602.00}</td>
+<td></td>
+<td>1</td>
+<td>com.opencart.tests.ShoppingCartTest@2e2ff723</td></tr>
+<tr>
+<td title='com.opencart.tests.WishlistTest.verifyWishlistPersistenceMoveToCartAndEmptyState()'><b>verifyWishlistPersistenceMoveToCartAndEmptyState</b><br>Test class: com.opencart.tests.WishlistTest<br>Parameters: pwtest_1797391640970@example.com, TestPassword123!</td>
+<td></td>
+<td>9</td>
+<td>com.opencart.tests.WishlistTest@324a0017</td></tr>
+<tr>
+<td title='com.opencart.tests.ShoppingCartTest.verifyCartNavigationAndPersistence()'><b>verifyCartNavigationAndPersistence</b><br>Test class: com.opencart.tests.ShoppingCartTest<br>Parameters: pwtest_1797391640970@example.com, TestPassword123!</td>
+<td></td>
+<td>4</td>
+<td>com.opencart.tests.ShoppingCartTest@2e2ff723</td></tr>
+<tr>
+<td title='com.opencart.tests.MyAccountTest.verifyEditAccountPositiveAndValidation()'><b>verifyEditAccountPositiveAndValidation</b><br>Test class: com.opencart.tests.MyAccountTest</td>
+<td></td>
+<td>2</td>
+<td>com.opencart.tests.MyAccountTest@6187d1f5</td></tr>
+<tr>
+<td title='com.opencart.tests.MyAccountTest.verifySecondaryAccountSubpages()'><b>verifySecondaryAccountSubpages</b><br>Test class: com.opencart.tests.MyAccountTest<br>Parameters: pwtest_1797391640970@example.com, TestPassword123!</td>
+<td></td>
+<td>2</td>
+<td>com.opencart.tests.MyAccountTest@6187d1f5</td></tr>
+<tr>
+<td title='com.opencart.tests.LoginTest.verifyInvalidLoginScenarios()'><b>verifyInvalidLoginScenarios</b><br>Test class: com.opencart.tests.LoginTest<br>Parameters: {scenario=empty_credentials, email=, password=, expectedError=Warning: No match for E-Mail Address and/or Password.}</td>
+<td></td>
+<td>0</td>
+<td>com.opencart.tests.LoginTest@5dd1c9f2</td></tr>
+<tr>
+<td title='com.opencart.tests.LoginTest.verifyValidLogin()'><b>verifyValidLogin</b><br>Test class: com.opencart.tests.LoginTest<br>Parameters: pwtest_1797391640970@example.com, TestPassword123!</td>
+<td></td>
+<td>1</td>
+<td>com.opencart.tests.LoginTest@5dd1c9f2</td></tr>
+<tr>
+<td title='com.opencart.tests.ShoppingCartTest.verifyUpdateQuantityAndTotalsCalculation()'><b>verifyUpdateQuantityAndTotalsCalculation</b><br>Test class: com.opencart.tests.ShoppingCartTest<br>Parameters: {scenario=iphone_cart_flow, productName=iPhone, initialQty=1, updatedQty=2, expectedBrand=, expectedCode=, expectedAvailability=In Stock, expectedPrice=$123.20}</td>
+<td></td>
+<td>1</td>
+<td>com.opencart.tests.ShoppingCartTest@2e2ff723</td></tr>
+<tr>
+<td title='com.opencart.tests.MyAccountTest.verifyChangePasswordAndRelogin()'><b>verifyChangePasswordAndRelogin</b><br>Test class: com.opencart.tests.MyAccountTest</td>
+<td></td>
+<td>3</td>
+<td>com.opencart.tests.MyAccountTest@6187d1f5</td></tr>
+<tr>
+<td title='com.opencart.tests.MyAccountTest.verifyAccountDashboardAndSubpageLinks()'><b>verifyAccountDashboardAndSubpageLinks</b><br>Test class: com.opencart.tests.MyAccountTest<br>Parameters: pwtest_1797391640970@example.com, TestPassword123!</td>
+<td></td>
+<td>0</td>
+<td>com.opencart.tests.MyAccountTest@6187d1f5</td></tr>
+<tr>
+<td title='com.opencart.tests.LoginTest.verifyInvalidLoginScenarios()'><b>verifyInvalidLoginScenarios</b><br>Test class: com.opencart.tests.LoginTest<br>Parameters: {scenario=wrong_password, email=pwtest_1797391640970@example.com, password=WrongPassword99!, expectedError=Warning: No match for E-Mail Address and/or Password.}</td>
+<td></td>
+<td>0</td>
+<td>com.opencart.tests.LoginTest@5dd1c9f2</td></tr>
+<tr>
+<td title='com.opencart.tests.LoginTest.verifyInvalidLoginScenarios()'><b>verifyInvalidLoginScenarios</b><br>Test class: com.opencart.tests.LoginTest<br>Parameters: {scenario=both_invalid, email=bad_user_abc, password=BadPass!99, expectedError=Warning: No match for E-Mail Address and/or Password.}</td>
+<td></td>
+<td>0</td>
+<td>com.opencart.tests.LoginTest@5dd1c9f2</td></tr>
+<tr>
+<td title='com.opencart.tests.LogoutTest.verifyProtectedPagesRedirectAfterLogout()'><b>verifyProtectedPagesRedirectAfterLogout</b><br>Test class: com.opencart.tests.LogoutTest<br>Parameters: pwtest_1797391640970@example.com, TestPassword123!</td>
+<td></td>
+<td>2</td>
+<td>com.opencart.tests.LogoutTest@59b38691</td></tr>
+<tr>
+<td title='com.opencart.tests.ShoppingCartTest.verifyAddingSameProductIncrementsQuantity()'><b>verifyAddingSameProductIncrementsQuantity</b><br>Test class: com.opencart.tests.ShoppingCartTest</td>
+<td></td>
+<td>2</td>
+<td>com.opencart.tests.ShoppingCartTest@2e2ff723</td></tr>
+<tr>
+<td title='com.opencart.tests.ShoppingCartTest.verifyRemoveIndividualAndAllProducts()'><b>verifyRemoveIndividualAndAllProducts</b><br>Test class: com.opencart.tests.ShoppingCartTest</td>
+<td></td>
+<td>2</td>
+<td>com.opencart.tests.ShoppingCartTest@2e2ff723</td></tr>
+<tr>
+<td title='com.opencart.tests.LogoutTest.verifySessionRequiresCustomerToken()'><b>verifySessionRequiresCustomerToken</b><br>Test class: com.opencart.tests.LogoutTest<br>Parameters: pwtest_1797391640970@example.com, TestPassword123!</td>
+<td></td>
+<td>1</td>
+<td>com.opencart.tests.LogoutTest@59b38691</td></tr>
+<tr>
+<td title='com.opencart.tests.LoginTest.verifyPasswordFieldIsMasked()'><b>verifyPasswordFieldIsMasked</b><br>Test class: com.opencart.tests.LoginTest</td>
+<td></td>
+<td>0</td>
+<td>com.opencart.tests.LoginTest@5dd1c9f2</td></tr>
+<tr>
+<td title='com.opencart.tests.ShoppingCartTest.verifyOutOfStockQuantityWarning()'><b>verifyOutOfStockQuantityWarning</b><br>Test class: com.opencart.tests.ShoppingCartTest</td>
+<td></td>
+<td>1</td>
+<td>com.opencart.tests.ShoppingCartTest@2e2ff723</td></tr>
+<tr>
+<td title='com.opencart.tests.MyAccountTest.verifyNewsletterSubscriptionToggle()'><b>verifyNewsletterSubscriptionToggle</b><br>Test class: com.opencart.tests.MyAccountTest</td>
+<td></td>
+<td>2</td>
+<td>com.opencart.tests.MyAccountTest@6187d1f5</td></tr>
+<tr>
+<td title='com.opencart.tests.LoginTest.verifyInvalidLoginScenarios()'><b>verifyInvalidLoginScenarios</b><br>Test class: com.opencart.tests.LoginTest<br>Parameters: {scenario=invalid_email_valid_pass, email=invalid_email_only, password=TestPassword123!, expectedError=Warning: No match for E-Mail Address and/or Password.}</td>
+<td></td>
+<td>0</td>
+<td>com.opencart.tests.LoginTest@5dd1c9f2</td></tr>
+<tr>
+<td title='com.opencart.tests.ShoppingCartTest.verifySingleAndMultipleProductsWithMapParity()'><b>verifySingleAndMultipleProductsWithMapParity</b><br>Test class: com.opencart.tests.ShoppingCartTest</td>
+<td></td>
+<td>2</td>
+<td>com.opencart.tests.ShoppingCartTest@2e2ff723</td></tr>
+</table><p>
+</body>
+</html>

@@ -1,0 +1,34 @@
+2026-12-24 09:47:13 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-24 09:47:19 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-24 09:47:19 INFO  [main] BaseTest - Closing browser
+2026-12-24 09:47:19 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-24 09:47:19 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-24 09:47:21 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-24 09:47:21 INFO  [main] Log - Switching currency to: EUR
+2026-12-24 09:47:21 ERROR [main] Log - java.lang.AssertionError: expected [true] but found [false]
+2026-12-24 09:47:21 INFO  [main] Log - Failure Reason: expected [true] but found [false]
+2026-12-24 09:47:22 ERROR [main] Log - Screenshot captured at failure
+2026-12-24 09:47:22 INFO  [main] BaseTest - Closing browser
+2026-12-24 09:47:22 INFO  [main] BaseTest - Failure Playwright trace saved: reports\Execution_20261224_094712\Traces\verifyCurrencySwitchingUpdatesPrices_20261224_094722_trace.zip
+2026-12-24 09:47:22 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-24 09:47:22 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-24 09:47:24 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-24 09:47:24 INFO  [main] BaseTest - Closing browser
+2026-12-24 09:47:24 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-24 09:47:24 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-24 09:47:26 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-24 09:47:26 INFO  [main] Log - Opening My Account dropdown
+2026-12-24 09:47:26 INFO  [main] Log - Selecting My Account option: Login
+2026-12-24 09:47:26 INFO  [main] Log - Clicking store logo to navigate to Home page
+2026-12-24 09:47:26 INFO  [main] BaseTest - Closing browser
+2026-12-24 09:47:27 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-24 09:47:27 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-24 09:47:28 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-24 09:47:28 INFO  [main] BaseTest - Closing browser
+2026-12-24 09:47:29 INFO  [main] BaseTest - ========== Test Execution Completed ==========
+2026-12-24 09:47:29 INFO  [main] BaseTest - ========== Test Execution Started ==========
+2026-12-24 09:47:30 INFO  [main] BaseTest - Browser initialized successfully: chrome
+2026-12-24 09:47:30 INFO  [main] Log - Clicking hero carousel indicator index: 1
+2026-12-24 09:47:31 INFO  [main] Log - Clicking next arrow on manufacturer carousel
+2026-12-24 09:47:31 INFO  [main] BaseTest - Closing browser
+2026-12-24 09:47:32 INFO  [main] BaseTest - ========== Test Execution Completed ==========

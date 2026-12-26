@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [OpenCartSmokeSuite]" guice-stage="DEVELOPMENT" verbose="0">
+  <listeners>
+    <listener class-name="com.opencart.listeners.TestListener"/>
+  </listeners>
+  <test thread-count="5" name="SmokeTests(failed)" verbose="0">
+    <groups>
+      <run>
+        <include name="smoke"/>
+      </run>
+    </groups>
+    <classes>
+      <class name="com.opencart.tests.AddressBookTest">
+        <methods>
+          <include name="setUp"/>
+          <include name="tearDown"/>
+          <include name="verifyAddressBookCrudAndLastDeleteGuard" invocation-numbers="0"/>
+        </methods>
+      </class> <!-- com.opencart.tests.AddressBookTest -->
+    </classes>
+  </test> <!-- SmokeTests(failed) -->
+</suite> <!-- Failed suite [OpenCartSmokeSuite] -->

@@ -1,0 +1,12 @@
+{
+  "validUser": {
+    "email": "pwtest_1797391640970@example.com",
+    "password": "TestPassword123!",
+    "firstName": "Test",
+    "lastName": "User"
+  },
+  "invalidUser": {
+    "email": "invalid_oc_user@example.com",
+    "password": "WrongPassword99!"
+  }
+}
