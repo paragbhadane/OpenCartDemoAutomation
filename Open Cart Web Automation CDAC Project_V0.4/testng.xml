@@ -23,6 +23,7 @@
       <class name="com.opencart.tests.ContactUsTest"/>
       <class name="com.opencart.tests.NavigationTest"/>
       <class name="com.opencart.tests.EndToEndTest"/>
+      <class name="com.opencart.api.OpenCartAddressCrudTest"/>
     </classes>
   </test>
 </suite>
