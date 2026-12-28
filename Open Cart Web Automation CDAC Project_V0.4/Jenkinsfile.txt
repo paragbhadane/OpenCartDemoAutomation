@@ -1,0 +1,52 @@
+pipeline {
+    agent any
+
+    tools {
+        jdk 'JDK17'
+        maven 'Maven3'
+    }
+
+    parameters {
+        choice(name: 'SUITE', choices: [
+            'src/test/resources/suites/smoke-suite.xml',
+            'src/test/resources/suites/sanity-suite.xml',
+            'src/test/resources/suites/regression-suite.xml',
+            'testng.xml'
+        ], description: 'TestNG suite to run')
+    }
+
+    stages {
+        stage('Build') {
+            steps {
+                dir('Open Cart Web Automation CDAC Project_V0.4') {
+                    // remove old reports committed to Git
+                    dir('reports') { deleteDir() }
+                    bat 'mvn -B clean test-compile'
+                }
+            }
+        }
+        stage('Install Browser') {
+            steps {
+                dir('Open Cart Web Automation CDAC Project_V0.4') {
+                    bat 'mvn -B exec:java "-Dexec.mainClass=com.microsoft.playwright.CLI" "-Dexec.args=install chromium"'
+                }
+            }
+        }
+        stage('Test') {
+            steps {
+                dir('Open Cart Web Automation CDAC Project_V0.4') {
+                    bat "mvn -B test \"-DsuiteXmlFile=${params.SUITE}\" -Dheadless=true -Dbrowser=chromium"
+                }
+            }
+        }
+    }
+
+    post {
+        always {
+            dir('Open Cart Web Automation CDAC Project_V0.4') {
+                junit allowEmptyResults: true, testResults: 'target/surefire-reports/TEST-*.xml'
+                archiveArtifacts allowEmptyArchive: true, artifacts: 'reports/**'
+            }
+        }
+    }
+}
