@@ -1,6 +1,9 @@
 
 pipeline {
     agent any
+    environment {
+    PATH = "C:\\Users\\zaid\\Downloads\\apache-maven-3.9.12-bin\\apache-maven-3.9.12\\bin;${env.PATH}"
+}
 
     parameters {
         string(
