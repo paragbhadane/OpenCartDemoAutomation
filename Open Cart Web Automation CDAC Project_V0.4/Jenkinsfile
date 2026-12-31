@@ -1,0 +1,70 @@
+
+pipeline {
+    agent any
+
+    parameters {
+        string(
+            name: 'APP_URL',
+            defaultValue: 'http://127.0.0.1:8081/',
+            description: 'OpenCart application URL'
+        )
+    }
+
+    options {
+        timestamps()
+        timeout(time: 60, unit: 'MINUTES')
+    }
+
+    stages {
+        stage('Checkout Source Code') {
+            steps {
+                checkout scm
+            }
+        }
+
+        stage('Check Java and Maven') {
+            steps {
+                bat 'java -version'
+                bat 'mvn -version'
+            }
+        }
+
+        stage('Install Playwright Chromium') {
+            steps {
+                dir('Open Cart Web Automation CDAC Project_V0.4') {
+                    bat 'mvn -B -Dexec.mainClass=com.microsoft.playwright.CLI -Dexec.args="install chromium" -Dexec.classpathScope=test org.codehaus.mojo:exec-maven-plugin:3.5.0:java'
+                }
+            }
+        }
+
+        stage('Run Automation Tests') {
+            steps {
+                dir('Open Cart Web Automation CDAC Project_V0.4') {
+                    bat 'mvn -B clean test -Dheadless=true -Dbrowser=chromium -Durl=%APP_URL%'
+                }
+            }
+        }
+    }
+
+    post {
+        always {
+            junit(
+                testResults: 'Open Cart Web Automation CDAC Project_V0.4/target/surefire-reports/*.xml',
+                allowEmptyResults: true
+            )
+
+            archiveArtifacts(
+                artifacts: 'Open Cart Web Automation CDAC Project_V0.4/target/**,Open Cart Web Automation CDAC Project_V0.4/reports/**,Open Cart Web Automation CDAC Project_V0.4/logs/**',
+                allowEmptyArchive: true
+            )
+        }
+
+        success {
+            echo 'OpenCart automation pipeline completed successfully!'
+        }
+
+        failure {
+            echo 'Automation pipeline failed. Check the Jenkins console output.'
+        }
+    }
+}
